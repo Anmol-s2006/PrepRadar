@@ -1,8 +1,7 @@
 import { GoogleGenAI } from "@google/genai";
 
-// In-memory state persists across requests in the same server instance
 let roundRobinIndex = 0;
-const keyCooldownUntil = new Map(); // key -> timestamp (ms)
+const keyCooldownUntil = new Map();
 
 function getApiKeys() {
   const multi = process.env.GEMINI_API_KEYS || "";
@@ -40,8 +39,10 @@ function isRetryableKeyError(err) {
 
 export async function generateStructuredJSON({
   prompt,
+  contents,
   systemInstruction,
   responseJsonSchema,
+  temperature = 0.3,
 }) {
   const keys = getApiKeys();
 
@@ -56,6 +57,7 @@ export async function generateStructuredJSON({
   const startIndex = roundRobinIndex % keys.length;
   roundRobinIndex = (roundRobinIndex + 1) % keys.length;
 
+  const finalContents = contents || prompt;
   let lastError = null;
   let attemptsMade = 0;
 
@@ -64,7 +66,6 @@ export async function generateStructuredJSON({
     const apiKey = keys[idx];
     const cooldownEnd = keyCooldownUntil.get(apiKey) || 0;
 
-    // Skip keys currently cooling down unless every key is in cooldown
     if (cooldownEnd > now && offset < keys.length - 1) {
       continue;
     }
@@ -76,12 +77,12 @@ export async function generateStructuredJSON({
 
       const response = await ai.models.generateContent({
         model,
-        contents: prompt,
+        contents: finalContents,
         config: {
           systemInstruction,
           responseMimeType: "application/json",
           responseJsonSchema,
-          temperature: 0.3,
+          temperature,
         },
       });
 
@@ -106,7 +107,6 @@ export async function generateStructuredJSON({
       );
 
       if (isRetryableKeyError(err)) {
-        // Put rate-limited key on 60s cooldown, invalid key on 10 min cooldown
         const cooldownMs = errMsg.toLowerCase().includes("api key not valid")
           ? 10 * 60 * 1000
           : 60 * 1000;
@@ -114,7 +114,6 @@ export async function generateStructuredJSON({
         continue;
       }
 
-      // Non-quota bug (like malformed schema) — stop immediately
       throw err;
     }
   }

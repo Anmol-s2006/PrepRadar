@@ -15,9 +15,16 @@ export function getCustomTests() {
 export function saveCustomTest(testObj) {
   if (typeof window === "undefined") return;
   const existing = getCustomTests().filter((t) => t.id !== testObj.id);
-  // Keep latest 15 generated sprints so localStorage stays lightweight
-  const updated = [testObj, ...existing].slice(0, 15);
+  const updated = [testObj, ...existing].slice(0, 30);
   localStorage.setItem(STORAGE_KEY, JSON.stringify(updated));
+}
+
+export function deleteCustomTest(id) {
+  if (typeof window === "undefined") return [];
+  const updated = getCustomTests().filter((t) => t.id !== id);
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(updated));
+  localStorage.removeItem(`examai_attempt_${id}`);
+  return updated;
 }
 
 export function findTestByIdClient(id) {
@@ -26,4 +33,9 @@ export function findTestByIdClient(id) {
 
   const customTests = getCustomTests();
   return customTests.find((t) => t.id === id) || null;
+}
+
+export function hasAttemptedTest(testId) {
+  if (typeof window === "undefined") return false;
+  return Boolean(localStorage.getItem(`examai_attempt_${testId}`));
 }
