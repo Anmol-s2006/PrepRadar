@@ -1,52 +1,95 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { useParams } from "next/navigation";
 import { getTestById } from "@/data/mockTests";
+import { computeAnalytics } from "@/lib/analytics";
+import AnalyticsCharts from "@/components/AnalyticsCharts";
 
-function getBehaviorTag(question, selectedIdx, log) {
-  const timeSec = Math.round((log?.timeSpentMs || 0) / 1000);
-  const history = log?.optionHistory || [];
-  const isAttempted = selectedIdx !== undefined;
-  const isCorrect = selectedIdx === question.correctIndex;
-
-  if (!isAttempted) {
-    return timeSec >= 45 ? "Time Sink (Skipped)" : "Skipped";
-  }
-  if (!isCorrect && history.includes(question.correctIndex)) {
-    return "Second-Guess Loss";
-  }
-  if (!isCorrect && timeSec >= 60) {
-    return "Ego Trap";
-  }
-  if (!isCorrect && question.difficulty === "Easy" && timeSec <= 15) {
-    return "Rushed Silly Error";
-  }
-  if (isCorrect && timeSec >= 60) {
-    return "Slow Correct";
-  }
-  return isCorrect ? "Clean Hit" : "Concept Gap";
+function getStatusBadge(status) {
+  if (status === "Strong") return "bg-emerald-100 text-emerald-800";
+  if (status === "Needs Polish") return "bg-amber-100 text-amber-800";
+  return "bg-rose-100 text-rose-800";
 }
 
 export default function ResultPage() {
   const { id } = useParams();
   const test = getTestById(id);
+
   const [attempt, setAttempt] = useState(null);
+  const [aiReport, setAiReport] = useState(null);
+  const [aiMeta, setAiMeta] = useState(null);
+  const [loadingAI, setLoadingAI] = useState(false);
+  const [aiError, setAiError] = useState("");
 
   useEffect(() => {
     if (!test) return;
     const saved = localStorage.getItem(`examai_attempt_${test.id}`);
     if (saved) {
-      setAttempt(JSON.parse(saved));
+      const parsed = JSON.parse(saved);
+      setAttempt(parsed);
+
+      // Load cached AI report for this exact attempt so we save API tokens
+      const cacheKey = `examai_ai_${test.id}_${parsed.submittedAt}`;
+      const cachedReport = localStorage.getItem(cacheKey);
+      if (cachedReport) {
+        const parsedCache = JSON.parse(cachedReport);
+        setAiReport(parsedCache.report);
+        setAiMeta(parsedCache.meta);
+      }
     }
   }, [test]);
+
+  const analytics = useMemo(() => {
+    if (!test || !attempt) return null;
+    return computeAnalytics(test, attempt);
+  }, [test, attempt]);
+
+  async function handleGenerateAI(forceRefresh = false) {
+    if (!analytics || !attempt) return;
+
+    const cacheKey = `examai_ai_${test.id}_${attempt.submittedAt}`;
+    if (!forceRefresh) {
+      const cached = localStorage.getItem(cacheKey);
+      if (cached) {
+        const parsed = JSON.parse(cached);
+        setAiReport(parsed.report);
+        setAiMeta(parsed.meta);
+        return;
+      }
+    }
+
+    setLoadingAI(true);
+    setAiError("");
+
+    try {
+      const res = await fetch("/api/analyze", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ aiPayload: analytics.aiPayload }),
+      });
+
+      const json = await res.json();
+      if (!res.ok) {
+        throw new Error(json.error || "AI request failed.");
+      }
+
+      setAiReport(json.report);
+      setAiMeta(json.meta);
+      localStorage.setItem(cacheKey, JSON.stringify(json));
+    } catch (err) {
+      setAiError(err.message);
+    } finally {
+      setLoadingAI(false);
+    }
+  }
 
   if (!test) {
     return <div className="p-10 text-center">Test not found.</div>;
   }
 
-  if (!attempt) {
+  if (!attempt || !analytics) {
     return (
       <div className="min-h-screen flex flex-col items-center justify-center bg-slate-50 text-slate-900 gap-4">
         <p className="text-lg">No attempt found for this test yet.</p>
@@ -60,86 +103,321 @@ export default function ResultPage() {
     );
   }
 
-  let correct = 0;
-  let wrong = 0;
-  let unattempted = 0;
-
-  const rows = test.questions.map((q, index) => {
-    const selected = attempt.answers[q.id];
-    const log = attempt.telemetry[q.id] || {
-      timeSpentMs: 0,
-      visits: 0,
-      optionHistory: [],
-    };
-    const isAttempted = selected !== undefined;
-    const isCorrect = selected === q.correctIndex;
-
-    if (!isAttempted) unattempted++;
-    else if (isCorrect) correct++;
-    else wrong++;
-
-    const switches = Math.max(0, (log.optionHistory?.length || 0) - 1);
-    const timeSec = Math.round((log.timeSpentMs || 0) / 1000);
-    const tag = getBehaviorTag(q, selected, log);
-
-    return { index: index + 1, q, selected, isAttempted, isCorrect, timeSec, visits: log.visits, switches, tag };
-  });
-
-  const score = correct * test.positiveMarks - wrong * test.negativeMarks;
-  const maxScore = test.questions.length * test.positiveMarks;
-  const accuracy =
-    correct + wrong > 0 ? Math.round((correct / (correct + wrong)) * 100) : 0;
+  const { overall, sections, questionRows } = analytics;
 
   return (
     <main className="min-h-screen bg-slate-50 text-slate-900 p-6">
-      <div className="max-w-5xl mx-auto space-y-6">
-        <div className="flex items-center justify-between">
+      <div className="max-w-6xl mx-auto space-y-8">
+        {/* Header */}
+        <div className="flex flex-wrap items-center justify-between gap-4">
           <div>
-            <h1 className="text-3xl font-bold">{test.title} — Telemetry Report</h1>
+            <h1 className="text-3xl font-bold">{test.title} — Analytics</h1>
             <p className="text-sm text-slate-500 mt-1">
-              Raw behavioral tracking active. AI Diagnostic Engine coming next.
+              Deterministic telemetry + AI Strategy Coach
             </p>
           </div>
-          <Link
-            href="/"
-            className="px-4 py-2 rounded-lg border border-slate-300 bg-white text-sm font-medium hover:bg-slate-100"
-          >
-            Back to Home
-          </Link>
+          <div className="flex gap-3">
+            <Link
+              href={`/test/${test.id}`}
+              className="px-4 py-2 rounded-lg bg-indigo-50 text-indigo-700 text-sm font-semibold hover:bg-indigo-100"
+            >
+              Retake Mock
+            </Link>
+            <Link
+              href="/"
+              className="px-4 py-2 rounded-lg border border-slate-300 bg-white text-sm font-medium hover:bg-slate-100"
+            >
+              Home
+            </Link>
+          </div>
         </div>
 
-        {/* Summary Cards */}
+        {/* Summary KPI Cards */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-          <div className="bg-white p-5 rounded-2xl border border-slate-200">
-            <p className="text-xs text-slate-500 uppercase">Score</p>
+          <div className="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+            <p className="text-xs text-slate-500 uppercase">Total Score</p>
             <p className="text-2xl font-bold text-indigo-700 mt-1">
-              {score} / {maxScore}
+              {overall.score} / {overall.maxScore}
             </p>
           </div>
-          <div className="bg-white p-5 rounded-2xl border border-slate-200">
+          <div className="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
             <p className="text-xs text-slate-500 uppercase">Accuracy</p>
-            <p className="text-2xl font-bold text-emerald-600 mt-1">{accuracy}%</p>
+            <p className="text-2xl font-bold text-emerald-600 mt-1">
+              {overall.accuracy}%
+            </p>
           </div>
-          <div className="bg-white p-5 rounded-2xl border border-slate-200">
+          <div className="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
             <p className="text-xs text-slate-500 uppercase">Correct / Wrong</p>
             <p className="text-2xl font-bold mt-1">
-              <span className="text-emerald-600">{correct}</span> /{" "}
-              <span className="text-rose-600">{wrong}</span>
+              <span className="text-emerald-600">{overall.correct}</span> /{" "}
+              <span className="text-rose-600">{overall.wrong}</span>
             </p>
           </div>
-          <div className="bg-white p-5 rounded-2xl border border-slate-200">
-            <p className="text-xs text-slate-500 uppercase">Skipped</p>
-            <p className="text-2xl font-bold text-slate-600 mt-1">{unattempted}</p>
+          <div className="bg-white p-5 rounded-2xl border border-amber-200 bg-amber-50/40 shadow-sm">
+            <p className="text-xs text-amber-800 uppercase font-semibold">
+              Marks Left on Table
+            </p>
+            <p className="text-2xl font-bold text-amber-700 mt-1">
+              {overall.marksLeftOnTable} pts
+            </p>
+            <p className="text-[11px] text-amber-700/80 mt-0.5">
+              Missed Easy/Medium Qs
+            </p>
           </div>
         </div>
 
+        {/* Recharts Visualizations */}
+        <AnalyticsCharts sections={sections} />
+
+        {/* Section-Wise Breakdown Table */}
+        <section className="bg-white rounded-2xl border border-slate-200 overflow-x-auto shadow-sm">
+          <div className="p-5 border-b border-slate-100">
+            <h2 className="font-bold text-lg">Section-Wise Breakdown</h2>
+          </div>
+          <table className="w-full text-left text-sm">
+            <thead className="bg-slate-100 text-slate-600 uppercase text-xs">
+              <tr>
+                <th className="p-4">Section</th>
+                <th className="p-4">Score</th>
+                <th className="p-4">Accuracy</th>
+                <th className="p-4">C / W / Skip</th>
+                <th className="p-4">Time Used</th>
+                <th className="p-4">Avg / Q</th>
+                <th className="p-4">Marks Left</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-100">
+              {sections.map((s) => (
+                <tr key={s.name}>
+                  <td className="p-4 font-semibold">{s.name}</td>
+                  <td className="p-4 font-bold text-indigo-700">
+                    {s.score} / {s.maxScore}
+                  </td>
+                  <td className="p-4 font-semibold">{s.accuracy}%</td>
+                  <td className="p-4">
+                    <span className="text-emerald-600 font-medium">{s.correct}</span> /{" "}
+                    <span className="text-rose-600 font-medium">{s.wrong}</span> /{" "}
+                    <span className="text-slate-500">{s.unattempted}</span>
+                  </td>
+                  <td className="p-4 font-mono">{s.timeSec}s</td>
+                  <td className="p-4 font-mono">{s.avgTimePerQ}s</td>
+                  <td className="p-4 font-semibold text-amber-700">
+                    {s.marksLeftOnTable} pts
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </section>
+
+        {/* AI Diagnostic & Strategy Coach */}
+        <section className="bg-white rounded-2xl border border-indigo-200 p-6 shadow-sm space-y-6">
+          <div className="flex flex-wrap items-center justify-between gap-4 border-b border-slate-100 pb-4">
+            <div>
+              <span className="text-xs font-bold uppercase tracking-wider text-indigo-600">
+                Gemini AI Strategist
+              </span>
+              <h2 className="text-xl font-bold mt-0.5">
+                AI Diagnostic Report & Custom Exam Strategy
+              </h2>
+            </div>
+
+            <button
+              onClick={() => handleGenerateAI(Boolean(aiReport))}
+              disabled={loadingAI}
+              className="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 disabled:opacity-50 text-white font-semibold text-sm cursor-pointer transition"
+            >
+              {loadingAI
+                ? "Analyzing Telemetry..."
+                : aiReport
+                ? "Regenerate AI Strategy"
+                : "Generate AI Analysis & Strategy"}
+            </button>
+          </div>
+
+          {aiError && (
+            <div className="p-4 rounded-xl bg-rose-50 border border-rose-200 text-rose-700 text-sm">
+              <strong>Error:</strong> {aiError}
+            </div>
+          )}
+
+          {!aiReport && !loadingAI && !aiError && (
+            <p className="text-sm text-slate-600">
+              Click <strong>Generate AI Analysis &amp; Strategy</strong> to get
+              personalized section tips, optimal section attempt order, time
+              caps, and a 3-day improvement plan based on your exact behavior
+              tags.
+            </p>
+          )}
+
+          {aiReport && (
+            <div className="space-y-6">
+              {/* Verdict & Biggest Leak */}
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div className="p-4 rounded-xl bg-indigo-50 border border-indigo-100">
+                  <p className="text-xs font-bold uppercase text-indigo-700">
+                    Headline Verdict
+                  </p>
+                  <p className="font-bold text-slate-900 mt-1">
+                    {aiReport.headlineVerdict}
+                  </p>
+                  <p className="text-sm text-slate-700 mt-2">
+                    {aiReport.overallSummary}
+                  </p>
+                </div>
+
+                <div className="p-4 rounded-xl bg-rose-50 border border-rose-100">
+                  <p className="text-xs font-bold uppercase text-rose-700">
+                    Biggest Score Leak
+                  </p>
+                  <p className="text-sm font-medium text-rose-900 mt-2 leading-relaxed">
+                    {aiReport.biggestScoreLeak}
+                  </p>
+                </div>
+              </div>
+
+              {/* Section-Wise AI Tips */}
+              <div>
+                <h3 className="font-bold text-slate-800 mb-3">
+                  Section-Wise AI Diagnosis &amp; Tips
+                </h3>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                  {aiReport.sectionInsights.map((item) => (
+                    <div
+                      key={item.section}
+                      className="p-4 rounded-xl border border-slate-200 bg-slate-50/50 space-y-2"
+                    >
+                      <div className="flex items-center justify-between">
+                        <span className="font-bold text-sm">{item.section}</span>
+                        <span
+                          className={`px-2.5 py-0.5 rounded-full text-xs font-semibold ${getStatusBadge(
+                            item.status
+                          )}`}
+                        >
+                          {item.status}
+                        </span>
+                      </div>
+                      <p className="text-xs text-slate-600">{item.diagnosis}</p>
+                      <p className="text-xs font-semibold text-indigo-700">
+                        Tip: {item.actionableTip}
+                      </p>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              {/* Personalized Exam-Hall Strategy */}
+              <div className="p-5 rounded-2xl bg-slate-900 text-white space-y-4">
+                <h3 className="font-bold text-lg text-indigo-300">
+                  Your Custom Exam-Hall Strategy
+                </h3>
+
+                <div>
+                  <p className="text-xs uppercase tracking-wide text-slate-400 mb-2">
+                    Recommended Section Attempt Order
+                  </p>
+                  <div className="flex flex-wrap items-center gap-2">
+                    {aiReport.examHallStrategy.recommendedAttemptOrder.map(
+                      (sec, idx) => (
+                        <span
+                          key={sec}
+                          className="px-3 py-1 rounded-lg bg-indigo-600 text-xs font-semibold"
+                        >
+                          {idx + 1}. {sec}
+                        </span>
+                      )
+                    )}
+                  </div>
+                </div>
+
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
+                  <div>
+                    <p className="text-xs uppercase tracking-wide text-slate-400 mb-2">
+                      Strict Time Caps
+                    </p>
+                    <ul className="space-y-2 text-sm">
+                      {aiReport.examHallStrategy.sectionTimeCaps.map((cap) => (
+                        <li
+                          key={cap.section}
+                          className="bg-slate-800 p-3 rounded-lg"
+                        >
+                          <div className="flex justify-between font-semibold">
+                            <span>{cap.section}</span>
+                            <span className="text-amber-400">
+                              {cap.suggestedMinutes} min
+                            </span>
+                          </div>
+                          <p className="text-xs text-slate-300 mt-1">
+                            {cap.reason}
+                          </p>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+
+                  <div>
+                    <p className="text-xs uppercase tracking-wide text-slate-400 mb-2">
+                      Hard Skip &amp; Accuracy Rules
+                    </p>
+                    <ul className="space-y-2 text-sm">
+                      {aiReport.examHallStrategy.hardSkipRules.map(
+                        (rule, idx) => (
+                          <li
+                            key={idx}
+                            className="bg-slate-800 p-3 rounded-lg text-slate-200 text-xs leading-relaxed"
+                          >
+                            • {rule}
+                          </li>
+                        )
+                      )}
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              {/* 3-Day Action Plan */}
+              <div>
+                <h3 className="font-bold text-slate-800 mb-3">
+                  3-Day Recovery Plan
+                </h3>
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+                  {aiReport.threeDayPlan.map((step) => (
+                    <div
+                      key={step.day}
+                      className="p-4 rounded-xl border border-slate-200 bg-white"
+                    >
+                      <span className="text-xs font-bold text-indigo-600 uppercase">
+                        {step.day}
+                      </span>
+                      <p className="font-bold text-sm mt-1">{step.focusTopic}</p>
+                      <p className="text-xs text-slate-600 mt-1.5 leading-relaxed">
+                        {step.drillTask}
+                      </p>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              {aiMeta && (
+                <p className="text-[11px] text-slate-400 text-right">
+                  Generated by {aiMeta.model} • Key slot #{aiMeta.keySlotUsed} of{" "}
+                  {aiMeta.totalKeysConfigured} (cached locally)
+                </p>
+              )}
+            </div>
+          )}
+        </section>
+
         {/* Per-Question Telemetry Table */}
-        <div className="bg-white rounded-2xl border border-slate-200 overflow-x-auto shadow-sm">
+        <section className="bg-white rounded-2xl border border-slate-200 overflow-x-auto shadow-sm">
+          <div className="p-5 border-b border-slate-100">
+            <h2 className="font-bold text-lg">Per-Question Telemetry Log</h2>
+          </div>
           <table className="w-full text-left text-sm">
             <thead className="bg-slate-100 text-slate-600 uppercase text-xs">
               <tr>
                 <th className="p-4">Q#</th>
-                <th className="p-4">Section & Topic</th>
+                <th className="p-4">Section &amp; Topic</th>
                 <th className="p-4">Result</th>
                 <th className="p-4">Time</th>
                 <th className="p-4">Visits</th>
@@ -148,7 +426,7 @@ export default function ResultPage() {
               </tr>
             </thead>
             <tbody className="divide-y divide-slate-100">
-              {rows.map((r) => (
+              {questionRows.map((r) => (
                 <tr key={r.q.id}>
                   <td className="p-4 font-bold">Q{r.index}</td>
                   <td className="p-4">
@@ -176,7 +454,7 @@ export default function ResultPage() {
               ))}
             </tbody>
           </table>
-        </div>
+        </section>
       </div>
     </main>
   );
