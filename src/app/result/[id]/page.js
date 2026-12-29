@@ -2,10 +2,11 @@
 
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
-import { useParams } from "next/navigation";
-import { getTestById } from "@/data/mockTests";
+import { useParams, useRouter } from "next/navigation";
+import { findTestByIdClient, saveCustomTest } from "@/lib/testStore";
 import { computeAnalytics } from "@/lib/analytics";
 import AnalyticsCharts from "@/components/AnalyticsCharts";
+import DoubtModal from "@/components/DoubtModal";
 
 function getStatusBadge(status) {
   if (status === "Strong") return "bg-emerald-100 text-emerald-800";
@@ -15,23 +16,38 @@ function getStatusBadge(status) {
 
 export default function ResultPage() {
   const { id } = useParams();
-  const test = getTestById(id);
+  const router = useRouter();
 
+  const [test, setTest] = useState(null);
+  const [loaded, setLoaded] = useState(false);
   const [attempt, setAttempt] = useState(null);
+
+  // AI Strategy Report state
   const [aiReport, setAiReport] = useState(null);
   const [aiMeta, setAiMeta] = useState(null);
   const [loadingAI, setLoadingAI] = useState(false);
   const [aiError, setAiError] = useState("");
 
+  // Remedial Sprint state
+  const [creatingSprint, setCreatingSprint] = useState(false);
+  const [sprintError, setSprintError] = useState("");
+
+  // Doubt Solver modal state
+  const [activeDoubtRow, setActiveDoubtRow] = useState(null);
+
   useEffect(() => {
-    if (!test) return;
-    const saved = localStorage.getItem(`examai_attempt_${test.id}`);
+    const found = findTestByIdClient(id);
+    setTest(found);
+    setLoaded(true);
+
+    if (!found) return;
+
+    const saved = localStorage.getItem(`examai_attempt_${found.id}`);
     if (saved) {
       const parsed = JSON.parse(saved);
       setAttempt(parsed);
 
-      // Load cached AI report for this exact attempt so we save API tokens
-      const cacheKey = `examai_ai_${test.id}_${parsed.submittedAt}`;
+      const cacheKey = `examai_ai_${found.id}_${parsed.submittedAt}`;
       const cachedReport = localStorage.getItem(cacheKey);
       if (cachedReport) {
         const parsedCache = JSON.parse(cachedReport);
@@ -39,7 +55,7 @@ export default function ResultPage() {
         setAiMeta(parsedCache.meta);
       }
     }
-  }, [test]);
+  }, [id]);
 
   const analytics = useMemo(() => {
     if (!test || !attempt) return null;
@@ -47,7 +63,7 @@ export default function ResultPage() {
   }, [test, attempt]);
 
   async function handleGenerateAI(forceRefresh = false) {
-    if (!analytics || !attempt) return;
+    if (!analytics || !attempt || !test) return;
 
     const cacheKey = `examai_ai_${test.id}_${attempt.submittedAt}`;
     if (!forceRefresh) {
@@ -71,9 +87,7 @@ export default function ResultPage() {
       });
 
       const json = await res.json();
-      if (!res.ok) {
-        throw new Error(json.error || "AI request failed.");
-      }
+      if (!res.ok) throw new Error(json.error || "AI request failed.");
 
       setAiReport(json.report);
       setAiMeta(json.meta);
@@ -83,6 +97,44 @@ export default function ResultPage() {
     } finally {
       setLoadingAI(false);
     }
+  }
+
+  async function handleLaunchRemedialSprint() {
+    if (!analytics || !test) return;
+    setCreatingSprint(true);
+    setSprintError("");
+
+    try {
+      const res = await fetch("/api/remedial", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          exam: test.exam,
+          weakTopics: analytics.aiPayload.weakTopics,
+          topMistakes: analytics.aiPayload.topMistakes,
+          allSections: test.sections,
+          positiveMarks: test.positiveMarks,
+          negativeMarks: test.negativeMarks,
+        }),
+      });
+
+      const json = await res.json();
+      if (!res.ok) throw new Error(json.error || "Failed to build sprint.");
+
+      saveCustomTest(json.test);
+      router.push(`/test/${json.test.id}`);
+    } catch (err) {
+      setSprintError(err.message);
+      setCreatingSprint(false);
+    }
+  }
+
+  if (!loaded) {
+    return (
+      <div className="min-h-screen flex items-center justify-center bg-slate-50 text-slate-600">
+        Loading analytics...
+      </div>
+    );
   }
 
   if (!test) {
@@ -103,7 +155,7 @@ export default function ResultPage() {
     );
   }
 
-  const { overall, sections, questionRows } = analytics;
+  const { overall, sections, questionRows, weakTopics } = analytics;
 
   return (
     <main className="min-h-screen bg-slate-50 text-slate-900 p-6">
@@ -111,9 +163,16 @@ export default function ResultPage() {
         {/* Header */}
         <div className="flex flex-wrap items-center justify-between gap-4">
           <div>
-            <h1 className="text-3xl font-bold">{test.title} — Analytics</h1>
+            <div className="flex items-center gap-2">
+              <h1 className="text-3xl font-bold">{test.title} — Analytics</h1>
+              {test.isRemedial && (
+                <span className="text-xs font-bold uppercase px-2.5 py-1 rounded-full bg-amber-100 text-amber-800">
+                  Remedial Sprint
+                </span>
+              )}
+            </div>
             <p className="text-sm text-slate-500 mt-1">
-              Deterministic telemetry + AI Strategy Coach
+              Deterministic telemetry + AI Strategy Coach + Trap-Aware Doubt Solver
             </p>
           </div>
           <div className="flex gap-3">
@@ -165,6 +224,43 @@ export default function ResultPage() {
             </p>
           </div>
         </div>
+
+        {/* One-Click AI Remedial Sprint Banner */}
+        <section className="rounded-2xl bg-gradient-to-r from-indigo-600 to-violet-600 text-white p-6 shadow-md flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div className="space-y-1">
+            <span className="text-xs font-bold uppercase tracking-wider text-indigo-200">
+              Turn Mistakes Into Marks Immediately
+            </span>
+            <h2 className="text-xl font-bold">
+              {weakTopics.length > 0
+                ? "Generate a 5-Question AI Remedial Sprint"
+                : "100% Score! Launch a Hard Level-Up Sprint"}
+            </h2>
+            <p className="text-sm text-indigo-100 max-w-2xl">
+              {weakTopics.length > 0
+                ? `Targets your exact missed topics (${weakTopics
+                    .slice(0, 3)
+                    .map((w) => w.topic)
+                    .join(", ")}) with fresh trap-aware MCQs in a 5-minute drill.`
+                : "Push your speed and accuracy with 5 harder exam-level questions generated on the fly."}
+            </p>
+            {sprintError && (
+              <p className="text-xs text-rose-200 font-semibold pt-1">
+                Error: {sprintError}
+              </p>
+            )}
+          </div>
+
+          <button
+            onClick={handleLaunchRemedialSprint}
+            disabled={creatingSprint}
+            className="shrink-0 px-6 py-3 rounded-xl bg-white text-indigo-700 hover:bg-indigo-50 disabled:opacity-60 font-bold text-sm cursor-pointer transition shadow-sm"
+          >
+            {creatingSprint
+              ? "Building Your Sprint..."
+              : "Launch 5-Min Remedial Sprint →"}
+          </button>
+        </section>
 
         {/* Recharts Visualizations */}
         <AnalyticsCharts sections={sections} />
@@ -218,7 +314,7 @@ export default function ResultPage() {
                 Gemini AI Strategist
               </span>
               <h2 className="text-xl font-bold mt-0.5">
-                AI Diagnostic Report & Custom Exam Strategy
+                AI Diagnostic Report &amp; Custom Exam Strategy
               </h2>
             </div>
 
@@ -252,7 +348,6 @@ export default function ResultPage() {
 
           {aiReport && (
             <div className="space-y-6">
-              {/* Verdict & Biggest Leak */}
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div className="p-4 rounded-xl bg-indigo-50 border border-indigo-100">
                   <p className="text-xs font-bold uppercase text-indigo-700">
@@ -276,7 +371,6 @@ export default function ResultPage() {
                 </div>
               </div>
 
-              {/* Section-Wise AI Tips */}
               <div>
                 <h3 className="font-bold text-slate-800 mb-3">
                   Section-Wise AI Diagnosis &amp; Tips
@@ -306,7 +400,6 @@ export default function ResultPage() {
                 </div>
               </div>
 
-              {/* Personalized Exam-Hall Strategy */}
               <div className="p-5 rounded-2xl bg-slate-900 text-white space-y-4">
                 <h3 className="font-bold text-lg text-indigo-300">
                   Your Custom Exam-Hall Strategy
@@ -375,7 +468,6 @@ export default function ResultPage() {
                 </div>
               </div>
 
-              {/* 3-Day Action Plan */}
               <div>
                 <h3 className="font-bold text-slate-800 mb-3">
                   3-Day Recovery Plan
@@ -408,10 +500,15 @@ export default function ResultPage() {
           )}
         </section>
 
-        {/* Per-Question Telemetry Table */}
+        {/* Per-Question Telemetry & Doubt Solver Table */}
         <section className="bg-white rounded-2xl border border-slate-200 overflow-x-auto shadow-sm">
           <div className="p-5 border-b border-slate-100">
-            <h2 className="font-bold text-lg">Per-Question Telemetry Log</h2>
+            <h2 className="font-bold text-lg">
+              Per-Question Telemetry &amp; Trap-Aware Doubt Solver
+            </h2>
+            <p className="text-xs text-slate-500 mt-0.5">
+              Click AI Doubt on any question to see why your pick was a trap and the fastest shortcut.
+            </p>
           </div>
           <table className="w-full text-left text-sm">
             <thead className="bg-slate-100 text-slate-600 uppercase text-xs">
@@ -420,9 +517,9 @@ export default function ResultPage() {
                 <th className="p-4">Section &amp; Topic</th>
                 <th className="p-4">Result</th>
                 <th className="p-4">Time</th>
-                <th className="p-4">Visits</th>
                 <th className="p-4">Switches</th>
                 <th className="p-4">Behavior Tag</th>
+                <th className="p-4 text-right">Action</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-slate-100">
@@ -443,12 +540,19 @@ export default function ResultPage() {
                     )}
                   </td>
                   <td className="p-4 font-mono">{r.timeSec}s</td>
-                  <td className="p-4">{r.visits}</td>
                   <td className="p-4">{r.switches}</td>
                   <td className="p-4">
                     <span className="px-2.5 py-1 rounded-full text-xs font-semibold bg-indigo-50 text-indigo-700">
                       {r.tag}
                     </span>
+                  </td>
+                  <td className="p-4 text-right">
+                    <button
+                      onClick={() => setActiveDoubtRow(r)}
+                      className="px-3 py-1.5 rounded-lg bg-slate-900 hover:bg-indigo-600 text-white text-xs font-semibold cursor-pointer transition"
+                    >
+                      AI Doubt
+                    </button>
                   </td>
                 </tr>
               ))}
@@ -456,6 +560,16 @@ export default function ResultPage() {
           </table>
         </section>
       </div>
+
+      {/* Trap-Aware Doubt Modal */}
+      {activeDoubtRow && (
+        <DoubtModal
+          exam={test.exam}
+          testId={test.id}
+          row={activeDoubtRow}
+          onClose={() => setActiveDoubtRow(null)}
+        />
+      )}
     </main>
   );
 }
