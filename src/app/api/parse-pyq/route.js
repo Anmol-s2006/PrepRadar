@@ -1,5 +1,9 @@
 import { NextResponse } from "next/server";
 import { generateStructuredJSON } from "@/lib/geminiPool";
+import { isAdminAuthorized } from "@/lib/adminAuth";
+
+import { NextResponse } from "next/server";
+import { generateStructuredJSON } from "@/lib/geminiPool";
 
 const MAX_PDF_BYTES = 10 * 1024 * 1024; // 10 MB safety cap for inline upload
 

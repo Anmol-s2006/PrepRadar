@@ -12,21 +12,22 @@ import {
 const TABS = [
   { id: "ALL", label: "All Exams" },
   ...EXAM_CATEGORIES.map((c) => ({ id: c.id, label: c.label })),
-  { id: "PYQ", label: "My AI PYQs" },
-  { id: "REMEDIAL", label: "Remedial Sprints" },
+  { id: "PYQ", label: "PYQ Papers" },
+  { id: "REMEDIAL", label: "My Remedial Sprints" },
 ];
 
 export default function HomePage() {
   const [activeTab, setActiveTab] = useState("ALL");
   const [searchQuery, setSearchQuery] = useState("");
-  const [customTests, setCustomTests] = useState([]);
+  const [remedialTests, setRemedialTests] = useState([]);
   const [attemptedMap, setAttemptedMap] = useState({});
 
   useEffect(() => {
-    const savedCustom = getCustomTests();
-    setCustomTests(savedCustom);
+    // Only keep personal remedial sprints from localStorage
+    const savedSprints = getCustomTests().filter((t) => t.isRemedial);
+    setRemedialTests(savedSprints);
 
-    const all = [...savedCustom, ...mockTests];
+    const all = [...mockTests, ...savedSprints];
     const map = {};
     all.forEach((t) => {
       map[t.id] = hasAttemptedTest(t.id);
@@ -35,14 +36,14 @@ export default function HomePage() {
   }, []);
 
   const allTests = useMemo(() => {
-    return [...customTests, ...mockTests];
-  }, [customTests]);
+    return [...mockTests, ...remedialTests];
+  }, [remedialTests]);
 
   const filteredTests = useMemo(() => {
     return allTests.filter((t) => {
       const matchesTab =
         activeTab === "ALL"
-          ? true
+          ? !t.isRemedial
           : activeTab === "PYQ"
           ? Boolean(t.isPyqParsed)
           : activeTab === "REMEDIAL"
@@ -60,14 +61,14 @@ export default function HomePage() {
     });
   }, [allTests, activeTab, searchQuery]);
 
-  function handleDelete(id) {
-    const updated = deleteCustomTest(id);
-    setCustomTests(updated);
+  function handleDeleteSprint(id) {
+    const updated = deleteCustomTest(id).filter((t) => t.isRemedial);
+    setRemedialTests(updated);
   }
 
   return (
     <main className="min-h-screen bg-slate-50 text-slate-900">
-      {/* Top Navbar */}
+      {/* Clean Student Navbar (No public upload button) */}
       <nav className="bg-white border-b border-slate-200 sticky top-0 z-20">
         <div className="max-w-6xl mx-auto px-6 py-3.5 flex items-center justify-between gap-4">
           <div className="flex items-center gap-2.5">
@@ -77,95 +78,77 @@ export default function HomePage() {
             <div>
               <span className="font-bold text-lg tracking-tight">ExamAI</span>
               <span className="hidden sm:inline-block ml-2 text-xs text-slate-500">
-                Behavior-Tracked CBT Platform
+                Smart CBT Test Series &amp; AI Coach
               </span>
             </div>
           </div>
 
-          <Link
-            href="/upload"
-            className="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-semibold text-sm transition shadow-sm"
-          >
-            + Upload PYQ PDF
-          </Link>
+          <span className="text-xs font-semibold px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200">
+            {mockTests.length} Official Tests Live
+          </span>
         </div>
       </nav>
 
       <div className="max-w-6xl mx-auto px-6 py-10 space-y-8">
         {/* Hero Banner */}
-        <header className="rounded-2xl bg-slate-900 text-white p-7 flex flex-col md:flex-row md:items-center justify-between gap-6">
-          <div className="space-y-2 max-w-2xl">
-            <span className="inline-block px-3 py-1 text-xs font-semibold rounded-full bg-indigo-500/20 text-indigo-300">
-              Multi-Exam Test Series + AI PYQ Parser
-            </span>
-            <h1 className="text-3xl font-bold tracking-tight">
-              Practice Like Testbook. Diagnose Like a Topper.
-            </h1>
-            <p className="text-sm text-slate-300 leading-relaxed">
-              Every mock tracks per-question time traps, option switches, and
-              marks left on the table — or upload any PYQ PDF to generate a
-              custom CBT test in seconds.
-            </p>
-          </div>
-
-          <Link
-            href="/upload"
-            className="shrink-0 px-5 py-3 rounded-xl bg-white text-slate-900 hover:bg-indigo-50 font-bold text-sm text-center transition"
-          >
-            Parse a PYQ PDF →
-          </Link>
+        <header className="rounded-2xl bg-slate-900 text-white p-7 space-y-2">
+          <span className="inline-block px-3 py-1 text-xs font-semibold rounded-full bg-indigo-500/20 text-indigo-300">
+            Multi-Exam Mock Series + AI Behavioral Telemetry
+          </span>
+          <h1 className="text-3xl font-bold tracking-tight">
+            Practice Like Testbook. Diagnose Like a Topper.
+          </h1>
+          <p className="text-sm text-slate-300 max-w-2xl leading-relaxed">
+            Attempt official full-pattern mocks and Previous Year Papers across
+            SSC, Defence, Banking, and Railways — with per-question time traps,
+            option-switch tracking, custom AI strategy, and 5-minute Remedial
+            Sprints.
+          </p>
         </header>
 
         {/* Exam Category Filter Bar + Search */}
-        <section className="space-y-4">
-          <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
-            <div className="flex gap-2 overflow-x-auto pb-1">
-              {TABS.map((tab) => {
-                const isActive = activeTab === tab.id;
-                return (
-                  <button
-                    key={tab.id}
-                    onClick={() => setActiveTab(tab.id)}
-                    className={`px-4 py-2 rounded-xl text-sm font-semibold whitespace-nowrap cursor-pointer transition ${
-                      isActive
-                        ? "bg-indigo-600 text-white shadow-sm"
-                        : "bg-white border border-slate-200 text-slate-700 hover:bg-slate-100"
-                    }`}
-                  >
-                    {tab.label}
-                  </button>
-                );
-              })}
-            </div>
-
-            <input
-              type="text"
-              value={searchQuery}
-              onChange={(e) => setSearchQuery(e.target.value)}
-              placeholder="Search exam, title, or section..."
-              className="w-full md:w-64 rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500"
-            />
+        <section className="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div className="flex gap-2 overflow-x-auto pb-1">
+            {TABS.map((tab) => {
+              const isActive = activeTab === tab.id;
+              return (
+                <button
+                  key={tab.id}
+                  onClick={() => setActiveTab(tab.id)}
+                  className={`px-4 py-2 rounded-xl text-sm font-semibold whitespace-nowrap cursor-pointer transition ${
+                    isActive
+                      ? "bg-indigo-600 text-white shadow-sm"
+                      : "bg-white border border-slate-200 text-slate-700 hover:bg-slate-100"
+                  }`}
+                >
+                  {tab.label}
+                </button>
+              );
+            })}
           </div>
+
+          <input
+            type="text"
+            value={searchQuery}
+            onChange={(e) => setSearchQuery(e.target.value)}
+            placeholder="Search exam, title, or section..."
+            className="w-full md:w-64 rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500"
+          />
         </section>
 
         {/* Test Series Cards */}
         {filteredTests.length === 0 ? (
-          <div className="bg-white rounded-2xl border border-slate-200 p-10 text-center space-y-3">
+          <div className="bg-white rounded-2xl border border-slate-200 p-10 text-center space-y-2">
             <p className="text-slate-600 font-medium">
-              No mock tests in this category yet.
+              {activeTab === "REMEDIAL"
+                ? "No Remedial Sprints yet. Finish any mock test and launch a 5-min sprint from your analytics page."
+                : "No official tests published in this section yet."}
             </p>
-            <Link
-              href="/upload"
-              className="inline-block px-4 py-2 rounded-xl bg-indigo-600 text-white text-sm font-semibold"
-            >
-              Upload a PYQ PDF to Create One
-            </Link>
           </div>
         ) : (
           <section className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {filteredTests.map((test) => {
               const attempted = attemptedMap[test.id];
-              const isCustom = Boolean(test.isPyqParsed || test.isRemedial);
 
               return (
                 <div
@@ -180,7 +163,7 @@ export default function HomePage() {
                         </span>
                         {test.isPyqParsed && (
                           <span className="text-[10px] font-bold uppercase px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800">
-                            AI PYQ
+                            Official PYQ
                           </span>
                         )}
                         {test.isRemedial && (
@@ -235,10 +218,10 @@ export default function HomePage() {
                       </Link>
                     )}
 
-                    {isCustom && (
+                    {test.isRemedial && (
                       <button
-                        onClick={() => handleDelete(test.id)}
-                        title="Delete custom test"
+                        onClick={() => handleDeleteSprint(test.id)}
+                        title="Delete remedial sprint"
                         className="px-2.5 py-2 rounded-xl border border-slate-200 hover:bg-rose-50 hover:text-rose-600 text-slate-500 text-xs font-semibold cursor-pointer transition"
                       >
                         ✕

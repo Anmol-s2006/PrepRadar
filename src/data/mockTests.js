@@ -1,3 +1,4 @@
+import publishedPyqs from "./publishedPyqs.json";
 export const EXAM_CATEGORIES = [
   {
     id: "SSC",
@@ -6,6 +7,14 @@ export const EXAM_CATEGORIES = [
     positiveMarks: 2,
     negativeMarks: 0.5,
     description: "CGL, CHSL, CPO & MTS pattern mocks",
+  },
+  {
+    id: "TEACHER",
+    label: "Teacher Recruitment Exams",
+    defaultExam: "CTET",
+    positiveMarks: 2,
+    negativeMarks: 0.5,
+    description: "CTET, DSSSB, KVS & Other Teacher Recruitment pattern mocks",
   },
   {
     id: "Defence",
@@ -33,7 +42,7 @@ export const EXAM_CATEGORIES = [
   },
 ];
 
-export const mockTests = [
+export const builtInMockTests = [
   {
     id: "ssc-cgl-mini-1",
     category: "SSC",
@@ -408,6 +417,8 @@ export const mockTests = [
     ],
   },
 ];
+
+export const mockTests = [...publishedPyqs, ...builtInMockTests];
 
 export function getTestById(id) {
   return mockTests.find((test) => test.id === id);
