@@ -1,34 +1,18 @@
-import fs from "fs/promises";
-import path from "path";
 import { NextResponse } from "next/server";
 import { isAdminAuthorized } from "@/lib/adminAuth";
+import { createAdminClient } from "@/lib/supabase/admin";
 
-const PUBLISHED_FILE_PATH = path.join(
-  process.cwd(),
-  "src",
-  "data",
-  "publishedPyqs.json"
-);
+async function fetchAllOfficialTests(supabase) {
+  const { data, error } = await supabase
+    .from("official_tests")
+    .select("test_data")
+    .order("created_at", { ascending: false });
 
-async function readPublishedPyqs() {
-  try {
-    const raw = await fs.readFile(PUBLISHED_FILE_PATH, "utf8");
-    const parsed = JSON.parse(raw);
-    return Array.isArray(parsed) ? parsed : [];
-  } catch {
-    return [];
-  }
+  if (error) throw new Error(error.message);
+  return (data || []).map((row) => row.test_data);
 }
 
-async function writePublishedPyqs(tests) {
-  await fs.writeFile(
-    PUBLISHED_FILE_PATH,
-    JSON.stringify(tests, null, 2),
-    "utf8"
-  );
-}
-
-// Verify developer passkey & list currently published PYQs
+// Verify developer passkey & list currently published PYQs from PostgreSQL
 export async function GET(request) {
   if (!isAdminAuthorized(request)) {
     return NextResponse.json(
@@ -37,14 +21,23 @@ export async function GET(request) {
     );
   }
 
-  const published = await readPublishedPyqs();
-  return NextResponse.json({
-    authorized: true,
-    published,
-  });
+  try {
+    const supabase = createAdminClient();
+    const published = await fetchAllOfficialTests(supabase);
+
+    return NextResponse.json({
+      authorized: true,
+      published,
+    });
+  } catch (error) {
+    return NextResponse.json(
+      { error: error.message || "Failed to load published PYQs." },
+      { status: 500 }
+    );
+  }
 }
 
-// Publish a parsed PYQ globally into src/data/publishedPyqs.json
+// Publish extracted PYQ JSON directly into Supabase PostgreSQL (no PDF stored)
 export async function POST(request) {
   if (!isAdminAuthorized(request)) {
     return NextResponse.json(
@@ -63,34 +56,36 @@ export async function POST(request) {
       );
     }
 
-    const existing = await readPublishedPyqs();
-    const updated = [test, ...existing.filter((t) => t.id !== test.id)];
+    const supabase = createAdminClient();
 
-    await writePublishedPyqs(updated);
+    const { error: upsertError } = await supabase
+      .from("official_tests")
+      .upsert({
+        id: test.id,
+        category: test.category || "SSC",
+        exam: test.exam || "General",
+        title: test.title || "Official PYQ Mock",
+        test_data: test,
+      });
+
+    if (upsertError) throw new Error(upsertError.message);
+
+    const published = await fetchAllOfficialTests(supabase);
 
     return NextResponse.json({
       ok: true,
-      totalPublished: updated.length,
-      published: updated,
+      totalPublished: published.length,
+      published,
     });
   } catch (error) {
-    if (error?.code === "EROFS") {
-      return NextResponse.json(
-        {
-          error:
-            "Production hosting has a read-only filesystem. Publish locally in dev mode and push to GitHub, or connect a database like Supabase.",
-        },
-        { status: 500 }
-      );
-    }
     return NextResponse.json(
-      { error: error.message || "Failed to publish PYQ." },
+      { error: error.message || "Failed to publish PYQ to database." },
       { status: 500 }
     );
   }
 }
 
-// Remove a published PYQ by ID
+// Delete a published official PYQ from Supabase PostgreSQL
 export async function DELETE(request) {
   if (!isAdminAuthorized(request)) {
     return NextResponse.json(
@@ -101,14 +96,24 @@ export async function DELETE(request) {
 
   try {
     const { id } = await request.json();
-    const existing = await readPublishedPyqs();
-    const updated = existing.filter((t) => t.id !== id);
+    if (!id) {
+      return NextResponse.json({ error: "Missing test ID." }, { status: 400 });
+    }
 
-    await writePublishedPyqs(updated);
+    const supabase = createAdminClient();
+
+    const { error: deleteError } = await supabase
+      .from("official_tests")
+      .delete()
+      .eq("id", id);
+
+    if (deleteError) throw new Error(deleteError.message);
+
+    const published = await fetchAllOfficialTests(supabase);
 
     return NextResponse.json({
       ok: true,
-      published: updated,
+      published,
     });
   } catch (error) {
     return NextResponse.json(

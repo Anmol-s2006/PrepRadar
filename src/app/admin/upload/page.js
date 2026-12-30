@@ -161,7 +161,7 @@ export default function AdminUploadPage() {
 
       setPublishedList(json.published || []);
       setPublishSuccess(
-        `Published "${parsedTest.title}" to src/data/publishedPyqs.json! Every student can now attempt it.`
+        `Published "${parsedTest.title}" to Supabase PostgreSQL! It is now live for all students immediately.`
       );
       setParsedTest(null);
       setFile(null);
@@ -265,8 +265,8 @@ export default function AdminUploadPage() {
               Publish Official PYQ Mock Tests
             </h1>
             <p className="text-sm text-slate-600 mt-1">
-              Papers published here are written to src/data/publishedPyqs.json
-              and become available to all students.
+              Papers published here are written to Supabase PostgreSQL
+              and become available to all students immediately.
             </p>
           </div>
           <div className="flex gap-2">

@@ -5,6 +5,7 @@ import { mockTests } from "@/data/mockTests";
 import {
   getOverallLeaderboardFromDb,
   getTestLeaderboardFromDb,
+  getPublishedTestsFromDb,
 } from "@/lib/dbStore";
 
 function formatDuration(sec) {
@@ -23,10 +24,27 @@ function getRankBadge(rank) {
 }
 
 export default function LeaderboardCard({ currentUserId }) {
+  const [officialTests, setOfficialTests] = useState(mockTests);
   const [selectedBoard, setSelectedBoard] = useState("OVERALL");
   const [rows, setRows] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
+
+  useEffect(() => {
+    let cancelled = false;
+
+    getPublishedTestsFromDb()
+      .then((dbTests) => {
+        if (!cancelled) {
+          setOfficialTests([...dbTests, ...mockTests]);
+        }
+      })
+      .catch(() => {});
+
+    return () => {
+      cancelled = true;
+    };
+  }, []);
 
   useEffect(() => {
     let cancelled = false;
@@ -87,7 +105,7 @@ export default function LeaderboardCard({ currentUserId }) {
           className="rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-sm font-semibold text-slate-800 max-w-xs"
         >
           <option value="OVERALL">🏆 Overall All-India Rank</option>
-          {mockTests.map((t) => (
+          {officialTests.map((t) => (
             <option key={t.id} value={t.id}>
               {t.exam} — {t.title}
             </option>
@@ -212,7 +230,9 @@ export default function LeaderboardCard({ currentUserId }) {
                     </td>
                     <td className="p-3.5 font-mono text-xs text-slate-600">
                       {isOverall
-                        ? `${r.tests_taken} mock${Number(r.tests_taken) === 1 ? "" : "s"}`
+                        ? `${r.tests_taken} mock${
+                            Number(r.tests_taken) === 1 ? "" : "s"
+                          }`
                         : formatDuration(r.total_time_used_sec)}
                     </td>
                     <td className="p-3.5 text-right font-semibold text-slate-800">
