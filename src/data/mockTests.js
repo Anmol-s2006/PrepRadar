@@ -1,4 +1,4 @@
-//import publishedPyqs from "./publishedPyqs.json";
+import publishedPyqs from "./publishedPyqs.json";
 export const EXAM_CATEGORIES = [
   {
     id: "SSC",
@@ -418,7 +418,7 @@ export const builtInMockTests = [
   },
 ];
 
-export const mockTests = builtInMockTests;
+export const mockTests = [...publishedPyqs, ...builtInMockTests];
 
 export function getTestById(id) {
   return mockTests.find((test) => test.id === id);

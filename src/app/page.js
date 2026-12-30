@@ -8,7 +8,6 @@ import {
   deleteRemedialTestFromDb,
   getAttemptedTestIdsFromDb,
   getCurrentUserWithProfile,
-  getPublishedTestsFromDb,
   getRemedialTestsFromDb,
 } from "@/lib/dbStore";
 
@@ -24,20 +23,14 @@ export default function HomePage() {
   const [searchQuery, setSearchQuery] = useState("");
   const [user, setUser] = useState(null);
   const [profile, setProfile] = useState(null);
-  const [publishedTests, setPublishedTests] = useState([]);
   const [remedialTests, setRemedialTests] = useState([]);
   const [attemptedMap, setAttemptedMap] = useState({});
 
   useEffect(() => {
-    async function loadCatalogAndUser() {
+    async function loadUserData() {
       try {
-        const [officialDbTests, { user: currentUser, profile: currentProfile }] =
-          await Promise.all([
-            getPublishedTestsFromDb(),
-            getCurrentUserWithProfile(),
-          ]);
-
-        setPublishedTests(officialDbTests);
+        const { user: currentUser, profile: currentProfile } =
+          await getCurrentUserWithProfile();
         setUser(currentUser);
         setProfile(currentProfile);
 
@@ -50,16 +43,16 @@ export default function HomePage() {
           setAttemptedMap(attempts);
         }
       } catch (err) {
-        console.error("Failed to load catalog/user data:", err);
+        console.error("Failed to load user data:", err);
       }
     }
 
-    loadCatalogAndUser();
+    loadUserData();
   }, []);
 
   const allTests = useMemo(() => {
-    return [...publishedTests, ...mockTests, ...remedialTests];
-  }, [publishedTests, remedialTests]);
+    return [...mockTests, ...remedialTests];
+  }, [remedialTests]);
 
   const filteredTests = useMemo(() => {
     return allTests.filter((t) => {
@@ -94,7 +87,7 @@ export default function HomePage() {
       <Navbar
         user={user}
         profile={profile}
-        totalOfficialTests={publishedTests.length + mockTests.length}
+        totalOfficialTests={mockTests.length}
         onLoggedOut={() => {
           setUser(null);
           setProfile(null);

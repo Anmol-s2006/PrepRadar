@@ -186,45 +186,21 @@ export async function deleteRemedialTestFromDb(userId, testId) {
     .eq("user_id", userId);
 }
 
-export async function getPublishedTestsFromDb() {
-  const supabase = createClient();
-
-  const { data, error } = await supabase
-    .from("official_tests")
-    .select("test_data")
-    .order("created_at", { ascending: false });
-
-  if (error || !data) return [];
-  return data.map((row) => row.test_data);
-}
-
 export async function findTestByIdWithDb(id, userId) {
-  // 1. Check built-in starter mocks
   const staticTest = getTestById(id);
   if (staticTest) return staticTest;
 
-  const supabase = createClient();
-
-  // 2. Check developer-published official PYQs in PostgreSQL
-  const { data: official } = await supabase
-    .from("official_tests")
-    .select("test_data")
-    .eq("id", id)
-    .maybeSingle();
-
-  if (official?.test_data) return official.test_data;
-
-  // 3. Check student's personal AI Remedial Sprints
   if (!userId) return null;
 
-  const { data: custom } = await supabase
+  const supabase = createClient();
+  const { data } = await supabase
     .from("custom_tests")
     .select("test_data")
     .eq("id", id)
     .eq("user_id", userId)
     .maybeSingle();
 
-  return custom?.test_data || null;
+  return data?.test_data || null;
 }
 
 export async function getOverallLeaderboardFromDb() {
