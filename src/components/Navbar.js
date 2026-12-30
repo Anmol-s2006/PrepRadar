@@ -1,11 +1,17 @@
 "use client";
 
 import Link from "next/link";
-import { useRouter } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
 import { createClient } from "@/lib/supabase/client";
 
-export default function Navbar({ user, profile, totalOfficialTests, onLoggedOut }) {
+export default function Navbar({
+  user,
+  profile,
+  totalOfficialTests,
+  onLoggedOut,
+}) {
   const router = useRouter();
+  const pathname = usePathname();
 
   async function handleLogout() {
     const supabase = createClient();
@@ -17,23 +23,56 @@ export default function Navbar({ user, profile, totalOfficialTests, onLoggedOut 
   return (
     <nav className="bg-white border-b border-slate-200 sticky top-0 z-20">
       <div className="max-w-6xl mx-auto px-6 py-3.5 flex items-center justify-between gap-4">
-        <Link href="/" className="flex items-center gap-2.5">
-          <span className="w-8 h-8 rounded-lg bg-indigo-600 text-white font-bold flex items-center justify-center text-sm">
-            EA
-          </span>
-          <div>
-            <span className="font-bold text-lg tracking-tight text-slate-900">
-              ExamAI
+        <div className="flex items-center gap-6">
+          <Link href="/" className="flex items-center gap-2.5">
+            <span className="w-8 h-8 rounded-lg bg-indigo-600 text-white font-bold flex items-center justify-center text-sm">
+              EA
             </span>
-            <span className="hidden sm:inline-block ml-2 text-xs text-slate-500">
-              {totalOfficialTests} Official Tests Live
-            </span>
-          </div>
-        </Link>
+            <div>
+              <span className="font-bold text-lg tracking-tight text-slate-900">
+                ExamAI
+              </span>
+              <span className="hidden md:inline-block ml-2 text-xs text-slate-500">
+                {totalOfficialTests} Official Tests Live
+              </span>
+            </div>
+          </Link>
+
+          {user && (
+            <div className="hidden sm:flex items-center gap-1">
+              <Link
+                href="/"
+                className={`px-3 py-1.5 rounded-lg text-sm font-semibold transition ${
+                  pathname === "/"
+                    ? "bg-indigo-50 text-indigo-700"
+                    : "text-slate-600 hover:bg-slate-100"
+                }`}
+              >
+                Mocks
+              </Link>
+              <Link
+                href="/dashboard"
+                className={`px-3 py-1.5 rounded-lg text-sm font-semibold transition ${
+                  pathname === "/dashboard"
+                    ? "bg-indigo-50 text-indigo-700"
+                    : "text-slate-600 hover:bg-slate-100"
+                }`}
+              >
+                Dashboard &amp; AIR
+              </Link>
+            </div>
+          )}
+        </div>
 
         <div className="flex items-center gap-3">
           {user ? (
             <>
+              <Link
+                href="/dashboard"
+                className="sm:hidden px-3 py-1.5 rounded-lg bg-indigo-50 text-indigo-700 text-xs font-semibold"
+              >
+                Dashboard
+              </Link>
               <div className="text-right hidden sm:block">
                 <p className="text-sm font-bold text-slate-900 leading-tight">
                   {profile?.full_name || "Student"}

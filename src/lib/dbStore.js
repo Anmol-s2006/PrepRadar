@@ -18,7 +18,8 @@ export async function getCurrentUserWithProfile() {
   return {
     user,
     profile: profile || {
-      full_name: user.user_metadata?.full_name || user.email?.split("@")[0] || "Student",
+      full_name:
+        user.user_metadata?.full_name || user.email?.split("@")[0] || "Student",
       target_exam: user.user_metadata?.target_exam || "SSC",
     },
   };
@@ -50,6 +51,22 @@ export async function saveAttemptToDb(userId, test, payload, overall) {
   return data;
 }
 
+function mapAttemptRow(data) {
+  if (!data) return null;
+  return {
+    dbId: data.id,
+    testId: data.test_id,
+    submittedAt: data.submitted_at,
+    totalTimeUsedSec: data.total_time_used_sec,
+    answers: data.answers || {},
+    markedForReview: data.marked_for_review || {},
+    telemetry: data.telemetry || {},
+    attemptOrder: data.attempt_order || [],
+    aiReport: data.ai_report || null,
+    aiMeta: data.ai_meta || null,
+  };
+}
+
 export async function getLatestAttemptFromDb(userId, testId) {
   const supabase = createClient();
 
@@ -63,20 +80,37 @@ export async function getLatestAttemptFromDb(userId, testId) {
     .maybeSingle();
 
   if (error) throw new Error(error.message);
-  if (!data) return null;
+  return mapAttemptRow(data);
+}
 
-  return {
-    dbId: data.id,
-    testId: data.test_id,
-    submittedAt: data.submitted_at,
-    totalTimeUsedSec: data.total_time_used_sec,
-    answers: data.answers || {},
-    markedForReview: data.marked_for_review || {},
-    telemetry: data.telemetry || {},
-    attemptOrder: data.attempt_order || [],
-    aiReport: data.ai_report || null,
-    aiMeta: data.ai_meta || null,
-  };
+export async function getAttemptByIdFromDb(userId, attemptId) {
+  const supabase = createClient();
+
+  const { data, error } = await supabase
+    .from("attempts")
+    .select("*")
+    .eq("user_id", userId)
+    .eq("id", attemptId)
+    .maybeSingle();
+
+  if (error) throw new Error(error.message);
+  return mapAttemptRow(data);
+}
+
+export async function getAllUserAttemptsFromDb(userId) {
+  const supabase = createClient();
+
+  const { data, error } = await supabase
+    .from("attempts")
+    .select(
+      "id, test_id, test_title, exam, score, max_score, accuracy, total_time_used_sec, submitted_at"
+    )
+    .eq("user_id", userId)
+    .order("submitted_at", { ascending: false })
+    .limit(100);
+
+  if (error) throw new Error(error.message);
+  return data || [];
 }
 
 export async function saveAiReportToDb(attemptDbId, report, meta) {
@@ -167,4 +201,20 @@ export async function findTestByIdWithDb(id, userId) {
     .maybeSingle();
 
   return data?.test_data || null;
+}
+
+export async function getOverallLeaderboardFromDb() {
+  const supabase = createClient();
+  const { data, error } = await supabase.rpc("get_overall_leaderboard");
+  if (error) throw new Error(error.message);
+  return data || [];
+}
+
+export async function getTestLeaderboardFromDb(testId) {
+  const supabase = createClient();
+  const { data, error } = await supabase.rpc("get_test_leaderboard", {
+    p_test_id: testId,
+  });
+  if (error) throw new Error(error.message);
+  return data || [];
 }

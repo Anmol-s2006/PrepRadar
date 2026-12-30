@@ -1,11 +1,12 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { Suspense, useEffect, useMemo, useState } from "react";
 import Link from "next/link";
-import { useParams, useRouter } from "next/navigation";
+import { useParams, useRouter, useSearchParams } from "next/navigation";
 import { computeAnalytics } from "@/lib/analytics";
 import {
   findTestByIdWithDb,
+  getAttemptByIdFromDb,
   getCurrentUserWithProfile,
   getLatestAttemptFromDb,
   saveAiReportToDb,
@@ -20,9 +21,11 @@ function getStatusBadge(status) {
   return "bg-rose-100 text-rose-800";
 }
 
-export default function ResultPage() {
+function ResultPageContent() {
   const { id } = useParams();
   const router = useRouter();
+  const searchParams = useSearchParams();
+  const attemptId = searchParams.get("attemptId");
 
   const [user, setUser] = useState(null);
   const [test, setTest] = useState(null);
@@ -53,13 +56,14 @@ export default function ResultPage() {
       setTest(found);
 
       if (found) {
-        const latest = await getLatestAttemptFromDb(currentUser.id, found.id);
-        if (latest) {
-          setAttempt(latest);
-          if (latest.aiReport) {
-            setAiReport(latest.aiReport);
-            setAiMeta(latest.aiMeta);
-          }
+        const loadedAttempt = attemptId
+          ? await getAttemptByIdFromDb(currentUser.id, attemptId)
+          : await getLatestAttemptFromDb(currentUser.id, found.id);
+
+        if (loadedAttempt) {
+          setAttempt(loadedAttempt);
+          setAiReport(loadedAttempt.aiReport || null);
+          setAiMeta(loadedAttempt.aiMeta || null);
         }
       }
 
@@ -67,7 +71,7 @@ export default function ResultPage() {
     }
 
     init();
-  }, [id, router]);
+  }, [id, attemptId, router]);
 
   const analytics = useMemo(() => {
     if (!test || !attempt) return null;
@@ -99,7 +103,6 @@ export default function ResultPage() {
       setAiReport(json.report);
       setAiMeta(json.meta);
 
-      // Persist AI report to PostgreSQL so reloading costs 0 tokens
       await saveAiReportToDb(attempt.dbId, json.report, json.meta);
     } catch (err) {
       setAiError(err.message);
@@ -184,7 +187,13 @@ export default function ResultPage() {
               Saved in PostgreSQL • Deterministic Telemetry + AI Strategy Coach
             </p>
           </div>
-          <div className="flex gap-3">
+          <div className="flex flex-wrap gap-3">
+            <Link
+              href="/dashboard"
+              className="px-4 py-2 rounded-lg bg-slate-900 text-white text-sm font-semibold hover:bg-slate-800"
+            >
+              Dashboard &amp; AIR
+            </Link>
             <Link
               href={`/test/${test.id}`}
               className="px-4 py-2 rounded-lg bg-indigo-50 text-indigo-700 text-sm font-semibold hover:bg-indigo-100"
@@ -580,5 +589,19 @@ export default function ResultPage() {
         />
       )}
     </main>
+  );
+}
+
+export default function ResultPage() {
+  return (
+    <Suspense
+      fallback={
+        <div className="min-h-screen flex items-center justify-center bg-slate-50 text-slate-600">
+          Loading analytics...
+        </div>
+      }
+    >
+      <ResultPageContent />
+    </Suspense>
   );
 }
