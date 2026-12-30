@@ -3,11 +3,13 @@
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { EXAM_CATEGORIES, mockTests } from "@/data/mockTests";
+import Navbar from "@/components/Navbar";
 import {
-  deleteCustomTest,
-  getCustomTests,
-  hasAttemptedTest,
-} from "@/lib/testStore";
+  deleteRemedialTestFromDb,
+  getAttemptedTestIdsFromDb,
+  getCurrentUserWithProfile,
+  getRemedialTestsFromDb,
+} from "@/lib/dbStore";
 
 const TABS = [
   { id: "ALL", label: "All Exams" },
@@ -19,20 +21,33 @@ const TABS = [
 export default function HomePage() {
   const [activeTab, setActiveTab] = useState("ALL");
   const [searchQuery, setSearchQuery] = useState("");
+  const [user, setUser] = useState(null);
+  const [profile, setProfile] = useState(null);
   const [remedialTests, setRemedialTests] = useState([]);
   const [attemptedMap, setAttemptedMap] = useState({});
 
   useEffect(() => {
-    // Only keep personal remedial sprints from localStorage
-    const savedSprints = getCustomTests().filter((t) => t.isRemedial);
-    setRemedialTests(savedSprints);
+    async function loadUserData() {
+      try {
+        const { user: currentUser, profile: currentProfile } =
+          await getCurrentUserWithProfile();
+        setUser(currentUser);
+        setProfile(currentProfile);
 
-    const all = [...mockTests, ...savedSprints];
-    const map = {};
-    all.forEach((t) => {
-      map[t.id] = hasAttemptedTest(t.id);
-    });
-    setAttemptedMap(map);
+        if (currentUser) {
+          const [sprints, attempts] = await Promise.all([
+            getRemedialTestsFromDb(currentUser.id),
+            getAttemptedTestIdsFromDb(currentUser.id),
+          ]);
+          setRemedialTests(sprints);
+          setAttemptedMap(attempts);
+        }
+      } catch (err) {
+        console.error("Failed to load user data:", err);
+      }
+    }
+
+    loadUserData();
   }, []);
 
   const allTests = useMemo(() => {
@@ -61,49 +76,53 @@ export default function HomePage() {
     });
   }, [allTests, activeTab, searchQuery]);
 
-  function handleDeleteSprint(id) {
-    const updated = deleteCustomTest(id).filter((t) => t.isRemedial);
-    setRemedialTests(updated);
+  async function handleDeleteSprint(id) {
+    if (!user) return;
+    await deleteRemedialTestFromDb(user.id, id);
+    setRemedialTests((prev) => prev.filter((t) => t.id !== id));
   }
 
   return (
     <main className="min-h-screen bg-slate-50 text-slate-900">
-      {/* Clean Student Navbar (No public upload button) */}
-      <nav className="bg-white border-b border-slate-200 sticky top-0 z-20">
-        <div className="max-w-6xl mx-auto px-6 py-3.5 flex items-center justify-between gap-4">
-          <div className="flex items-center gap-2.5">
-            <span className="w-8 h-8 rounded-lg bg-indigo-600 text-white font-bold flex items-center justify-center text-sm">
-              EA
-            </span>
-            <div>
-              <span className="font-bold text-lg tracking-tight">ExamAI</span>
-              <span className="hidden sm:inline-block ml-2 text-xs text-slate-500">
-                Smart CBT Test Series &amp; AI Coach
-              </span>
-            </div>
-          </div>
-
-          <span className="text-xs font-semibold px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200">
-            {mockTests.length} Official Tests Live
-          </span>
-        </div>
-      </nav>
+      <Navbar
+        user={user}
+        profile={profile}
+        totalOfficialTests={mockTests.length}
+        onLoggedOut={() => {
+          setUser(null);
+          setProfile(null);
+          setRemedialTests([]);
+          setAttemptedMap({});
+        }}
+      />
 
       <div className="max-w-6xl mx-auto px-6 py-10 space-y-8">
         {/* Hero Banner */}
-        <header className="rounded-2xl bg-slate-900 text-white p-7 space-y-2">
-          <span className="inline-block px-3 py-1 text-xs font-semibold rounded-full bg-indigo-500/20 text-indigo-300">
-            Multi-Exam Mock Series + AI Behavioral Telemetry
-          </span>
-          <h1 className="text-3xl font-bold tracking-tight">
-            Practice Like Testbook. Diagnose Like a Topper.
-          </h1>
-          <p className="text-sm text-slate-300 max-w-2xl leading-relaxed">
-            Attempt official full-pattern mocks and Previous Year Papers across
-            SSC, Defence, Banking, and Railways — with per-question time traps,
-            option-switch tracking, custom AI strategy, and 5-minute Remedial
-            Sprints.
-          </p>
+        <header className="rounded-2xl bg-slate-900 text-white p-7 flex flex-col md:flex-row md:items-center justify-between gap-6">
+          <div className="space-y-2 max-w-2xl">
+            <span className="inline-block px-3 py-1 text-xs font-semibold rounded-full bg-indigo-500/20 text-indigo-300">
+              Multi-Exam Mock Series + AI Behavioral Telemetry
+            </span>
+            <h1 className="text-3xl font-bold tracking-tight">
+              {user
+                ? `Welcome back, ${profile?.full_name || "Aspirant"}`
+                : "Practice Like Testbook. Diagnose Like a Topper."}
+            </h1>
+            <p className="text-sm text-slate-300 leading-relaxed">
+              Attempt official mocks and Previous Year Papers across SSC,
+              Defence, Banking, and Railways — every attempt, time trap, and AI
+              strategy report is saved to your student account.
+            </p>
+          </div>
+
+          {!user && (
+            <Link
+              href="/login"
+              className="shrink-0 px-5 py-3 rounded-xl bg-white text-slate-900 hover:bg-indigo-50 font-bold text-sm text-center transition"
+            >
+              Sign Up Free →
+            </Link>
+          )}
         </header>
 
         {/* Exam Category Filter Bar + Search */}
@@ -141,7 +160,9 @@ export default function HomePage() {
           <div className="bg-white rounded-2xl border border-slate-200 p-10 text-center space-y-2">
             <p className="text-slate-600 font-medium">
               {activeTab === "REMEDIAL"
-                ? "No Remedial Sprints yet. Finish any mock test and launch a 5-min sprint from your analytics page."
+                ? user
+                  ? "No Remedial Sprints yet. Finish any mock test and launch a 5-min sprint from your analytics page."
+                  : "Log in to view and save your personal AI Remedial Sprints."
                 : "No official tests published in this section yet."}
             </p>
           </div>

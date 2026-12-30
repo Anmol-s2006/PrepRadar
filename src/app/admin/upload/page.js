@@ -22,8 +22,8 @@ export default function AdminUploadPage() {
   const [category, setCategory] = useState("SSC");
   const [exam, setExam] = useState("SSC CGL");
   const [title, setTitle] = useState("");
-  const [maxQuestions, setMaxQuestions] = useState(10);
-  const [durationMinutes, setDurationMinutes] = useState(12);
+  const [maxQuestions, setMaxQuestions] = useState(100);
+  const [durationMinutes, setDurationMinutes] = useState(60);
   const [positiveMarks, setPositiveMarks] = useState(2);
   const [negativeMarks, setNegativeMarks] = useState(0.5);
 
@@ -390,12 +390,12 @@ export default function AdminUploadPage() {
 
             <div>
               <label className="block text-xs font-semibold text-slate-600 mb-1">
-                Max Questions (3–25)
+                Max Questions (3–200)
               </label>
               <input
                 type="number"
                 min={3}
-                max={25}
+                max={200}
                 value={maxQuestions}
                 onChange={(e) => setMaxQuestions(Number(e.target.value))}
                 className="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm"
@@ -409,7 +409,7 @@ export default function AdminUploadPage() {
               <input
                 type="number"
                 min={1}
-                max={180}
+                max={300}
                 value={durationMinutes}
                 onChange={(e) => setDurationMinutes(Number(e.target.value))}
                 className="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm"

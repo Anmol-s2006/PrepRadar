@@ -3,8 +3,14 @@
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { useParams, useRouter } from "next/navigation";
-import { findTestByIdClient, saveCustomTest } from "@/lib/testStore";
 import { computeAnalytics } from "@/lib/analytics";
+import {
+  findTestByIdWithDb,
+  getCurrentUserWithProfile,
+  getLatestAttemptFromDb,
+  saveAiReportToDb,
+  saveRemedialTestToDb,
+} from "@/lib/dbStore";
 import AnalyticsCharts from "@/components/AnalyticsCharts";
 import DoubtModal from "@/components/DoubtModal";
 
@@ -18,44 +24,50 @@ export default function ResultPage() {
   const { id } = useParams();
   const router = useRouter();
 
+  const [user, setUser] = useState(null);
   const [test, setTest] = useState(null);
   const [loaded, setLoaded] = useState(false);
   const [attempt, setAttempt] = useState(null);
 
-  // AI Strategy Report state
   const [aiReport, setAiReport] = useState(null);
   const [aiMeta, setAiMeta] = useState(null);
   const [loadingAI, setLoadingAI] = useState(false);
   const [aiError, setAiError] = useState("");
 
-  // Remedial Sprint state
   const [creatingSprint, setCreatingSprint] = useState(false);
   const [sprintError, setSprintError] = useState("");
 
-  // Doubt Solver modal state
   const [activeDoubtRow, setActiveDoubtRow] = useState(null);
 
   useEffect(() => {
-    const found = findTestByIdClient(id);
-    setTest(found);
-    setLoaded(true);
-
-    if (!found) return;
-
-    const saved = localStorage.getItem(`examai_attempt_${found.id}`);
-    if (saved) {
-      const parsed = JSON.parse(saved);
-      setAttempt(parsed);
-
-      const cacheKey = `examai_ai_${found.id}_${parsed.submittedAt}`;
-      const cachedReport = localStorage.getItem(cacheKey);
-      if (cachedReport) {
-        const parsedCache = JSON.parse(cachedReport);
-        setAiReport(parsedCache.report);
-        setAiMeta(parsedCache.meta);
+    async function init() {
+      const { user: currentUser } = await getCurrentUserWithProfile();
+      if (!currentUser) {
+        router.replace(`/login?next=/result/${id}`);
+        return;
       }
+
+      setUser(currentUser);
+
+      const found = await findTestByIdWithDb(id, currentUser.id);
+      setTest(found);
+
+      if (found) {
+        const latest = await getLatestAttemptFromDb(currentUser.id, found.id);
+        if (latest) {
+          setAttempt(latest);
+          if (latest.aiReport) {
+            setAiReport(latest.aiReport);
+            setAiMeta(latest.aiMeta);
+          }
+        }
+      }
+
+      setLoaded(true);
     }
-  }, [id]);
+
+    init();
+  }, [id, router]);
 
   const analytics = useMemo(() => {
     if (!test || !attempt) return null;
@@ -65,15 +77,10 @@ export default function ResultPage() {
   async function handleGenerateAI(forceRefresh = false) {
     if (!analytics || !attempt || !test) return;
 
-    const cacheKey = `examai_ai_${test.id}_${attempt.submittedAt}`;
-    if (!forceRefresh) {
-      const cached = localStorage.getItem(cacheKey);
-      if (cached) {
-        const parsed = JSON.parse(cached);
-        setAiReport(parsed.report);
-        setAiMeta(parsed.meta);
-        return;
-      }
+    if (!forceRefresh && attempt.aiReport) {
+      setAiReport(attempt.aiReport);
+      setAiMeta(attempt.aiMeta);
+      return;
     }
 
     setLoadingAI(true);
@@ -91,7 +98,9 @@ export default function ResultPage() {
 
       setAiReport(json.report);
       setAiMeta(json.meta);
-      localStorage.setItem(cacheKey, JSON.stringify(json));
+
+      // Persist AI report to PostgreSQL so reloading costs 0 tokens
+      await saveAiReportToDb(attempt.dbId, json.report, json.meta);
     } catch (err) {
       setAiError(err.message);
     } finally {
@@ -100,7 +109,7 @@ export default function ResultPage() {
   }
 
   async function handleLaunchRemedialSprint() {
-    if (!analytics || !test) return;
+    if (!analytics || !test || !user) return;
     setCreatingSprint(true);
     setSprintError("");
 
@@ -121,7 +130,7 @@ export default function ResultPage() {
       const json = await res.json();
       if (!res.ok) throw new Error(json.error || "Failed to build sprint.");
 
-      saveCustomTest(json.test);
+      await saveRemedialTestToDb(user.id, json.test);
       router.push(`/test/${json.test.id}`);
     } catch (err) {
       setSprintError(err.message);
@@ -132,7 +141,7 @@ export default function ResultPage() {
   if (!loaded) {
     return (
       <div className="min-h-screen flex items-center justify-center bg-slate-50 text-slate-600">
-        Loading analytics...
+        Loading your analytics from database...
       </div>
     );
   }
@@ -144,7 +153,7 @@ export default function ResultPage() {
   if (!attempt || !analytics) {
     return (
       <div className="min-h-screen flex flex-col items-center justify-center bg-slate-50 text-slate-900 gap-4">
-        <p className="text-lg">No attempt found for this test yet.</p>
+        <p className="text-lg">No saved attempt found for this test yet.</p>
         <Link
           href={`/test/${test.id}`}
           className="px-5 py-2.5 bg-indigo-600 text-white rounded-xl font-semibold"
@@ -172,7 +181,7 @@ export default function ResultPage() {
               )}
             </div>
             <p className="text-sm text-slate-500 mt-1">
-              Deterministic telemetry + AI Strategy Coach + Trap-Aware Doubt Solver
+              Saved in PostgreSQL • Deterministic Telemetry + AI Strategy Coach
             </p>
           </div>
           <div className="flex gap-3">
@@ -341,8 +350,8 @@ export default function ResultPage() {
             <p className="text-sm text-slate-600">
               Click <strong>Generate AI Analysis &amp; Strategy</strong> to get
               personalized section tips, optimal section attempt order, time
-              caps, and a 3-day improvement plan based on your exact behavior
-              tags.
+              caps, and a 3-day improvement plan — saved automatically to your
+              account.
             </p>
           )}
 
@@ -493,7 +502,7 @@ export default function ResultPage() {
               {aiMeta && (
                 <p className="text-[11px] text-slate-400 text-right">
                   Generated by {aiMeta.model} • Key slot #{aiMeta.keySlotUsed} of{" "}
-                  {aiMeta.totalKeysConfigured} (cached locally)
+                  {aiMeta.totalKeysConfigured} (saved in PostgreSQL)
                 </p>
               )}
             </div>
@@ -507,7 +516,8 @@ export default function ResultPage() {
               Per-Question Telemetry &amp; Trap-Aware Doubt Solver
             </h2>
             <p className="text-xs text-slate-500 mt-0.5">
-              Click AI Doubt on any question to see why your pick was a trap and the fastest shortcut.
+              Click AI Doubt on any question to see why your pick was a trap and
+              the fastest shortcut.
             </p>
           </div>
           <table className="w-full text-left text-sm">
@@ -561,7 +571,6 @@ export default function ResultPage() {
         </section>
       </div>
 
-      {/* Trap-Aware Doubt Modal */}
       {activeDoubtRow && (
         <DoubtModal
           exam={test.exam}

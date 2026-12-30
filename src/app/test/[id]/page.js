@@ -2,14 +2,23 @@
 
 import { useEffect, useRef, useState } from "react";
 import { useParams, useRouter } from "next/navigation";
-import { findTestByIdClient } from "@/lib/testStore";
+import { computeAnalytics } from "@/lib/analytics";
+import {
+  findTestByIdWithDb,
+  getCurrentUserWithProfile,
+  saveAttemptToDb,
+} from "@/lib/dbStore";
 
 export default function TestPage() {
   const { id } = useParams();
   const router = useRouter();
 
+  const [user, setUser] = useState(null);
   const [test, setTest] = useState(null);
   const [loaded, setLoaded] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
+  const [submitError, setSubmitError] = useState("");
+
   const [currentIndex, setCurrentIndex] = useState(0);
   const [answers, setAnswers] = useState({});
   const [markedForReview, setMarkedForReview] = useState({});
@@ -20,31 +29,42 @@ export default function TestPage() {
   const attemptOrderRef = useRef([]);
   const hasSubmittedRef = useRef(false);
 
-  // Load static OR AI-generated test safely on the client
   useEffect(() => {
-    const found = findTestByIdClient(id);
-    setTest(found);
-    setLoaded(true);
+    async function init() {
+      const { user: currentUser } = await getCurrentUserWithProfile();
+      if (!currentUser) {
+        router.replace(`/login?next=/test/${id}`);
+        return;
+      }
 
-    if (!found) return;
+      setUser(currentUser);
 
-    setTimeLeft(found.durationMinutes * 60);
-    hasSubmittedRef.current = false;
+      const found = await findTestByIdWithDb(id, currentUser.id);
+      setTest(found);
+      setLoaded(true);
 
-    const initial = {};
-    found.questions.forEach((q, idx) => {
-      initial[q.id] = {
-        timeSpentMs: 0,
-        visits: idx === 0 ? 1 : 0,
-        visited: idx === 0,
-        optionHistory: [],
-      };
-    });
+      if (!found) return;
 
-    telemetryRef.current = initial;
-    attemptOrderRef.current = [found.questions[0].id];
-    questionStartRef.current = Date.now();
-  }, [id]);
+      setTimeLeft(found.durationMinutes * 60);
+      hasSubmittedRef.current = false;
+
+      const initial = {};
+      found.questions.forEach((q, idx) => {
+        initial[q.id] = {
+          timeSpentMs: 0,
+          visits: idx === 0 ? 1 : 0,
+          visited: idx === 0,
+          optionHistory: [],
+        };
+      });
+
+      telemetryRef.current = initial;
+      attemptOrderRef.current = [found.questions[0].id];
+      questionStartRef.current = Date.now();
+    }
+
+    init();
+  }, [id, router]);
 
   function flushCurrentQuestionTime(qId) {
     const now = Date.now();
@@ -73,9 +93,11 @@ export default function TestPage() {
     setCurrentIndex(nextIndex);
   }
 
-  function handleSubmit() {
-    if (!test || hasSubmittedRef.current) return;
+  async function handleSubmit() {
+    if (!test || !user || hasSubmittedRef.current) return;
     hasSubmittedRef.current = true;
+    setSubmitting(true);
+    setSubmitError("");
 
     const currentQ = test.questions[currentIndex];
     flushCurrentQuestionTime(currentQ.id);
@@ -90,11 +112,17 @@ export default function TestPage() {
       attemptOrder: attemptOrderRef.current,
     };
 
-    localStorage.setItem(`examai_attempt_${test.id}`, JSON.stringify(payload));
-    router.push(`/result/${test.id}`);
+    try {
+      const { overall } = computeAnalytics(test, payload);
+      await saveAttemptToDb(user.id, test, payload, overall);
+      router.push(`/result/${test.id}`);
+    } catch (err) {
+      hasSubmittedRef.current = false;
+      setSubmitting(false);
+      setSubmitError(err.message || "Failed to save attempt to database.");
+    }
   }
 
-  // Countdown timer starts once test loads
   useEffect(() => {
     if (!test) return;
 
@@ -112,7 +140,6 @@ export default function TestPage() {
     return () => clearInterval(interval);
   }, [test]);
 
-  // Auto-submit when timer reaches 0
   useEffect(() => {
     if (timeLeft === 0 && test) {
       handleSubmit();
@@ -221,12 +248,19 @@ export default function TestPage() {
 
           <button
             onClick={handleSubmit}
-            className="bg-indigo-600 hover:bg-indigo-700 text-white font-semibold px-4 py-2 rounded-lg text-sm cursor-pointer"
+            disabled={submitting}
+            className="bg-indigo-600 hover:bg-indigo-700 disabled:opacity-50 text-white font-semibold px-4 py-2 rounded-lg text-sm cursor-pointer"
           >
-            Submit Test
+            {submitting ? "Saving..." : "Submit Test"}
           </button>
         </div>
       </header>
+
+      {submitError && (
+        <div className="bg-rose-50 border-b border-rose-200 px-6 py-2 text-xs text-rose-700 font-medium">
+          Error saving attempt: {submitError}
+        </div>
+      )}
 
       {/* Section Tabs */}
       <div className="bg-white border-b border-slate-200 px-6 py-2 flex gap-2 overflow-x-auto">

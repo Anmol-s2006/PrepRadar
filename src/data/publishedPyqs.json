@@ -1,1 +1,1819 @@
-[]
+[
+  {
+    "id": "pyq-1798575302367",
+    "category": "Defence",
+    "testType": "AI PYQ",
+    "isPyqParsed": true,
+    "title": "CDS-2-2026-English-Question-Paper",
+    "exam": "UPSC CDS",
+    "durationMinutes": 120,
+    "positiveMarks": 0.833,
+    "negativeMarks": 0.278,
+    "sections": [
+      "English"
+    ],
+    "questions": [
+      {
+        "section": "English",
+        "topic": "Vocabulary - Word Pairs",
+        "difficulty": "Medium",
+        "question": "Presumptive and Presumptuous",
+        "options": [
+          "Presumptive means something likely to be true, and Presumptuous means to be disrespectfully bold",
+          "Presumptive means to be disrespectfully bold, and Presumptuous means something likely to be true",
+          "Presumptive means to exist, and Presumptuous means something very important",
+          "Presumptive means something very important, and Presumptuous means to exist"
+        ],
+        "correctIndex": 0,
+        "explanation": "Presumptive means providing a reasonable basis for belief; presumptuous means failing to observe the limits of what is permitted or appropriate.",
+        "id": "pyq_1"
+      },
+      {
+        "section": "English",
+        "topic": "Vocabulary - Word Pairs",
+        "difficulty": "Medium",
+        "question": "Tempestuous and Temperamental",
+        "options": [
+          "Tempestuous means unpredictable behaviour, and Temperamental means displaying violent behaviour",
+          "Tempestuous means displaying violent behaviour, and Temperamental means unpredictable behaviour",
+          "Tempestuous means transitory, and Temperamental means determined by temperature",
+          "Tempestuous means determined by temperature, and Temperamental means transitory"
+        ],
+        "correctIndex": 1,
+        "explanation": "Tempestuous means characterized by strong and turbulent or conflicting emotion (violent), while temperamental relates to temperament (unpredictable/moody).",
+        "id": "pyq_2"
+      },
+      {
+        "section": "English",
+        "topic": "Vocabulary - Word Pairs",
+        "difficulty": "Medium",
+        "question": "Voyager and Voyeur",
+        "options": [
+          "Voyager means a travel writer, and Voyeur means an emotionally vulnerable person",
+          "Voyager means an emotionally vulnerable person, and Voyeur means a travel writer",
+          "Voyager means a person who enjoys watching the private life of others, and Voyeur means a traveller",
+          "Voyager means a traveller, and Voyeur means a person who enjoys watching the private life of others"
+        ],
+        "correctIndex": 3,
+        "explanation": "A voyager is a traveller, and a voyeur is someone who gains sexual or general pleasure from watching others covertly.",
+        "id": "pyq_3"
+      },
+      {
+        "section": "English",
+        "topic": "Vocabulary - Word Pairs",
+        "difficulty": "Easy",
+        "question": "Differ and Defer",
+        "options": [
+          "Differ means to diffuse, and Defer means to be respectful",
+          "Differ means to be respectful, and Defer means to diffuse",
+          "Differ means to be different from something, and Defer means to delay action",
+          "Differ means to delay action, and Defer means to be different from something"
+        ],
+        "correctIndex": 2,
+        "explanation": "To differ is to be unlike or dissimilar; to defer means to put off (an action) to a later time.",
+        "id": "pyq_4"
+      },
+      {
+        "section": "English",
+        "topic": "Vocabulary - Word Pairs",
+        "difficulty": "Easy",
+        "question": "Elegy and Eulogy",
+        "options": [
+          "Elegy means a mournful poem, and Eulogy means a tribute to the dead",
+          "Elegy means a tribute to the dead, and Eulogy means a mournful poem",
+          "Elegy means an inscription on a gravestone, and Eulogy means a contemptuous utterance",
+          "Elegy means an allegation, and Eulogy means an inscription on the gravestone"
+        ],
+        "correctIndex": 0,
+        "explanation": "An elegy is a poem of serious reflection (mournful poem), and a eulogy is a speech or piece of writing that praises someone highly (tribute to the dead).",
+        "id": "pyq_5"
+      },
+      {
+        "section": "English",
+        "topic": "Vocabulary - Word Pairs",
+        "difficulty": "Medium",
+        "question": "Concord and Concourse",
+        "options": [
+          "Concord means unity and harmony, and Concourse means the large open space in a building for people to gather",
+          "Concord means convergence, and Concourse means to move jointly",
+          "Concord means collaboration, and Concourse means goodwill",
+          "Concord means to cohere, and Concourse means to unify diverse positions"
+        ],
+        "correctIndex": 0,
+        "explanation": "Concord denotes harmony or agreement, while a concourse is a large open area where crowds gather.",
+        "id": "pyq_6"
+      },
+      {
+        "section": "English",
+        "topic": "Vocabulary - Word Pairs",
+        "difficulty": "Medium",
+        "question": "Edify and Educe",
+        "options": [
+          "Edify means to be elated, and Educe means to subtract",
+          "Edify means to improve and uplift, and Educe means to extract information",
+          "Edify means to enlighten, and Educe means to reduce",
+          "Edify means to delight, and Educe means to be tolerant"
+        ],
+        "correctIndex": 1,
+        "explanation": "Edify means to instruct or improve morally or intellectually; educe means to bring out or develop from a latent potential (extract).",
+        "id": "pyq_7"
+      },
+      {
+        "section": "English",
+        "topic": "Vocabulary - Word Pairs",
+        "difficulty": "Medium",
+        "question": "Flaunt and Flinch",
+        "options": [
+          "Flaunt means to be flamboyant, and Flinch means to be impertinent",
+          "Flaunt means to strut about, and Flinch means to boast",
+          "Flaunt means to display with flamboyance, and Flinch means to shy away",
+          "Flaunt means to exhibit, and Flinch means to breach"
+        ],
+        "correctIndex": 2,
+        "explanation": "Flaunt means to show off (display with flamboyance), and flinch means to make a quick, nervous movement as an instinctive reaction (shy away).",
+        "id": "pyq_8"
+      },
+      {
+        "section": "English",
+        "topic": "Vocabulary - Word Pairs",
+        "difficulty": "Medium",
+        "question": "Ingenious and Ingenuous",
+        "options": [
+          "Ingenious means to be resourceful, and Ingenuous means to be rooted",
+          "Ingenious means to be artless, and Ingenuous means to be inventive",
+          "Ingenious means to be naturally talented, and Ingenuous means to be genuine",
+          "Ingenious means to be creative, and Ingenuous means to be naively trusting"
+        ],
+        "correctIndex": 3,
+        "explanation": "Ingenious means clever, original, and inventive; ingenuous means innocent and unsuspecting.",
+        "id": "pyq_9"
+      },
+      {
+        "section": "English",
+        "topic": "Vocabulary - Word Pairs",
+        "difficulty": "Medium",
+        "question": "Nefarious and Nebulous",
+        "options": [
+          "Nefarious means scandalous, and Nebulous means indistinct",
+          "Nefarious means destitute, and Nebulous means vague",
+          "Nefarious means wicked, and Nebulous means unpleasant",
+          "Nefarious means fastidious, and Nebulous means exposed"
+        ],
+        "correctIndex": 0,
+        "explanation": "Nefarious means wicked or criminal, and nebulous means cloudy, hazy, or indistinct.",
+        "id": "pyq_10"
+      },
+      {
+        "section": "English",
+        "topic": "Synonyms",
+        "difficulty": "Easy",
+        "question": "As a child she displayed a precocious talent for music.",
+        "options": [
+          "mildly unobtrusive",
+          "unusually advanced",
+          "markedly reluctant",
+          "somewhat diffident"
+        ],
+        "correctIndex": 1,
+        "explanation": "Precocious describes a child who has developed certain abilities or proclivities at an earlier age than usual (unusually advanced).",
+        "id": "pyq_11"
+      },
+      {
+        "section": "English",
+        "topic": "Synonyms",
+        "difficulty": "Easy",
+        "question": "He spoke with a tremulous voice.",
+        "options": [
+          "steady",
+          "quivering",
+          "sturdy",
+          "calm"
+        ],
+        "correctIndex": 1,
+        "explanation": "Tremulous means shaking or quivering slightly.",
+        "id": "pyq_12"
+      },
+      {
+        "section": "English",
+        "topic": "Synonyms",
+        "difficulty": "Easy",
+        "question": "These days there is a lot of gratuitous violence on television.",
+        "options": [
+          "unjustified",
+          "gratifying",
+          "grating",
+          "unqualified"
+        ],
+        "correctIndex": 0,
+        "explanation": "Gratuitous means uncalled for; lacking good reason; unwarranted (unjustified).",
+        "id": "pyq_13"
+      },
+      {
+        "section": "English",
+        "topic": "Synonyms",
+        "difficulty": "Medium",
+        "question": "His incendiary remarks precipitated disaffection among the group.",
+        "options": [
+          "insensitive",
+          "boastful",
+          "sequestering",
+          "provocative"
+        ],
+        "correctIndex": 3,
+        "explanation": "Incendiary remarks are designed to cause rebellion or strife (provocative).",
+        "id": "pyq_14"
+      },
+      {
+        "section": "English",
+        "topic": "Synonyms",
+        "difficulty": "Medium",
+        "question": "Her career as a gymnast has been blighted by the decisions taken by her coach.",
+        "options": [
+          "shortened",
+          "ruined",
+          "extended",
+          "accelerated"
+        ],
+        "correctIndex": 1,
+        "explanation": "To be blighted means to have a detrimental effect on; to spoil or ruin.",
+        "id": "pyq_15"
+      },
+      {
+        "section": "English",
+        "topic": "Synonyms",
+        "difficulty": "Medium",
+        "question": "The office staff were left absolutely nonplussed by the unexpected question posed by the boss.",
+        "options": [
+          "exacerbated",
+          "disaffected",
+          "perplexed",
+          "petrified"
+        ],
+        "correctIndex": 2,
+        "explanation": "Nonplussed means so surprised and confused that one is unsure how to react (perplexed).",
+        "id": "pyq_16"
+      },
+      {
+        "section": "English",
+        "topic": "Synonyms",
+        "difficulty": "Easy",
+        "question": "He had not completed the mandatory training for his promotion to the level of senior manager.",
+        "options": [
+          "perfunctory",
+          "compulsory",
+          "recommendatory",
+          "introductory"
+        ],
+        "correctIndex": 1,
+        "explanation": "Mandatory means required by laws or rules (compulsory).",
+        "id": "pyq_17"
+      },
+      {
+        "section": "English",
+        "topic": "Synonyms",
+        "difficulty": "Medium",
+        "question": "One ought not to be dogmatic about one's beliefs.",
+        "options": [
+          "rigid",
+          "amenable",
+          "deterministic",
+          "unassuming"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dogmatic means inclined to lay down principles as undeniably true, often perceived as rigid or inflexible.",
+        "id": "pyq_18"
+      },
+      {
+        "section": "English",
+        "topic": "Synonyms",
+        "difficulty": "Easy",
+        "question": "Guests visiting the professor are inevitably treated to a scrumptious meal.",
+        "options": [
+          "lavish",
+          "sustainable",
+          "delectable",
+          "abstemious"
+        ],
+        "correctIndex": 2,
+        "explanation": "Scrumptious means extremely tasty or delicious (delectable).",
+        "id": "pyq_19"
+      },
+      {
+        "section": "English",
+        "topic": "Synonyms",
+        "difficulty": "Medium",
+        "question": "The menu for the birthday party comprised only savoury items, which took the gathered children by surprise.",
+        "options": [
+          "salty",
+          "blanched",
+          "sugary",
+          "spicy"
+        ],
+        "correctIndex": 0,
+        "explanation": "Savoury items are typically salty or spicy rather than sweet.",
+        "id": "pyq_20"
+      },
+      {
+        "section": "English",
+        "topic": "One-Word Substitutions & Meanings",
+        "difficulty": "Medium",
+        "question": "Codex",
+        "options": [
+          "an ancient manuscript in book form",
+          "a member of a monastic community",
+          "an algorithm for cracking codes",
+          "an ancient time-measuring device"
+        ],
+        "correctIndex": 0,
+        "explanation": "A codex is an ancient manuscript text in book format.",
+        "id": "pyq_21"
+      },
+      {
+        "section": "English",
+        "topic": "One-Word Substitutions & Meanings",
+        "difficulty": "Medium",
+        "question": "Ergonomics",
+        "options": [
+          "the study of market relations",
+          "the non SI unit for energy",
+          "the study of human efficiency in the workplace",
+          "the study of agricultural economics"
+        ],
+        "correctIndex": 2,
+        "explanation": "Ergonomics is the study of people's efficiency in their working environment.",
+        "id": "pyq_22"
+      },
+      {
+        "section": "English",
+        "topic": "One-Word Substitutions & Meanings",
+        "difficulty": "Hard",
+        "question": "Sobriquet",
+        "options": [
+          "a thin broth or gruel",
+          "an assumed name",
+          "a broken piece of glass",
+          "an image or likeness of something"
+        ],
+        "correctIndex": 1,
+        "explanation": "A sobriquet is a nickname or a descriptive name assumed by or given to someone.",
+        "id": "pyq_23"
+      },
+      {
+        "section": "English",
+        "topic": "One-Word Substitutions & Meanings",
+        "difficulty": "Medium",
+        "question": "Viticulture",
+        "options": [
+          "the making of vinegar",
+          "the activation of any fermentable liquid",
+          "the process of making wine",
+          "the cultivation of grapevines"
+        ],
+        "correctIndex": 3,
+        "explanation": "Viticulture is the cultivation and harvesting of grapes.",
+        "id": "pyq_24"
+      },
+      {
+        "section": "English",
+        "topic": "One-Word Substitutions & Meanings",
+        "difficulty": "Medium",
+        "question": "Communiqué",
+        "options": [
+          "Official order with retrospective effect",
+          "Official order with prospective effect",
+          "Official retraction of an order",
+          "Official announcement or statement"
+        ],
+        "correctIndex": 3,
+        "explanation": "A communiqué is an official announcement or statement, especially one issued to the media.",
+        "id": "pyq_25"
+      },
+      {
+        "section": "English",
+        "topic": "Vocabulary",
+        "difficulty": "Medium",
+        "question": "Sub-judice",
+        "options": [
+          "Matter under judicial consideration",
+          "Not showing or allowing any doubt regarding the legality of a matter",
+          "Legal authority over an important matter",
+          "A view that is untenable in the eyes of law"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sub-judice means under judicial consideration and prohibited from public discussion elsewhere.",
+        "id": "pyq_26"
+      },
+      {
+        "section": "English",
+        "topic": "Vocabulary",
+        "difficulty": "Medium",
+        "question": "Manifesto",
+        "options": [
+          "Written, printed or typed copy of words that have been spoken",
+          "Written statements that describe the policies, goals, and positions of a person or group",
+          "Written laws that are formally created by a government",
+          "Written description of an organisation's functions and responsibilities"
+        ],
+        "correctIndex": 1,
+        "explanation": "A manifesto is a published declaration of the intentions, motives, or views of the issuer.",
+        "id": "pyq_27"
+      },
+      {
+        "section": "English",
+        "topic": "Vocabulary",
+        "difficulty": "Medium",
+        "question": "Tapestry",
+        "options": [
+          "An engraved design on the surface of a plate",
+          "An artwork using various materials",
+          "A hand-dyed painting on fabrics",
+          "A heavy decorative cloth hung on a wall"
+        ],
+        "correctIndex": 3,
+        "explanation": "A tapestry is a piece of thick textile fabric with pictures or designs, hung on a wall for decoration.",
+        "id": "pyq_28"
+      },
+      {
+        "section": "English",
+        "topic": "Vocabulary",
+        "difficulty": "Medium",
+        "question": "Connotation",
+        "options": [
+          "The suggested implications beyond the literal meaning",
+          "Language that describes something as better or worse than it really is",
+          "A main subject that is elaborated upon in a piece of writing",
+          "A literal or the primary meaning of a word"
+        ],
+        "correctIndex": 0,
+        "explanation": "Connotation refers to an idea or feeling that a word invokes in addition to its literal or primary meaning.",
+        "id": "pyq_29"
+      },
+      {
+        "section": "English",
+        "topic": "Vocabulary",
+        "difficulty": "Medium",
+        "question": "Alibi",
+        "options": [
+          "Proven fact of having been elsewhere at the time of the commitment of a crime",
+          "A witness in court who speaks in favour of the defendant",
+          "Presenting a proxy to obviate punishment",
+          "Proving to be someone other than the accused and escaping thereby"
+        ],
+        "correctIndex": 0,
+        "explanation": "An alibi is a claim or piece of evidence that one was elsewhere when an act, typically a criminal one, is alleged to have taken place.",
+        "id": "pyq_30"
+      },
+      {
+        "section": "English",
+        "topic": "Sentence Rearrangement",
+        "difficulty": "Hard",
+        "question": "S1: In a typical Indian village today, one is certain to find groups of women talking about finance. S6: In a society where women play significant but never-recognised roles, being a part of an SHG which gives them such financial power is indeed a matter of pride. P: Sitting there, they might proudly introduce themselves by saying that they members of a self-help group (SHG). Q: Alternatively, they might lend money at reasonable interest rates to members for starting small businesses. R: They can be seen sitting under a tree, in an abandoned school building, or in the front yard of a village resident's dilapidated home, holding thick notebooks. S: An SHG is usually a community group of 10-12 women from similar socio-economic background who pool their financial resources for taking up joint economic activities.",
+        "options": [
+          "Q S P R",
+          "R P S Q",
+          "R Q S P",
+          "S Q P R"
+        ],
+        "correctIndex": 2,
+        "explanation": "The correct logical sequence is RQSP.",
+        "id": "pyq_31"
+      },
+      {
+        "section": "English",
+        "topic": "Sentence Rearrangement",
+        "difficulty": "Hard",
+        "question": "S1: For much of history, surnames, or last names, were not considered necessary. S6: These two pieces of medieval bureaucracy meant that virtually everyone had to settle on a definite and fixed surname. P: The other was the enactment of the Statute of Additions in 1413, which required that all legal documents to contain not just the person's given name, but also his or her occupation and place of abode. Q: One was the introduction of a poll tax in 1379, which led the government to collect the name of every person aged sixteen or over. R: But sometimes, the process was accelerated such as in England where two events gave a boost to the adoption of surnames. S: The business of acquiring surnames was a long one that evolved over centuries rather than years.",
+        "options": [
+          "R S P Q",
+          "Q P R S",
+          "R S Q P",
+          "S R Q P"
+        ],
+        "correctIndex": 3,
+        "explanation": "The correct logical sequence is SRQP.",
+        "id": "pyq_32"
+      },
+      {
+        "section": "English",
+        "topic": "Sentence Rearrangement",
+        "difficulty": "Hard",
+        "question": "S1: The first American settlers happened to live in the midst of perhaps the most exciting period in the history of the English language. S6: Had the settlers gone a quarter of a century earlier, America might well have preserved those previous forms, as it preserved many other archaisms. P: Similarly, thee and thou pronoun forms were also dying out. Q: This was a time when 12,000 words were being added to the language. R: One such change which these first settlers had already adopted was to use the s form on verbs, saying has rather than hath, runs rather than runneth. S: It was also a time of considerable change in the structure of the language.",
+        "options": [
+          "R P Q S",
+          "Q S R P",
+          "S Q P R",
+          "Q P R S"
+        ],
+        "correctIndex": 2,
+        "explanation": "The correct logical sequence is SQPR.",
+        "id": "pyq_33"
+      },
+      {
+        "section": "English",
+        "topic": "Sentence Rearrangement",
+        "difficulty": "Hard",
+        "question": "S1: In 1984, two small clay tablets of vaguely rectangular shape were found in Tell Brak, Syria, dating from the fourth millennium BCE. S6: All our history begins with these two modest tablets as they are among the oldest examples of writing we know. P: One of the animals may have been a goat, in which case, the other probably was a sheep. Q: Lying there were these simple, unimpressive objects, each bearing a few discrete markings: a small indentation near the top and some sort of stick-drawn animal in the centre. R: The indentation, on the other hand, represents, according to archaeologists, the number ten. S: These two tablets were seen by an expert the year before the Gulf War, in an unostentatious display case in the Archaeological Museum of Baghdad.",
+        "options": [
+          "S Q P R",
+          "Q S P R",
+          "Q S R P",
+          "S Q R P"
+        ],
+        "correctIndex": 1,
+        "explanation": "The correct logical sequence is QSPR.",
+        "id": "pyq_34"
+      },
+      {
+        "section": "English",
+        "topic": "Sentence Rearrangement",
+        "difficulty": "Hard",
+        "question": "S1: For generations, the Balaraju pond remained the primary water source of Perakalapudi village in Guntur district of Andhra Pradesh. S6: It was only after major restoration work was carried out to restore the pond's storage capacity that the community could return to its traditional livelihood. P: By the 2000s, decades of water mismanagement led to a rapid drop in the groundwater table as well. Q: However, overexploitation caused the pond to shrink to half its original size and reduced its water storage capacity by 60 per cent. R: The pond, spread across 2.4 hectares, supported irrigation, sustained the fishing community, met household needs and remained home to a wide variety of flora and fauna. S: As the pond disappeared, the households relied on groundwater to meet their daily needs.",
+        "options": [
+          "Q R P S",
+          "Q P R S",
+          "R Q S P",
+          "R Q P S"
+        ],
+        "correctIndex": 3,
+        "explanation": "The correct logical sequence is RQPS.",
+        "id": "pyq_35"
+      },
+      {
+        "section": "English",
+        "topic": "Sentence Rearrangement",
+        "difficulty": "Hard",
+        "question": "S1: While most people are comfortable talking about colour, the concept of luminance - even though it is more fundamental - seems less familiar. S6: This is something the Impressionist artists were able to master and it gave a shimmering, lively quality to many of their paintings. P: For example, given two patches of grey, they can easily tell which is lighter. Q: As the artist and art teacher Josef Albers states, just as a musician should be able to distinguish between a higher tone and a lower tone, an artist should be able to distinguish between higher and lower light intensity between different colours. R: Artists, however, must learn to distinguish differences in luminance, independent of colour. S: But given two patches of different colours, it is often difficult to make the same distinction.",
+        "options": [
+          "P S R Q",
+          "P S Q R",
+          "R Q S P",
+          "Q R S P"
+        ],
+        "correctIndex": 0,
+        "explanation": "The correct logical sequence is PSRQ.",
+        "id": "pyq_36"
+      },
+      {
+        "section": "English",
+        "topic": "Sentence Rearrangement",
+        "difficulty": "Hard",
+        "question": "S1: Wooden furniture is durable and long-lasting, reducing the need for frequent replacement. S6: A still better and sustainable, though slow, way is to plant new trees to maintain the forest cover. P: Some of these negative impacts are deforestation and the loss of habitat for numerous species of animals. Q: Deforestation in turn disrupts water-cycles and accelerates the pace of climate change. R: However, its use causes several negative ecological impacts. S: One way of reducing the use of wood is to recycle it as much as possible.",
+        "options": [
+          "R P Q S",
+          "Q S P R",
+          "S Q R P",
+          "P R S Q"
+        ],
+        "correctIndex": 0,
+        "explanation": "The correct logical sequence is RPQS.",
+        "id": "pyq_37"
+      },
+      {
+        "section": "English",
+        "topic": "Sentence Rearrangement",
+        "difficulty": "Hard",
+        "question": "S1: Circadian rhythm is a term used to refer to the physical, mental and behavioural changes an organism experiences over a 24-hour cycle. S6: Maintaining a good circadian rhythm through appropriate exposure to natural light, consistent sleep schedules and times of eating, and adequate physical exercise during the day can allow an organism to live a healthy life. P: Prolonged disruption, moreover, can cause long-term damages such as metabolic diseases, cardiovascular problems, and mental health issues. Q: Light and dark (daytime and night-time) have the biggest influence on these circadian rhythms. R: Circadian rhythms are also affected by food intake, stress, physical activity, social environment and temperature. S: When any one or more than one of these cause the circadian rhythm to be disrupted, it can lead to sleep problems, drowsiness and poor focus.",
+        "options": [
+          "R Q S P",
+          "Q R S P",
+          "Q R P S",
+          "R Q P S"
+        ],
+        "correctIndex": 1,
+        "explanation": "The correct logical sequence is QRSP.",
+        "id": "pyq_38"
+      },
+      {
+        "section": "English",
+        "topic": "Sentence Rearrangement",
+        "difficulty": "Hard",
+        "question": "S1: All the different parts of our eye help us to see. S6: These electrical signals then travel through the optic nerve to the brain which in turn converts these signals into the images we see. P: The iris, which is the coloured part of the eye, controls how much light the pupil lets in. Q: Next, light passes through the lens, the clear inner part of the eye, which focuses this light on the retina. R: First, light passes through the cornea, the clear front layer of the eye, and enters the eye through an opening called the pupil. S: When it hits the retina, special cells called photoreceptors convert the light into electrical signals.",
+        "options": [
+          "R P S Q",
+          "R Q P S",
+          "R Q S P",
+          "R P Q S"
+        ],
+        "correctIndex": 2,
+        "explanation": "The correct logical sequence is RQSP.",
+        "id": "pyq_39"
+      },
+      {
+        "section": "English",
+        "topic": "Sentence Rearrangement",
+        "difficulty": "Hard",
+        "question": "S1: Humans in colder climates first began wearing some form of sturdy foot covering at least 40,000 years ago. S6: Today, minimalistic barefoot shoes are becoming popular because they allow the wearer to feel the ground beneath their feet while still offering some protection and support. P: Unfortunately, modern shoes have also had a negative impact on feet due to bad design such as a narrow toe box, difference in heel to toe drop, however slight, and stiff soles. Q: Earlier skeletons had very robust little toes that could bend and grip surfaces. R: These gradually evolved to become less substantial than the big toe because shoe-like coverings reduced the mechanical stress on them and made them weaker. S: The evidence for this comes from the study of changes in the structure of the toe bones of foot skeletons from that time.",
+        "options": [
+          "S Q R P",
+          "Q S R P",
+          "Q S P R",
+          "P S Q R"
+        ],
+        "correctIndex": 0,
+        "explanation": "The correct logical sequence is SQRP.",
+        "id": "pyq_40"
+      },
+      {
+        "section": "English",
+        "topic": "Spotting Errors",
+        "difficulty": "Medium",
+        "question": "Identify the part with an error: The teacher asked / that who was absent / in the class that day. / No error.",
+        "options": [
+          "The teacher asked",
+          "that who was absent",
+          "in the class that day",
+          "No error"
+        ],
+        "correctIndex": 1,
+        "explanation": "Do not use 'that' before interrogative pronouns in indirect speech ('that who' is incorrect).",
+        "id": "pyq_41"
+      },
+      {
+        "section": "English",
+        "topic": "Spotting Errors",
+        "difficulty": "Easy",
+        "question": "Identify the part with an error: Neither of the two boys / have done / his homework. / No error.",
+        "options": [
+          "Neither of the two boys",
+          "have done",
+          "his homework",
+          "No error"
+        ],
+        "correctIndex": 1,
+        "explanation": "'Neither' is singular, so it should be 'has done' instead of 'have done'.",
+        "id": "pyq_42"
+      },
+      {
+        "section": "English",
+        "topic": "Spotting Errors",
+        "difficulty": "Medium",
+        "question": "Identify the part with an error: I recommended / that he would reduce / his expenditure. / No error.",
+        "options": [
+          "I recommended",
+          "that he would reduce",
+          "his expenditure",
+          "No error"
+        ],
+        "correctIndex": 1,
+        "explanation": "After recommend, subjunctive mood is used ('that he reduce' or 'should reduce').",
+        "id": "pyq_43"
+      },
+      {
+        "section": "English",
+        "topic": "Spotting Errors",
+        "difficulty": "Easy",
+        "question": "Identify the part with an error: I am looking forward / to meet you / next month. / No error.",
+        "options": [
+          "I am looking forward",
+          "to meet you",
+          "next month",
+          "No error"
+        ],
+        "correctIndex": 1,
+        "explanation": "'Look forward to' is followed by a gerund, so it should be 'to meeting you'.",
+        "id": "pyq_44"
+      },
+      {
+        "section": "English",
+        "topic": "Spotting Errors",
+        "difficulty": "Easy",
+        "question": "Identify the part with an error: She said that / she will help me / in this matter. / No error.",
+        "options": [
+          "She said that",
+          "she will help me",
+          "in this matter",
+          "No error"
+        ],
+        "correctIndex": 1,
+        "explanation": "In indirect speech starting with past tense ('She said'), 'will' must change to 'would'.",
+        "id": "pyq_45"
+      },
+      {
+        "section": "English",
+        "topic": "Spotting Errors",
+        "difficulty": "Easy",
+        "question": "Identify the part with an error: He insisted / on knowing / the reason of my absence. / No error.",
+        "options": [
+          "He insisted",
+          "on knowing",
+          "the reason of my absence",
+          "No error"
+        ],
+        "correctIndex": 2,
+        "explanation": "The correct preposition for reason is 'for', so it should be 'the reason for my absence'.",
+        "id": "pyq_46"
+      },
+      {
+        "section": "English",
+        "topic": "Spotting Errors",
+        "difficulty": "Easy",
+        "question": "Identify the part with an error: In your quotidian life / you wouldn't find an elephant / in the supermarket. / No error.",
+        "options": [
+          "In your quotidian life",
+          "you wouldn't find an elephant",
+          "in the supermarket",
+          "No error"
+        ],
+        "correctIndex": 3,
+        "explanation": "The sentence is grammatically correct with no errors.",
+        "id": "pyq_47"
+      },
+      {
+        "section": "English",
+        "topic": "Spotting Errors",
+        "difficulty": "Easy",
+        "question": "Identify the part with an error: I often dreamed / of being famous / in my prime. / No error.",
+        "options": [
+          "I often dreamed",
+          "of being famous",
+          "in my prime",
+          "No error"
+        ],
+        "correctIndex": 3,
+        "explanation": "The sentence is grammatically correct with no errors.",
+        "id": "pyq_48"
+      },
+      {
+        "section": "English",
+        "topic": "Spotting Errors",
+        "difficulty": "Medium",
+        "question": "Identify the part with an error: These shoes designed / for regular runners / like yourself. / No error.",
+        "options": [
+          "These shoes designed",
+          "for regular runners",
+          "like yourself",
+          "No error"
+        ],
+        "correctIndex": 0,
+        "explanation": "It needs a passive form: 'These shoes are designed'.",
+        "id": "pyq_49"
+      },
+      {
+        "section": "English",
+        "topic": "Spotting Errors",
+        "difficulty": "Easy",
+        "question": "Identify the part with an error: Walk down our street / any day you will / see children playing. / No error.",
+        "options": [
+          "Walk down our street",
+          "any day you will",
+          "see children playing",
+          "No error"
+        ],
+        "correctIndex": 3,
+        "explanation": "The sentence is grammatically correct with no errors.",
+        "id": "pyq_50"
+      },
+      {
+        "section": "English",
+        "topic": "Idioms and Phrases",
+        "difficulty": "Medium",
+        "question": "To overplay one's hand",
+        "options": [
+          "To spoil one's chance of success due to overconfidence",
+          "To play card games for too long",
+          "To play exceedingly well with one hand",
+          "To be a strong arm-wrestler"
+        ],
+        "correctIndex": 0,
+        "explanation": "Overplaying one's hand means ruining a good chance through overconfidence or excessive scheming.",
+        "id": "pyq_51"
+      },
+      {
+        "section": "English",
+        "topic": "Idioms and Phrases",
+        "difficulty": "Easy",
+        "question": "Pass the buck",
+        "options": [
+          "To treat someone badly",
+          "To deflect blame",
+          "To refuse money",
+          "To accept an unpleasant result"
+        ],
+        "correctIndex": 1,
+        "explanation": "Passing the buck refers to shifting responsibility or blame to someone else.",
+        "id": "pyq_52"
+      },
+      {
+        "section": "English",
+        "topic": "Idioms and Phrases",
+        "difficulty": "Medium",
+        "question": "Over one's head",
+        "options": [
+          "Protective covering worn as a hat",
+          "Bypassing authority surreptitiously",
+          "Appreciably taller than one",
+          "Beyond one's ability to understand"
+        ],
+        "correctIndex": 3,
+        "explanation": "Something over one's head is too complex or difficult to comprehend.",
+        "id": "pyq_53"
+      },
+      {
+        "section": "English",
+        "topic": "Idioms and Phrases",
+        "difficulty": "Easy",
+        "question": "Have a finger in every pie",
+        "options": [
+          "To be familiar with the most recent developments",
+          "To gorge on food",
+          "To be able to do something very well",
+          "To be involved in different activities"
+        ],
+        "correctIndex": 3,
+        "explanation": "Having a finger in every pie means being involved in many different affairs or activities.",
+        "id": "pyq_54"
+      },
+      {
+        "section": "English",
+        "topic": "Idioms and Phrases",
+        "difficulty": "Medium",
+        "question": "To go out on a limb",
+        "options": [
+          "Adopt a convenient position that aligns with the popular view",
+          "Adopt a convenient position that goes against the popular view",
+          "Adopt a daring position that goes against the popular view",
+          "Adopt a daring position that aligns with the popular view"
+        ],
+        "correctIndex": 2,
+        "explanation": "Going out on a limb means taking a risky or daring stand that opposes general consensus.",
+        "id": "pyq_55"
+      },
+      {
+        "section": "English",
+        "topic": "Idioms and Phrases",
+        "difficulty": "Medium",
+        "question": "Live on your nerves",
+        "options": [
+          "To be continually anxious",
+          "To live life to the fullest",
+          "To live without fear",
+          "To be steely nerved"
+        ],
+        "correctIndex": 0,
+        "explanation": "Living on your nerves means being in a state of high nervous tension or continual anxiety.",
+        "id": "pyq_56"
+      },
+      {
+        "section": "English",
+        "topic": "Idioms and Phrases",
+        "difficulty": "Easy",
+        "question": "Lilly-livered",
+        "options": [
+          "Cowardly",
+          "Weak",
+          "Inebriated",
+          "Triumphant"
+        ],
+        "correctIndex": 0,
+        "explanation": "Lily-livered describes someone who is cowardly or lacking courage.",
+        "id": "pyq_57"
+      },
+      {
+        "section": "English",
+        "topic": "Idioms and Phrases",
+        "difficulty": "Easy",
+        "question": "To spill the beans",
+        "options": [
+          "To be bursting with energy and health",
+          "To let a secret slip out",
+          "To be laidback and easy-going",
+          "To let food go waste"
+        ],
+        "correctIndex": 1,
+        "explanation": "Spilling the beans means revealing a secret, often unintentionally.",
+        "id": "pyq_58"
+      },
+      {
+        "section": "English",
+        "topic": "Idioms and Phrases",
+        "difficulty": "Medium",
+        "question": "To make one's peace",
+        "options": [
+          "To experience serenity",
+          "To avoid violence at any cost",
+          "To put an end to a quarrel",
+          "To keep silent amidst adversity"
+        ],
+        "correctIndex": 2,
+        "explanation": "Making one's peace means settling a dispute or ending a quarrel to restore harmony.",
+        "id": "pyq_59"
+      },
+      {
+        "section": "English",
+        "topic": "Idioms and Phrases",
+        "difficulty": "Medium",
+        "question": "Fall by the wayside",
+        "options": [
+          "To trip on the footpath",
+          "To lose one's sense of direction",
+          "To weaken moral values",
+          "To drop out of a pursuit"
+        ],
+        "correctIndex": 3,
+        "explanation": "Falling by the wayside means failing to continue an activity, effort, or pursuit.",
+        "id": "pyq_60"
+      },
+      {
+        "section": "English",
+        "topic": "Antonyms",
+        "difficulty": "Medium",
+        "question": "Her experience is requisite for the job.",
+        "options": [
+          "essential",
+          "obligatory",
+          "vital",
+          "optional"
+        ],
+        "correctIndex": 3,
+        "explanation": "Requisite means necessary; its opposite is optional.",
+        "id": "pyq_61"
+      },
+      {
+        "section": "English",
+        "topic": "Antonyms",
+        "difficulty": "Medium",
+        "question": "They were given rudimentary training for the job.",
+        "options": [
+          "fundamental",
+          "advanced",
+          "basic",
+          "elementary"
+        ],
+        "correctIndex": 1,
+        "explanation": "Rudimentary means basic or elementary; its opposite is advanced.",
+        "id": "pyq_62"
+      },
+      {
+        "section": "English",
+        "topic": "Antonyms",
+        "difficulty": "Easy",
+        "question": "She sat there looking morose.",
+        "options": [
+          "cheerful",
+          "melancholic",
+          "disinterested",
+          "sullen"
+        ],
+        "correctIndex": 0,
+        "explanation": "Morose means sullen and ill-tempered; its opposite is cheerful.",
+        "id": "pyq_63"
+      },
+      {
+        "section": "English",
+        "topic": "Antonyms",
+        "difficulty": "Medium",
+        "question": "If you listen carefully you'll discover that the soundtrack is fuzzy in places.",
+        "options": [
+          "noisy",
+          "distorted",
+          "clear",
+          "vague"
+        ],
+        "correctIndex": 2,
+        "explanation": "Fuzzy means unclear or blurred; its opposite is clear.",
+        "id": "pyq_64"
+      },
+      {
+        "section": "English",
+        "topic": "Antonyms",
+        "difficulty": "Medium",
+        "question": "The shopkeeper is known to charge exorbitant rates for the articles in his shop.",
+        "options": [
+          "high",
+          "affordable",
+          "outrageous",
+          "ridiculous"
+        ],
+        "correctIndex": 1,
+        "explanation": "Exorbitant means unreasonably high; its opposite is affordable.",
+        "id": "pyq_65"
+      },
+      {
+        "section": "English",
+        "topic": "Antonyms",
+        "difficulty": "Medium",
+        "question": "If you ponder the matter you are likely to arrive at the appropriate conclusion.",
+        "options": [
+          "mull",
+          "ignore",
+          "defer",
+          "rethink"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ponder means to think deeply about something; its opposite is to ignore.",
+        "id": "pyq_66"
+      },
+      {
+        "section": "English",
+        "topic": "Antonyms",
+        "difficulty": "Hard",
+        "question": "The diagnosis based on radiological evidence determined the condition to be mortiferous.",
+        "options": [
+          "exacerbating",
+          "degenerative",
+          "benign",
+          "lethal"
+        ],
+        "correctIndex": 2,
+        "explanation": "Mortiferous means deadly or lethal; its opposite is benign.",
+        "id": "pyq_67"
+      },
+      {
+        "section": "English",
+        "topic": "Antonyms",
+        "difficulty": "Medium",
+        "question": "The party president chose to placate his critics within the party.",
+        "options": [
+          "prime",
+          "persuade",
+          "pacify",
+          "provoke"
+        ],
+        "correctIndex": 3,
+        "explanation": "Placate means to make someone less angry or hostile; its opposite is provoke.",
+        "id": "pyq_68"
+      },
+      {
+        "section": "English",
+        "topic": "Antonyms",
+        "difficulty": "Medium",
+        "question": "The magician hoodwinked the children.",
+        "options": [
+          "cheated",
+          "fooled",
+          "disabused",
+          "unhooked"
+        ],
+        "correctIndex": 2,
+        "explanation": "Hoodwink means to deceive or trick; its opposite is disabuse (to free from deception).",
+        "id": "pyq_69"
+      },
+      {
+        "section": "English",
+        "topic": "Antonyms",
+        "difficulty": "Medium",
+        "question": "She led a precarious life as a theatre artist.",
+        "options": [
+          "insecure",
+          "precious",
+          "precipitous",
+          "stable"
+        ],
+        "correctIndex": 3,
+        "explanation": "Precarious means uncertain or unstable; its opposite is stable.",
+        "id": "pyq_70"
+      },
+      {
+        "section": "English",
+        "topic": "Prepositions",
+        "difficulty": "Medium",
+        "question": "Switzerland lies ________ France, Germany, Austria and Italy.",
+        "options": [
+          "among",
+          "between",
+          "with",
+          "besides"
+        ],
+        "correctIndex": 0,
+        "explanation": "Use 'among' when referring to more than two distinct entities/countries.",
+        "id": "pyq_71"
+      },
+      {
+        "section": "English",
+        "topic": "Prepositions",
+        "difficulty": "Easy",
+        "question": "May I pay ________ credit card ?",
+        "options": [
+          "by",
+          "with",
+          "in",
+          "on"
+        ],
+        "correctIndex": 0,
+        "explanation": "The correct idiom for payment methods using cards is 'by credit card'.",
+        "id": "pyq_72"
+      },
+      {
+        "section": "English",
+        "topic": "Prepositions",
+        "difficulty": "Easy",
+        "question": "The information is available ________ the Internet.",
+        "options": [
+          "from",
+          "with",
+          "in",
+          "on"
+        ],
+        "correctIndex": 3,
+        "explanation": "Information is always accessed or available 'on' the Internet.",
+        "id": "pyq_73"
+      },
+      {
+        "section": "English",
+        "topic": "Determiners",
+        "difficulty": "Medium",
+        "question": "Didn't you borrow ________ books of mine ?",
+        "options": [
+          "some",
+          "any",
+          "few",
+          "many"
+        ],
+        "correctIndex": 0,
+        "explanation": "In an interrogative sentence expecting a positive confirmation or presupposition, 'some' is used.",
+        "id": "pyq_74"
+      },
+      {
+        "section": "English",
+        "topic": "Determiners",
+        "difficulty": "Medium",
+        "question": "If you have any leftover milk, could you spare me ________ ?",
+        "options": [
+          "little",
+          "a little",
+          "an little",
+          "any"
+        ],
+        "correctIndex": 1,
+        "explanation": "'A little' is used affirmatively to mean a small amount of something.",
+        "id": "pyq_75"
+      },
+      {
+        "section": "English",
+        "topic": "Prepositions",
+        "difficulty": "Easy",
+        "question": "He sat ________ her all night.",
+        "options": [
+          "aside",
+          "beside",
+          "besides",
+          "asides"
+        ],
+        "correctIndex": 1,
+        "explanation": "Beside means next to or by the side of.",
+        "id": "pyq_76"
+      },
+      {
+        "section": "English",
+        "topic": "Prepositions",
+        "difficulty": "Easy",
+        "question": "Talk me ________ your plans.",
+        "options": [
+          "for",
+          "around",
+          "about",
+          "through"
+        ],
+        "correctIndex": 2,
+        "explanation": "The correct preposition is 'about' when discussing plans.",
+        "id": "pyq_77"
+      },
+      {
+        "section": "English",
+        "topic": "Determiners",
+        "difficulty": "Medium",
+        "question": "________ people make their own bread today than in earlier times.",
+        "options": [
+          "Lesser",
+          "Fewer",
+          "Few",
+          "Less"
+        ],
+        "correctIndex": 1,
+        "explanation": "Fewer is used with countable nouns like people.",
+        "id": "pyq_78"
+      },
+      {
+        "section": "English",
+        "topic": "Vocabulary",
+        "difficulty": "Medium",
+        "question": "This beautiful historical building shall soon be restored to its ________ state.",
+        "options": [
+          "normal",
+          "pristine",
+          "degenerate",
+          "dilapidated"
+        ],
+        "correctIndex": 1,
+        "explanation": "Pristine means in its original condition or unspoiled.",
+        "id": "pyq_79"
+      },
+      {
+        "section": "English",
+        "topic": "Prepositions",
+        "difficulty": "Medium",
+        "question": "I don't like being stared ________.",
+        "options": [
+          "to",
+          "at",
+          "on",
+          "about"
+        ],
+        "correctIndex": 1,
+        "explanation": "Stared at is the correct phrasal preposition combination.",
+        "id": "pyq_80"
+      },
+      {
+        "section": "English",
+        "topic": "Homophones and Confusables",
+        "difficulty": "Hard",
+        "question": "1. Weather permitting, we'll have the gathering outside. 2. Whether conditions are likely to improve by Thursday. 3. They didn't know whither they should go. In which of the sentences given above have the underlined words been used correctly?",
+        "options": [
+          "2 and 3 only",
+          "1 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ],
+        "correctIndex": 2,
+        "explanation": "Sentence 2 uses 'Whether' incorrectly (should be Weather). Sentence 1 and 3 use Weather and Whither correctly.",
+        "id": "pyq_81"
+      },
+      {
+        "section": "English",
+        "topic": "Homophones and Confusables",
+        "difficulty": "Medium",
+        "question": "1. He plays quiet well. 2. They had a quite wedding. 3. He has decided to quit as the manager of the team. In which of the sentences given above have the underlined words been used correctly?",
+        "options": [
+          "1 and 3 only",
+          "3 only",
+          "1 and 2 only",
+          "1, 2 and 3"
+        ],
+        "correctIndex": 1,
+        "explanation": "Only sentence 3 ('quit') is used correctly; sentence 1 should use 'quite' and sentence 2 should use 'quiet'.",
+        "id": "pyq_82"
+      },
+      {
+        "section": "English",
+        "topic": "Homophones and Confusables",
+        "difficulty": "Hard",
+        "question": "1. I'm not happy with this way of working. 2. How much does it weigh ? 3. Whey is the thin liquid that separates from the solid parts when milk is curdled. In which of the sentences given above have the underlined words been used correctly?",
+        "options": [
+          "2 and 3 only",
+          "2 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ],
+        "correctIndex": 3,
+        "explanation": "All three words way, weigh, and whey are used correctly in their respective contexts.",
+        "id": "pyq_83"
+      },
+      {
+        "section": "English",
+        "topic": "Homophones and Confusables",
+        "difficulty": "Hard",
+        "question": "1. She loves to wave stories. 2. Unfortunately, he had to waive his rights. 3. A huge weave broke on the shore. In which of the sentences given above have the underlined words been used correctly?",
+        "options": [
+          "1 and 3 only",
+          "2 only",
+          "1 and 2 only",
+          "1, 2 and 3"
+        ],
+        "correctIndex": 1,
+        "explanation": "Only sentence 2 uses 'waive' correctly; sentence 1 should use 'weave' and sentence 3 should use 'wave'.",
+        "id": "pyq_84"
+      },
+      {
+        "section": "English",
+        "topic": "Homophones and Confusables",
+        "difficulty": "Hard",
+        "question": "1. Traffic reaches its peak between 8 and 9 in the morning. 2. She peeked at the audience from behind the curtain. 3. When he realised nobody was listening to him, he left in a fit of pique. In which of the sentences given above have the underlined words been used correctly?",
+        "options": [
+          "1 and 3 only",
+          "1 only",
+          "1 and 2 only",
+          "1, 2 and 3"
+        ],
+        "correctIndex": 3,
+        "explanation": "Peak, peek, and pique are all used with correct spelling and meaning in the three sentences.",
+        "id": "pyq_85"
+      },
+      {
+        "section": "English",
+        "topic": "Homophones and Confusables",
+        "difficulty": "Medium",
+        "question": "1. A one minute phone call to the UK costs one sent. 2. The air was filled with the scent of wild flowers. 3. The dogs following him must have lost his cent. In which of the sentences given above have the underlined words been used correctly?",
+        "options": [
+          "1 and 2 only",
+          "2 only",
+          "2 and 3 only",
+          "1, 2 and 3"
+        ],
+        "correctIndex": 1,
+        "explanation": "Only sentence 2 uses 'scent' correctly; sentence 1 should use 'cent' and sentence 3 should use 'scent'.",
+        "id": "pyq_86"
+      },
+      {
+        "section": "English",
+        "topic": "Homophones and Confusables",
+        "difficulty": "Hard",
+        "question": "1. I always prefer the isle seat in an aeroplane. 2. He always began his day with a glass of ginger ale. 3. While on a picnic we discovered a small aisle in the middle of a lake. In which of the sentences given above have the underlined words been used correctly?",
+        "options": [
+          "2 and 3 only",
+          "2 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ],
+        "correctIndex": 1,
+        "explanation": "Only sentence 2 is correct; sentence 1 should use 'aisle' and sentence 3 should use 'isle'.",
+        "id": "pyq_87"
+      },
+      {
+        "section": "English",
+        "topic": "Homophones and Confusables",
+        "difficulty": "Hard",
+        "question": "1. Queen Elizabeth II had a long rein as a British monarch. 2. One needs to reign in their impulses at times. 3. He was arraigned before the judge yesterday.",
+        "options": [
+          "2 and 3 only",
+          "3 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sentence 1 needs 'reign', sentence 2 needs 'rein', making only sentence 3 correct.",
+        "id": "pyq_88"
+      },
+      {
+        "section": "English",
+        "topic": "Homophones and Confusables",
+        "difficulty": "Hard",
+        "question": "1. She made the ascend to the top of the mountains seem effortless. 2. The Prince waited a long time to ascent the throne. 3. She gave her tacit assent to the transfer of power. In which of the sentences given above have the underlined words been used correctly?",
+        "options": [
+          "1 and 3 only",
+          "2 only",
+          "3 only",
+          "1, 2 and 3"
+        ],
+        "correctIndex": 2,
+        "explanation": "Only sentence 3 ('assent') is correct; sentence 1 should use 'ascent' and sentence 2 should use 'ascend'.",
+        "id": "pyq_89"
+      },
+      {
+        "section": "English",
+        "topic": "Homophones and Confusables",
+        "difficulty": "Medium",
+        "question": "1. The brawl caused utter confusion inside the train compartment. 2. The host served a bawl of fresh garden fruit to the guests. 3. The little kid started to bowl noisily. In which of the sentences given above have the underlined words been used correctly?",
+        "options": [
+          "2 only",
+          "1 and 2 only",
+          "1 only",
+          "1, 2 and 3"
+        ],
+        "correctIndex": 2,
+        "explanation": "Only sentence 1 ('brawl') is correct; sentence 2 should use 'bowl' and sentence 3 should use 'bawl'.",
+        "id": "pyq_90"
+      },
+      {
+        "section": "English",
+        "topic": "Sentence Relationship",
+        "difficulty": "Easy",
+        "question": "S1. Many students failed in the examination. S2. However, those who attended extra classes did not fail. The second sentence:",
+        "options": [
+          "contradicts the first",
+          "contrasts with the first",
+          "confirms the first",
+          "qualifies the first"
+        ],
+        "correctIndex": 3,
+        "explanation": "The second sentence restricts or qualifies the broad statement made in the first sentence.",
+        "id": "pyq_91"
+      },
+      {
+        "section": "English",
+        "topic": "Sentence Relationship",
+        "difficulty": "Easy",
+        "question": "S1. The medicine was supposed to reduce his fever. S2. Even after taking it, his temperature continued to rise. The second sentence:",
+        "options": [
+          "negates the first",
+          "contrasts with the first",
+          "confirms the first",
+          "qualifies the first"
+        ],
+        "correctIndex": 1,
+        "explanation": "The second sentence directly contrasts with the expectation set by the first.",
+        "id": "pyq_92"
+      },
+      {
+        "section": "English",
+        "topic": "Sentence Relationship",
+        "difficulty": "Easy",
+        "question": "S1. Mohan enjoys classical music. S2. Sohan likes popular musical genres. The second sentence:",
+        "options": [
+          "contradicts the first",
+          "contrasts with the first",
+          "confirms the first",
+          "qualifies the first"
+        ],
+        "correctIndex": 1,
+        "explanation": "The second sentence presents a contrast in musical preferences.",
+        "id": "pyq_93"
+      },
+      {
+        "section": "English",
+        "topic": "Sentence Relationship",
+        "difficulty": "Easy",
+        "question": "S1. Global warming is accelerating with each passing year. S2. Recent studies indicate that temperatures are rising across continents. The second sentence:",
+        "options": [
+          "contradicts the first",
+          "contrasts with the first",
+          "confirms the first",
+          "qualifies the first"
+        ],
+        "correctIndex": 2,
+        "explanation": "The second sentence provides supporting evidence, thus confirming the first.",
+        "id": "pyq_94"
+      },
+      {
+        "section": "English",
+        "topic": "Sentence Relationship",
+        "difficulty": "Easy",
+        "question": "S1. Sarah recently contended that she has never visited Paris. S2. Someone shared a photograph that shows Sarah standing underneath the Eiffel Tower. The second sentence:",
+        "options": [
+          "contradicts the first",
+          "contrasts with the first",
+          "confirms the first",
+          "qualifies the first"
+        ],
+        "correctIndex": 0,
+        "explanation": "The photograph contradicts Sarah's contention.",
+        "id": "pyq_95"
+      },
+      {
+        "section": "English",
+        "topic": "Sentence Relationship",
+        "difficulty": "Easy",
+        "question": "S1. The Indian team won the championship. S2. They were struggling in the preliminary rounds. The second sentence:",
+        "options": [
+          "contradicts the first",
+          "contrasts with the first",
+          "confirms the first",
+          "qualifies the first"
+        ],
+        "correctIndex": 1,
+        "explanation": "Struggling initially contrasts with winning the championship.",
+        "id": "pyq_96"
+      },
+      {
+        "section": "English",
+        "topic": "Sentence Relationship",
+        "difficulty": "Easy",
+        "question": "S1. Geeta is an excellent public speaker. S2. She received a standing ovation after her speech. The second sentence:",
+        "options": [
+          "contradicts the first",
+          "contrasts with the first",
+          "affirms the first",
+          "qualifies the first"
+        ],
+        "correctIndex": 2,
+        "explanation": "The standing ovation affirms her speaking ability.",
+        "id": "pyq_97"
+      },
+      {
+        "section": "English",
+        "topic": "Sentence Relationship",
+        "difficulty": "Easy",
+        "question": "S1. The city is known for its modern architecture. S2. The neighbouring villages maintain their traditional buildings. The second sentence:",
+        "options": [
+          "affirms the first",
+          "contrasts with the first",
+          "confirms the first",
+          "quantifies the first"
+        ],
+        "correctIndex": 1,
+        "explanation": "The villages' traditional architecture contrasts with the city's modern architecture.",
+        "id": "pyq_98"
+      },
+      {
+        "section": "English",
+        "topic": "Sentence Relationship",
+        "difficulty": "Easy",
+        "question": "S1. The train is usually on time. S2. The train was delayed by an hour today. The second sentence:",
+        "options": [
+          "qualifies the first",
+          "contradicts the first",
+          "contrasts with the first",
+          "confirms the first"
+        ],
+        "correctIndex": 2,
+        "explanation": "The delay contrasts with the usual punctuality.",
+        "id": "pyq_99"
+      },
+      {
+        "section": "English",
+        "topic": "Sentence Relationship",
+        "difficulty": "Easy",
+        "question": "S1. This vaccine is highly effective. S2. Notably however, its effect decreases slightly in older adults. The second sentence:",
+        "options": [
+          "contradicts the first",
+          "contrasts with the first",
+          "confirms the first",
+          "qualifies the first"
+        ],
+        "correctIndex": 3,
+        "explanation": "The second sentence places a condition or qualification on the vaccine's general effectiveness.",
+        "id": "pyq_100"
+      },
+      {
+        "section": "English",
+        "topic": "Matching Words and Meanings",
+        "difficulty": "Medium",
+        "question": "Match List I (Word/Term) with List II (Meaning) for items A, B, C, D: A. Discreet, B. Discrete, C. Desecrate, D. Decrepit. Choose the correct code.",
+        "options": [
+          "A-2, B-4, C-3, D-1",
+          "A-4, B-3, C-2, D-1",
+          "A-1, B-3, C-2, D-4",
+          "A-4, B-3, C-1, D-2"
+        ],
+        "correctIndex": 0,
+        "explanation": "Discreet means tactful, Discrete means separate, Desecrate means defile, Decrepit means decaying.",
+        "id": "pyq_101"
+      },
+      {
+        "section": "English",
+        "topic": "Matching Words and Meanings",
+        "difficulty": "Medium",
+        "question": "Match List I (Word/Term) with List II (Meaning) for items A, B, C, D: A. Inflation, B. Indentation, C. Infiltration, D. Inflection. Choose the correct code.",
+        "options": [
+          "A-4, B-2, C-3, D-1",
+          "A-4, B-3, C-2, D-1",
+          "A-1, B-3, C-2, D-4",
+          "A-1, B-4, C-3, D-2"
+        ],
+        "correctIndex": 3,
+        "explanation": "Inflation relates to expansion, Indentation relates to depression, Infiltration means permeation, Inflection means declension.",
+        "id": "pyq_102"
+      },
+      {
+        "section": "English",
+        "topic": "Matching Words and Meanings",
+        "difficulty": "Medium",
+        "question": "Match List I (Word/Term) with List II (Meaning) for items A, B, C, D: A. Polyglot, B. Polymorphous, C. Polysemy, D. Polymath. Choose the correct code.",
+        "options": [
+          "A-3, B-2, C-1, D-4",
+          "A-3, B-4, C-1, D-2",
+          "A-3, B-4, C-2, D-1",
+          "A-4, B-3, C-1, D-2"
+        ],
+        "correctIndex": 1,
+        "explanation": "Polyglot means knowing more than one language, Polymorphous means having many forms, Polysemy means having more than one meaning, Polymath means a person of great and varied learning.",
+        "id": "pyq_103"
+      },
+      {
+        "section": "English",
+        "topic": "Matching Words and Meanings",
+        "difficulty": "Medium",
+        "question": "Match List I (Word/Term) with List II (Meaning) for items A, B, C, D: A. Philatelist, B. Philanthropist, C. Philologist, D. Philistine. Choose the correct code.",
+        "options": [
+          "A-2, B-4, C-3, D-1",
+          "A-4, B-3, C-2, D-1",
+          "A-1, B-3, C-2, D-4",
+          "A-3, B-4, C-1, D-2"
+        ],
+        "correctIndex": 3,
+        "explanation": "Philatelist collects stamps, Philanthropist helps the needy, Philologist studies language, Philistine does not value art or culture.",
+        "id": "pyq_104"
+      },
+      {
+        "section": "English",
+        "topic": "Matching Words and Meanings",
+        "difficulty": "Medium",
+        "question": "Match List I (Word/Term) with List II (Meaning) for items A, B, C, D: A. Tabernacle, B. Tenuous, C. Tempestuous, D. Tendentious. Choose the correct code.",
+        "options": [
+          "A-2, B-4, C-3, D-1",
+          "A-4, B-3, C-2, D-1",
+          "A-1, B-3, C-2, D-4",
+          "A-4, B-3, C-1, D-2"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tabernacle is a place of worship, Tenuous means flimsy, Tempestuous means stormy, Tendentious means biased.",
+        "id": "pyq_105"
+      },
+      {
+        "section": "English",
+        "topic": "Matching Words and Meanings",
+        "difficulty": "Medium",
+        "question": "Match List I (Word/Term) with List II (Meaning) for items A, B, C, D: A. Sacred, B. Desecration, C. Sacrosanct, D. Sacrifice. Choose the correct code.",
+        "options": [
+          "A-3, B-4, C-1, D-2",
+          "A-2, B-3, C-4, D-1",
+          "A-2, B-4, C-1, D-3",
+          "A-3, B-1, C-4, D-2"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sacred means consecrated, Desecration means defilement, Sacrosanct means inviolable, Sacrifice means oblation.",
+        "id": "pyq_106"
+      },
+      {
+        "section": "English",
+        "topic": "Matching Words and Meanings",
+        "difficulty": "Medium",
+        "question": "Match List I (Word/Term) with List II (Meaning) for items A, B, C, D: A. Triumph, B. Triumphant, C. Triumphal, D. Triumphalism. Choose the correct code.",
+        "options": [
+          "A-4, B-1, C-2, D-3",
+          "A-2, B-3, C-4, D-1",
+          "A-2, B-4, C-1, D-3",
+          "A-3, B-1, C-4, D-2"
+        ],
+        "correctIndex": 0,
+        "explanation": "Triumph means a notable success, Triumphant means feeling great pride, post, victory, Triumphal means act of celebrating a great success, Triumphalism means a show of smug superiority.",
+        "id": "pyq_107"
+      },
+      {
+        "section": "English",
+        "topic": "Matching Words and Meanings",
+        "difficulty": "Medium",
+        "question": "Match List I (Word/Term) with List II (Meaning) for items A, B, C, D: A. Revel, B. Revelry, C. Reveal, D. Reveller. Choose the correct code.",
+        "options": [
+          "A-1, B-4, C-2, D-3",
+          "A-4, B-3, C-2, D-1",
+          "A-2, B-1, C-4, D-3",
+          "A-3, B-4, C-1, D-2"
+        ],
+        "correctIndex": 2,
+        "explanation": "Revel means to make merry, Revelry means unrestrained merriment, Reveal means disclose, Reveller means boisterous individual making merry.",
+        "id": "pyq_108"
+      },
+      {
+        "section": "English",
+        "topic": "Matching Words and Meanings",
+        "difficulty": "Medium",
+        "question": "Match List I (Word/Term) with List II (Meaning) for items A, B, C, D: A. Transmit, B. Transmute, C. Transpire, D. Transient. Choose the correct code.",
+        "options": [
+          "A-3, B-4, C-2, D-1",
+          "A-4, B-2, C-3, D-1",
+          "A-2, B-4, C-1, D-3",
+          "A-4, B-3, C-1, D-2"
+        ],
+        "correctIndex": 3,
+        "explanation": "Transmit means send an electronic signal, Transmute means change into something different, Transpire means happen or occur, Transient means continue for only a short time.",
+        "id": "pyq_109"
+      },
+      {
+        "section": "English",
+        "topic": "Matching Words and Meanings",
+        "difficulty": "Medium",
+        "question": "Match List I (Word/Term) with List II (Meaning) for items A, B, C, D: A. Emanated, B. Emancipated, C. Empathised, D. Emaciated. Choose the correct code.",
+        "options": [
+          "A-3, B-4, C-2, D-1",
+          "A-4, B-2, C-1, D-3",
+          "A-3, B-1, C-4, D-2",
+          "A-4, B-3, C-1, D-2"
+        ],
+        "correctIndex": 2,
+        "explanation": "Emanated means originated, Emancipated means liberated, Empathised means commiserated, Emaciated means starved.",
+        "id": "pyq_110"
+      },
+      {
+        "section": "English",
+        "topic": "Reading Comprehension",
+        "difficulty": "Easy",
+        "question": "In this passage, women's suffrage refers to:",
+        "options": [
+          "Women's suffering",
+          "Women's inability to read",
+          "Women's right to vote in political elections",
+          "Women's anger at political rallies"
+        ],
+        "correctIndex": 2,
+        "explanation": "Suffrage historically means the right to vote in political elections.",
+        "id": "pyq_111"
+      },
+      {
+        "section": "English",
+        "topic": "Reading Comprehension",
+        "difficulty": "Easy",
+        "question": "In this passage, grassroots refers to:",
+        "options": [
+          "The common people at a local level",
+          "The common problems faced by people",
+          "The root cause of poverty",
+          "The gentry in the cities"
+        ],
+        "correctIndex": 0,
+        "explanation": "Grassroots refers to ordinary people at the local level of an organization or society.",
+        "id": "pyq_112"
+      },
+      {
+        "section": "English",
+        "topic": "Word Formation",
+        "difficulty": "Easy",
+        "question": "Which of the following is the correct noun form of subversive?",
+        "options": [
+          "Subvert",
+          "Subverting",
+          "Subversion",
+          "Subvention"
+        ],
+        "correctIndex": 2,
+        "explanation": "Subversion is the standard noun form of the adjective subversive.",
+        "id": "pyq_113"
+      },
+      {
+        "section": "English",
+        "topic": "Reading Comprehension",
+        "difficulty": "Easy",
+        "question": "In this passage, canonical literature refers to:",
+        "options": [
+          "War literature",
+          "Nonsensical literature",
+          "Influential and significant literature",
+          "Pretentious and bombastic literature"
+        ],
+        "correctIndex": 2,
+        "explanation": "Canonical literature represents the accepted, influential, and significant works of a literary tradition.",
+        "id": "pyq_114"
+      },
+      {
+        "section": "English",
+        "topic": "Vocabulary / Antonyms",
+        "difficulty": "Easy",
+        "question": "Which of the following words is opposite in meaning to the word resistant?",
+        "options": [
+          "pliant",
+          "hesitant",
+          "persistent",
+          "defiant"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pliant means yielding or compliant, making it the opposite of resistant.",
+        "id": "pyq_115"
+      },
+      {
+        "section": "English",
+        "topic": "Reading Comprehension",
+        "difficulty": "Easy",
+        "question": "This passage traces the history of...",
+        "options": [
+          "the arrival of the potato in South America from Europe",
+          "the arrival of the potato in Europe from India",
+          "the arrival of the potato in India from Europe",
+          "the arrival of the potato in India from South America"
+        ],
+        "correctIndex": 3,
+        "explanation": "The passage details the history of potatoes from their domestication in South America to their spread globally including India.",
+        "id": "pyq_116"
+      },
+      {
+        "section": "English",
+        "topic": "Reading Comprehension",
+        "difficulty": "Easy",
+        "question": "According to this passage, how long ago was the potato domesticated in South America?",
+        "options": [
+          "Two thousand years ago",
+          "Two to five thousand years ago",
+          "Four to seven thousand years ago",
+          "Ten thousand years ago"
+        ],
+        "correctIndex": 2,
+        "explanation": "The text states it was domesticated between 5000 and 2000 BC, which corresponds to four to seven thousand years ago.",
+        "id": "pyq_117"
+      },
+      {
+        "section": "English",
+        "topic": "Reading Comprehension",
+        "difficulty": "Easy",
+        "question": "In this passage the word culture refers to",
+        "options": [
+          "The arts, music, literature and other intellectual achievements",
+          "All the knowledge and values shared by a society",
+          "The practices of the Maya and Inca civilisations",
+          "Certain techniques of raising plants for propagation"
+        ],
+        "correctIndex": 3,
+        "explanation": "In the context of the agricultural passage, culture refers to the cultivation and propagation techniques of plants.",
+        "id": "pyq_118"
+      },
+      {
+        "section": "English",
+        "topic": "Grammar / Parts of Speech",
+        "difficulty": "Medium",
+        "question": "Which form of the word settlement can be used both as a verb and an adjective?",
+        "options": [
+          "Settled",
+          "Settling",
+          "Settler",
+          "Settle"
+        ],
+        "correctIndex": 0,
+        "explanation": "Settled functions as a past participle verb as well as an adjective (e.g., settled life).",
+        "id": "pyq_119"
+      },
+      {
+        "section": "English",
+        "topic": "Word Formation",
+        "difficulty": "Medium",
+        "question": "The word terraced has been formed by changing",
+        "options": [
+          "A noun to a verb",
+          "A verb to a noun",
+          "An adjective to a noun",
+          "A noun to an adjective"
+        ],
+        "correctIndex": 3,
+        "explanation": "Terraced is derived from the noun terrace, converting it into an adjective describing land formed into flat areas.",
+        "id": "pyq_120"
+      }
+    ],
+    "createdAt": "2026-12-29T20:15:02.367Z"
+  }
+]

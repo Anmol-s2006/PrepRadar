@@ -2,17 +2,18 @@ import { NextResponse } from "next/server";
 import { generateStructuredJSON } from "@/lib/geminiPool";
 import { isAdminAuthorized } from "@/lib/adminAuth";
 
-import { NextResponse } from "next/server";
-import { generateStructuredJSON } from "@/lib/geminiPool";
+export const maxDuration = 300; // Allow up to 5 mins for large 100-200 Q papers
 
-const MAX_PDF_BYTES = 10 * 1024 * 1024; // 10 MB safety cap for inline upload
+const MAX_PDF_BYTES = 20 * 1024 * 1024; // 20 MB cap for inline Gemini PDF
+const BATCH_SIZE = 25;
 
 const pyqParseSchema = {
   type: "object",
   properties: {
     suggestedTitle: {
       type: "string",
-      description: "Clean exam title derived from the paper (e.g., SSC CGL 2024 Tier-1 Shift 1 PYQ).",
+      description:
+        "Clean exam title derived from the paper (e.g., SSC CGL 2024 Tier-1 Shift 1 PYQ).",
     },
     questions: {
       type: "array",
@@ -26,7 +27,8 @@ const pyqParseSchema = {
           },
           topic: {
             type: "string",
-            description: "Specific micro-topic (e.g., Trigonometry, Constitutional Writs, Syllogism).",
+            description:
+              "Specific micro-topic (e.g., Trigonometry, Constitutional Writs, Syllogism).",
           },
           difficulty: {
             type: "string",
@@ -34,23 +36,25 @@ const pyqParseSchema = {
           },
           question: {
             type: "string",
-            description: "Full clean question text without the question number prefix.",
+            description:
+              "Full clean question text without the question number prefix.",
           },
           options: {
             type: "array",
             items: { type: "string" },
-            description: "Exactly 4 answer choices without A)/B)/C)/D) prefixes.",
+            description:
+              "Exactly 4 answer choices without A)/B)/C)/D) prefixes.",
           },
           correctIndex: {
             type: "integer",
             minimum: 0,
             maximum: 3,
             description:
-              "0-based index of the verified correct option. Use the paper's answer key if present; otherwise solve and verify it accurately.",
+              "0-based index of the verified correct option. Use the paper's answer key if present; otherwise solve accurately.",
           },
           explanation: {
             type: "string",
-            description: "Concise 1-2 line solution explaining the correct answer.",
+            description: "Concise 1-line solution explaining the correct answer.",
           },
         },
         required: [
@@ -70,6 +74,13 @@ const pyqParseSchema = {
 
 export async function POST(request) {
   try {
+    if (!isAdminAuthorized(request)) {
+      return NextResponse.json(
+        { error: "Unauthorized. Developer passkey required." },
+        { status: 401 }
+      );
+    }
+
     const formData = await request.formData();
 
     const file = formData.get("file");
@@ -79,13 +90,16 @@ export async function POST(request) {
     const customTitle = String(formData.get("title") || "").trim();
     const durationMinutes = Math.max(
       1,
-      Math.min(180, Number(formData.get("durationMinutes")) || 15)
+      Math.min(300, Number(formData.get("durationMinutes")) || 60)
     );
     const positiveMarks = Number(formData.get("positiveMarks")) || 2;
-    const negativeMarks = Math.max(0, Number(formData.get("negativeMarks")) || 0.5);
+    const negativeMarks = Math.max(
+      0,
+      Number(formData.get("negativeMarks")) || 0.5
+    );
     const maxQuestions = Math.max(
       3,
-      Math.min(25, Number(formData.get("maxQuestions")) || 10)
+      Math.min(200, Number(formData.get("maxQuestions")) || 25)
     );
 
     const hasFile = file && typeof file !== "string" && file.size > 0;
@@ -97,19 +111,8 @@ export async function POST(request) {
       );
     }
 
-    const systemInstruction = `You are an expert Indian competitive exam PYQ digitizer (${exam}).
-Extract clean, self-contained multiple-choice questions from the provided Previous Year Question paper.
-Strict rules:
-- Extract up to ${maxQuestions} high-quality MCQ questions that have exactly 4 distinct options.
-- Skip questions that depend on missing diagrams/charts that cannot be answered from text alone.
-- Strip leading option letters like "A.", "(a)", "1)" from the option strings.
-- Tag every question with an accurate section, micro-topic, difficulty (Easy/Medium/Hard), verified correctIndex (0-3), and concise explanation.
-- Double-check calculations and factual accuracy before setting correctIndex.`;
-
-    const instructionText = `Parse this ${exam} (${category}) PYQ material into up to ${maxQuestions} structured CBT mock test questions.`;
-
-    let contents;
-
+    // Prepare file base64 ONCE so every batch can reuse it cleanly
+    let base64Pdf = null;
     if (hasFile) {
       const fileName = (file.name || "").toLowerCase();
       const isPdf =
@@ -126,37 +129,65 @@ Strict rules:
         return NextResponse.json(
           {
             error:
-              "PDF exceeds 10 MB limit. Split the PDF into fewer pages or use the Paste Text tab.",
+              "PDF exceeds 20 MB limit. Compress the PDF or split it into two parts.",
           },
           { status: 400 }
         );
       }
 
       const arrayBuffer = await file.arrayBuffer();
-      const base64Data = Buffer.from(arrayBuffer).toString("base64");
-
-      contents = [
-        {
-          inlineData: {
-            data: base64Data,
-            mimeType: "application/pdf",
-          },
-        },
-        instructionText,
-      ];
-    } else {
-      contents = `${instructionText}\n\nRAW PYQ TEXT:\n${rawText.slice(0, 35000)}`;
+      base64Pdf = Buffer.from(arrayBuffer).toString("base64");
     }
 
-    const result = await generateStructuredJSON({
-      contents,
-      systemInstruction,
-      responseJsonSchema: pyqParseSchema,
-      temperature: 0.2,
-    });
+    const clippedText = rawText.slice(0, 150000);
 
-    const cleanedQuestions = (result.data.questions || [])
-      .filter(
+    const systemInstruction = `You are an expert Indian competitive exam PYQ digitizer (${exam}).
+Extract clean, self-contained multiple-choice questions strictly within the requested question number range.
+Rules:
+- Every question MUST have exactly 4 distinct options without leading A)/B)/C)/D) letters.
+- Skip questions that cannot be answered without a missing image/diagram.
+- Keep explanations crisp (1 short line) so output stays compact and accurate.
+- Double-check calculations and factual accuracy before setting correctIndex (0-3).
+- If the paper has no questions left in the requested range, return an empty questions array.`;
+
+    const allQuestions = [];
+    const seenTexts = new Set();
+    let suggestedTitle = "";
+    let lastMeta = null;
+    let batchesRun = 0;
+
+    for (let startQ = 1; startQ <= maxQuestions; startQ += BATCH_SIZE) {
+      const endQ = Math.min(startQ + BATCH_SIZE - 1, maxQuestions);
+      const batchLimit = endQ - startQ + 1;
+      batchesRun += 1;
+
+      const batchPrompt = `Extract ONLY questions #${startQ} to #${endQ} (maximum ${batchLimit} questions) from this ${exam} (${category}) PYQ paper. Do not repeat earlier questions. If fewer than ${startQ} questions exist in the paper, return an empty questions array.`;
+
+      const contents = base64Pdf
+        ? [
+            {
+              inlineData: {
+                data: base64Pdf,
+                mimeType: "application/pdf",
+              },
+            },
+            batchPrompt,
+          ]
+        : `${batchPrompt}\n\nRAW PYQ TEXT:\n${clippedText}`;
+
+      const result = await generateStructuredJSON({
+        contents,
+        systemInstruction,
+        responseJsonSchema: pyqParseSchema,
+        temperature: 0.2,
+      });
+
+      lastMeta = result.meta;
+      if (!suggestedTitle && result.data?.suggestedTitle) {
+        suggestedTitle = result.data.suggestedTitle;
+      }
+
+      const validBatch = (result.data?.questions || []).filter(
         (q) =>
           q.question &&
           Array.isArray(q.options) &&
@@ -164,43 +195,62 @@ Strict rules:
           Number.isInteger(q.correctIndex) &&
           q.correctIndex >= 0 &&
           q.correctIndex <= 3
-      )
-      .slice(0, maxQuestions)
-      .map((q, idx) => ({
-        ...q,
-        id: `pyq_${idx + 1}`,
-      }));
+      );
 
-    if (cleanedQuestions.length === 0) {
+      let addedThisBatch = 0;
+      for (const q of validBatch) {
+        const normalized = q.question.trim().toLowerCase();
+        if (seenTexts.has(normalized)) continue;
+
+        seenTexts.add(normalized);
+        allQuestions.push({
+          ...q,
+          id: `pyq_${allQuestions.length + 1}`,
+        });
+        addedThisBatch += 1;
+
+        if (allQuestions.length >= maxQuestions) break;
+      }
+
+      // Stop early once we reach the end of the paper
+      if (addedThisBatch === 0 || allQuestions.length >= maxQuestions) {
+        break;
+      }
+    }
+
+    if (allQuestions.length === 0) {
       return NextResponse.json(
         {
           error:
-            "Could not extract valid 4-option MCQs from this input. Try a clearer PDF page or paste the questions as text.",
+            "Could not extract valid 4-option MCQs from this input. Try a clearer PDF or paste the text.",
         },
         { status: 422 }
       );
     }
 
-    const uniqueSections = [...new Set(cleanedQuestions.map((q) => q.section))];
+    const uniqueSections = [...new Set(allQuestions.map((q) => q.section))];
 
     const parsedTest = {
       id: `pyq-${Date.now()}`,
       category,
       testType: "AI PYQ",
       isPyqParsed: true,
-      title: customTitle || result.data.suggestedTitle || `${exam} Parsed PYQ Mock`,
+      title: customTitle || suggestedTitle || `${exam} Parsed PYQ Mock`,
       exam,
       durationMinutes,
       positiveMarks,
       negativeMarks,
       sections: uniqueSections,
-      questions: cleanedQuestions,
+      questions: allQuestions,
       createdAt: new Date().toISOString(),
     };
 
     return NextResponse.json({
       test: parsedTest,
-      meta: result.meta,
+      meta: {
+        ...(lastMeta || {}),
+        batchesRun,
+      },
     });
   } catch (error) {
     console.error("[/api/parse-pyq] Error:", error);
