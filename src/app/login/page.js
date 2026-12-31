@@ -6,10 +6,34 @@ import { useRouter, useSearchParams } from "next/navigation";
 import { createClient } from "@/lib/supabase/client";
 import { EXAM_CATEGORIES } from "@/data/mockTests";
 
+function GoogleIcon() {
+  return (
+    <svg className="w-5 h-5" viewBox="0 0 24 24" aria-hidden="true">
+      <path
+        fill="#4285F4"
+        d="M23.49 12.27c0-.79-.07-1.54-.2-2.27H12v4.51h6.47a5.53 5.53 0 0 1-2.4 3.63v3.01h3.88c2.27-2.09 3.54-5.17 3.54-8.88z"
+      />
+      <path
+        fill="#34A853"
+        d="M12 24c3.24 0 5.95-1.07 7.94-2.91l-3.88-3.01c-1.07.72-2.45 1.15-4.06 1.15-3.12 0-5.77-2.11-6.71-4.94H1.29v3.1A12 12 0 0 0 12 24z"
+      />
+      <path
+        fill="#FBBC05"
+        d="M5.29 14.29A7.2 7.2 0 0 1 4.91 12c0-.79.14-1.56.38-2.29V6.61H1.29A12 12 0 0 0 0 12c0 1.94.46 3.77 1.29 5.39l4-3.1z"
+      />
+      <path
+        fill="#EA4335"
+        d="M12 4.77c1.76 0 3.34.61 4.58 1.79l3.44-3.44C17.95 1.19 15.24 0 12 0A12 12 0 0 0 1.29 6.61l4 3.1c.94-2.83 3.59-4.94 6.71-4.94z"
+      />
+    </svg>
+  );
+}
+
 function AuthForm() {
   const router = useRouter();
   const searchParams = useSearchParams();
   const nextPath = searchParams.get("next") || "/";
+  const urlError = searchParams.get("error") || "";
 
   const [mode, setMode] = useState("login"); // "login" | "signup"
   const [fullName, setFullName] = useState("");
@@ -18,8 +42,37 @@ function AuthForm() {
   const [password, setPassword] = useState("");
 
   const [loading, setLoading] = useState(false);
-  const [error, setError] = useState("");
+  const [googleLoading, setGoogleLoading] = useState(false);
+  const [error, setError] = useState(urlError);
   const [info, setInfo] = useState("");
+
+  async function handleGoogleLogin() {
+    setError("");
+    setInfo("");
+    setGoogleLoading(true);
+
+    try {
+      const supabase = createClient();
+      const redirectUrl = `${window.location.origin}/auth/callback?next=${encodeURIComponent(
+        nextPath
+      )}`;
+
+      const { error: oauthError } = await supabase.auth.signInWithOAuth({
+        provider: "google",
+        options: {
+          redirectTo: redirectUrl,
+          queryParams: {
+            prompt: "select_account",
+          },
+        },
+      });
+
+      if (oauthError) throw oauthError;
+    } catch (err) {
+      setError(err.message || "Google sign-in failed.");
+      setGoogleLoading(false);
+    }
+  }
 
   async function handleSubmit(e) {
     e.preventDefault();
@@ -42,6 +95,9 @@ function AuthForm() {
           email: email.trim(),
           password,
           options: {
+            emailRedirectTo: `${window.location.origin}/auth/callback?next=${encodeURIComponent(
+              nextPath
+            )}`,
             data: {
               full_name: fullName.trim(),
               target_exam: targetExam,
@@ -56,7 +112,7 @@ function AuthForm() {
           router.refresh();
         } else {
           setInfo(
-            "Account created! Check your email to confirm, or disable email confirmation in Supabase Auth settings for instant login."
+            "Verification link sent! Please check your email inbox to verify your account before logging in."
           );
         }
       } else {
@@ -96,6 +152,30 @@ function AuthForm() {
           </p>
         </div>
 
+        {/* 1-Tap Google Sign-In Button */}
+        <button
+          type="button"
+          onClick={handleGoogleLogin}
+          disabled={googleLoading || loading}
+          className="w-full py-3 px-4 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 disabled:opacity-50 text-slate-800 font-semibold text-sm flex items-center justify-center gap-3 cursor-pointer transition shadow-xs"
+        >
+          <GoogleIcon />
+          <span>
+            {googleLoading
+              ? "Redirecting to Google..."
+              : "Continue with Google"}
+          </span>
+        </button>
+
+        {/* Divider */}
+        <div className="relative flex items-center">
+          <div className="flex-grow border-t border-slate-200" />
+          <span className="shrink mx-3 text-[11px] font-semibold uppercase tracking-wider text-slate-400">
+            or use email
+          </span>
+          <div className="flex-grow border-t border-slate-200" />
+        </div>
+
         {/* Mode Switcher */}
         <div className="grid grid-cols-2 bg-slate-100 p-1 rounded-xl">
           <button
@@ -130,7 +210,7 @@ function AuthForm() {
           </button>
         </div>
 
-        {/* Form */}
+        {/* Email / Password Form */}
         <form onSubmit={handleSubmit} className="space-y-4">
           {mode === "signup" && (
             <>
@@ -210,14 +290,14 @@ function AuthForm() {
 
           <button
             type="submit"
-            disabled={loading}
+            disabled={loading || googleLoading}
             className="w-full py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 disabled:opacity-50 text-white font-bold text-sm cursor-pointer transition"
           >
             {loading
               ? "Please wait..."
               : mode === "signup"
-              ? "Create Free Student Account"
-              : "Log In to ExamAI"}
+              ? "Create Account with Email"
+              : "Log In with Email"}
           </button>
         </form>
 
