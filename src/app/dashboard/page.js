@@ -148,12 +148,7 @@ export default function StudentDashboardPage() {
             </p>
           </div>
 
-          <Link
-            href="/"
-            className="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-semibold text-sm transition shadow-sm"
-          >
-            + Attempt New Mock
-          </Link>
+          
         </header>
 
         {/* Summary KPI Cards */}
