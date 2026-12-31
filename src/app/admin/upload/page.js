@@ -206,7 +206,7 @@ export default function AdminUploadPage() {
             <span className="text-xs font-bold uppercase tracking-wider text-indigo-400">
               Developer Access Only
             </span>
-            <h1 className="text-2xl font-bold mt-1">ExamAI Admin PYQ Studio</h1>
+            <h1 className="text-2xl font-bold mt-1">PrepRadar Admin PYQ Studio</h1>
             <p className="text-xs text-slate-400 mt-1">
               Enter your ADMIN_SECRET passkey from .env.local to upload and
               publish official PYQ mock tests.

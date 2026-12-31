@@ -238,7 +238,7 @@ export default function StudentDashboardPage() {
                 href="/"
                 className="inline-block px-4 py-2 rounded-xl bg-indigo-600 text-white text-xs font-semibold"
               >
-                Browse Mock Tests
+                HOME
               </Link>
             </div>
           ) : (
