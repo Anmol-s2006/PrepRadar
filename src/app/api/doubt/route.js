@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { generateStructuredJSON } from "@/lib/geminiPool";
+import { createAdminClient } from "@/lib/supabase/admin";
 
 const doubtSchema = {
   type: "object",
@@ -7,7 +8,7 @@ const doubtSchema = {
     trapAnalysis: {
       type: "string",
       description:
-        "Explain specifically why the option the student picked is a classic trap (or, if skipped/correct, what trap the examiner planted in the distractors).",
+        "Generalized explanation of why selecting this option is a common trap (or, if skipped/correct, what trap the examiner planted in the distractors).",
     },
     examHallShortcut: {
       type: "string",
@@ -17,11 +18,11 @@ const doubtSchema = {
     coreConcept: {
       type: "string",
       description:
-        "Clear, crisp conceptual explanation in 2-3 sentences so the student never forgets the underlying rule.",
+        "Clear, crisp conceptual explanation in 2 sentences so any student remembers the rule.",
     },
     oneLineTakeaway: {
       type: "string",
-      description: "One memorable rule-of-thumb sentence to lock in before the next mock.",
+      description: "One memorable rule-of-thumb sentence.",
     },
   },
   required: [
@@ -36,13 +37,13 @@ export async function POST(request) {
   try {
     const body = await request.json();
     const {
+      testId,
+      questionId,
       exam = "SSC CGL",
       question,
       options,
       correctIndex,
       selectedIndex,
-      behaviorTag,
-      timeSec,
       topic,
     } = body || {};
 
@@ -53,37 +54,98 @@ export async function POST(request) {
       );
     }
 
+    const selectedOption =
+      selectedIndex !== undefined &&
+      selectedIndex !== null &&
+      Number.isInteger(Number(selectedIndex))
+        ? Number(selectedIndex)
+        : -1;
+
+    const adminDb = createAdminClient();
+    const canUseSharedCache = Boolean(adminDb && testId && questionId);
+
+    // 1. Check shared Supabase doubt_cache first (0 AI tokens!)
+    if (canUseSharedCache) {
+      const { data: cachedRow } = await adminDb
+        .from("doubt_cache")
+        .select(
+          "trap_analysis, exam_hall_shortcut, core_concept, one_line_takeaway, model"
+        )
+        .eq("test_id", testId)
+        .eq("question_id", questionId)
+        .eq("selected_option", selectedOption)
+        .maybeSingle();
+
+      if (cachedRow) {
+        return NextResponse.json({
+          doubt: {
+            trapAnalysis: cachedRow.trap_analysis,
+            examHallShortcut: cachedRow.exam_hall_shortcut,
+            coreConcept: cachedRow.core_concept,
+            oneLineTakeaway: cachedRow.one_line_takeaway,
+          },
+          meta: {
+            model: cachedRow.model || "cached",
+            cached: true,
+            source: "shared_supabase_cache",
+          },
+        });
+      }
+    }
+
+    // 2. Cache miss (e.g., older built-in mock or Remedial Sprint): generate once (generalized) & cache for everyone
     const pickedText =
-      selectedIndex !== undefined && selectedIndex !== null
-        ? `${String.fromCharCode(65 + selectedIndex)}) ${options[selectedIndex]}`
+      selectedOption >= 0 && selectedOption <= 3
+        ? `${String.fromCharCode(65 + selectedOption)}) ${options[selectedOption]}`
         : "Skipped (Did not attempt)";
     const correctText = `${String.fromCharCode(65 + correctIndex)}) ${
       options[correctIndex]
     }`;
 
     const systemInstruction = `You are a sharp, friendly ${exam} mentor specializing in trap analysis and exam-hall shortcuts.
-Do NOT repeat a boring textbook paragraph. Focus on why students get tricked under time pressure and how to solve it in half the time.`;
+Keep the explanation generalized so it helps ANY student who picks this option (do not mention personal timings or individual stats).`;
 
     const prompt = `Topic: ${topic}
 Question: ${question}
 Options:
 ${options.map((o, i) => `${String.fromCharCode(65 + i)}) ${o}`).join("\n")}
 
-Correct Answer: ${correctText}
-Student's Pick: ${pickedText}
-Behavior Tag: ${behaviorTag} (Time spent: ${timeSec}s)
+Official Correct Answer: ${correctText}
+Selected Option to Explain: ${pickedText}
 
-Give a trap-aware breakdown tailored to what this student actually did.`;
+Give a generalized trap-aware breakdown for any student who chose "${pickedText}".`;
 
     const result = await generateStructuredJSON({
       prompt,
       systemInstruction,
       responseJsonSchema: doubtSchema,
+      temperature: 0.25,
     });
+
+    // Save into shared doubt_cache so no future student burns tokens on this combo
+    if (canUseSharedCache) {
+      await adminDb.from("doubt_cache").upsert(
+        {
+          test_id: testId,
+          question_id: questionId,
+          selected_option: selectedOption,
+          trap_analysis: result.data.trapAnalysis,
+          exam_hall_shortcut: result.data.examHallShortcut,
+          core_concept: result.data.coreConcept,
+          one_line_takeaway: result.data.oneLineTakeaway,
+          model: result.meta?.model || "gemini",
+        },
+        { onConflict: "test_id,question_id,selected_option" }
+      );
+    }
 
     return NextResponse.json({
       doubt: result.data,
-      meta: result.meta,
+      meta: {
+        ...result.meta,
+        cached: false,
+        source: "generated_and_cached",
+      },
     });
   } catch (error) {
     console.error("[/api/doubt] Error:", error);

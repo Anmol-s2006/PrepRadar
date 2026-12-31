@@ -1,5 +1,4215 @@
 [
   {
+    "id": "pyq-1798753325851",
+    "category": "Defence",
+    "testType": "AI PYQ",
+    "isPyqParsed": true,
+    "title": "CDS-2-2025 ENGLISH",
+    "exam": "UPSC CDS",
+    "durationMinutes": 120,
+    "positiveMarks": 0.833,
+    "negativeMarks": 0.278,
+    "sections": [
+      "Vocabulary",
+      "Spotting Errors",
+      "English",
+      "Ordering of Sentences",
+      "Vocabulary / Grammar",
+      "Cloze Test"
+    ],
+    "questions": [
+      {
+        "id": "pyq_1",
+        "questionNumber": 1,
+        "section": "Vocabulary",
+        "topic": "Synonyms/Antonyms",
+        "difficulty": "Medium",
+        "question": "The opposing political parties nevertheless took a bilateral position in the national interest.",
+        "options": [
+          "impartial",
+          "intermittent",
+          "perilous",
+          "bipartisan"
+        ],
+        "correctIndex": 3,
+        "explanation": "Contextual vocabulary check.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_2",
+        "questionNumber": 2,
+        "section": "Vocabulary",
+        "topic": "Synonyms/Antonyms",
+        "difficulty": "Medium",
+        "question": "Although she had sampled food from all the restaurants in the food court, she remained indefinite towards the culinary fare on offer.",
+        "options": [
+          "imperious",
+          "indifferent",
+          "imperilled",
+          "disinvested"
+        ],
+        "correctIndex": 1,
+        "explanation": "Contextual vocabulary check.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_3",
+        "questionNumber": 3,
+        "section": "Vocabulary",
+        "topic": "Synonyms/Antonyms",
+        "difficulty": "Medium",
+        "question": "The attitude of the whalers was marked by antipathy towards the marine life they had to encounter.",
+        "options": [
+          "sympathy",
+          "empathy",
+          "indifference",
+          "animus"
+        ],
+        "correctIndex": 2,
+        "explanation": "Contextual vocabulary check.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_4",
+        "questionNumber": 4,
+        "section": "Vocabulary",
+        "topic": "Synonyms/Antonyms",
+        "difficulty": "Medium",
+        "question": "The family was rendered diligent due to the crash in the share market.",
+        "options": [
+          "indigent",
+          "intransigent",
+          "indignant",
+          "apathetic"
+        ],
+        "correctIndex": 0,
+        "explanation": "Contextual vocabulary check.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_5",
+        "questionNumber": 5,
+        "section": "Vocabulary",
+        "topic": "Synonyms/Antonyms",
+        "difficulty": "Medium",
+        "question": "He had cultivated such great temperance in his personality that he was impassioned in his dealing with the vicissitudes of life.",
+        "options": [
+          "dispassionate",
+          "perfunctory",
+          "devolved",
+          "disambiguated"
+        ],
+        "correctIndex": 0,
+        "explanation": "Contextual vocabulary check.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_6",
+        "questionNumber": 6,
+        "section": "Vocabulary",
+        "topic": "One Word Substitution",
+        "difficulty": "Medium",
+        "question": "The document was discerned to be a postscript, where clearly an earlier manuscript had been replaced by a new one.",
+        "options": [
+          "parchment",
+          "palimpsest",
+          "pastiche",
+          "montage"
+        ],
+        "correctIndex": 1,
+        "explanation": "One-word substitution for a manuscript reused or altered.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_7",
+        "questionNumber": 7,
+        "section": "Vocabulary",
+        "topic": "One Word Substitution",
+        "difficulty": "Medium",
+        "question": "He was accused of simulism for having copied from someone else without due acknowledgement.",
+        "options": [
+          "sensationalism",
+          "institutionalism",
+          "plagiarism",
+          "spoonerism"
+        ],
+        "correctIndex": 2,
+        "explanation": "One-word substitution for copying another's work.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_8",
+        "questionNumber": 8,
+        "section": "Vocabulary",
+        "topic": "One Word Substitution",
+        "difficulty": "Medium",
+        "question": "The domineering manager behaved in a paternal manner with his subordinates, not allowing them to decide for themselves.",
+        "options": [
+          "prim",
+          "petulant",
+          "presumptuous",
+          "paternalistic"
+        ],
+        "correctIndex": 3,
+        "explanation": "One-word substitution for acting in a fatherly, restrictive way.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_9",
+        "questionNumber": 9,
+        "section": "Vocabulary",
+        "topic": "Synonyms/Antonyms",
+        "difficulty": "Medium",
+        "question": "Much to their disappointment, the team leader spared no more than a reflective glance at the draft plan drawn up by his team.",
+        "options": [
+          "perfunctory",
+          "precise",
+          "engaging",
+          "egregious"
+        ],
+        "correctIndex": 0,
+        "explanation": "Contextual vocabulary check.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_10",
+        "questionNumber": 10,
+        "section": "Vocabulary",
+        "topic": "Synonyms/Antonyms",
+        "difficulty": "Medium",
+        "question": "Her actions were considered salutary because they were done without good reason or cause.",
+        "options": [
+          "ingratiated",
+          "gratuitous",
+          "grating",
+          "gargantuan"
+        ],
+        "correctIndex": 1,
+        "explanation": "Contextual vocabulary check.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_11",
+        "questionNumber": 11,
+        "section": "Spotting Errors",
+        "topic": "Grammar",
+        "difficulty": "Medium",
+        "question": "In his well-recognised stentorian yet amused voice the principal demanded an unique excuse from the student hauled up for alleged minor misdemeanour. No error",
+        "options": [
+          "In his well-recognised stentorian yet amused voice",
+          "the principal demanded an unique excuse",
+          "from the student hauled up for alleged minor misdemeanour.",
+          "No error"
+        ],
+        "correctIndex": 1,
+        "explanation": "Grammar error detection in a sentence.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_12",
+        "questionNumber": 12,
+        "section": "Spotting Errors",
+        "topic": "Grammar",
+        "difficulty": "Medium",
+        "question": "The visiting school children went around the lake during trip to the famous lake city. No error",
+        "options": [
+          "The visiting school children went around the lake",
+          "during trip to the famous lake city.",
+          "No error",
+          "No error"
+        ],
+        "correctIndex": 2,
+        "explanation": "Grammar error detection in a sentence.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_13",
+        "questionNumber": 13,
+        "section": "Spotting Errors",
+        "topic": "Grammar",
+        "difficulty": "Medium",
+        "question": "The unfair distribution of assets among the family members angered the more hardworking members of the familyowned firm. No error",
+        "options": [
+          "The unfair distribution",
+          "of assets among the family members",
+          "angered the more hardworking members of the familyowned firm.",
+          "No error"
+        ],
+        "correctIndex": 2,
+        "explanation": "Grammar error detection in a sentence.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_14",
+        "questionNumber": 14,
+        "section": "Spotting Errors",
+        "topic": "Grammar",
+        "difficulty": "Medium",
+        "question": "Given the nature of the problem it was not unnatural for there to be bad blood among the two of them. No error",
+        "options": [
+          "Given the nature of the problem",
+          "it was not unnatural for there to be",
+          "bad blood among the two of them.",
+          "No error"
+        ],
+        "correctIndex": 2,
+        "explanation": "Grammar error detection in a sentence.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_15",
+        "questionNumber": 15,
+        "section": "Spotting Errors",
+        "topic": "Grammar",
+        "difficulty": "Medium",
+        "question": "He emphasised the need for strict discipline and compliance among the newly-appointed staff. No error",
+        "options": [
+          "He emphasised the need for",
+          "strict discipline and compliance",
+          "among the newly-appointed staff.",
+          "No error"
+        ],
+        "correctIndex": 3,
+        "explanation": "Grammar error detection in a sentence.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_16",
+        "questionNumber": 16,
+        "section": "Spotting Errors",
+        "topic": "Grammar",
+        "difficulty": "Medium",
+        "question": "The officer marvelled at the low attendance remarking on the presence of less than twenty people at work. No error",
+        "options": [
+          "The officer marvelled at the low attendance",
+          "remarking on the presence of",
+          "less than twenty people at work.",
+          "No error"
+        ],
+        "correctIndex": 2,
+        "explanation": "Grammar error detection in a sentence.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_17",
+        "questionNumber": 17,
+        "section": "Spotting Errors",
+        "topic": "Grammar",
+        "difficulty": "Medium",
+        "question": "The entire attention of the visiting dignitaries centred around the craftwork on display. No error",
+        "options": [
+          "The entire attention of the visiting dignitaries",
+          "centred around",
+          "the craftwork on display.",
+          "No error"
+        ],
+        "correctIndex": 1,
+        "explanation": "Grammar error detection in a sentence.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_18",
+        "questionNumber": 18,
+        "section": "Spotting Errors",
+        "topic": "Grammar",
+        "difficulty": "Medium",
+        "question": "A group of wayfaring tourists who had trudged for hundreds of kilometres has finally arrived at the destination. No error",
+        "options": [
+          "A group of wayfaring tourists",
+          "who had trudged for hundreds of kilometres",
+          "has finally arrived at the destination.",
+          "No error"
+        ],
+        "correctIndex": 3,
+        "explanation": "Grammar error detection in a sentence.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_19",
+        "questionNumber": 19,
+        "section": "Spotting Errors",
+        "topic": "Grammar",
+        "difficulty": "Medium",
+        "question": "The tumult among the gathered spectators rose to a crescendo upon the arrival of their most favourite superstar. No error",
+        "options": [
+          "The tumult among the gathered spectators",
+          "rose to a crescendo",
+          "upon the arrival of their most favourite superstar.",
+          "No error"
+        ],
+        "correctIndex": 2,
+        "explanation": "Grammar error detection in a sentence.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_20",
+        "questionNumber": 20,
+        "section": "Spotting Errors",
+        "topic": "Grammar",
+        "difficulty": "Medium",
+        "question": "The listings on the menu that had been proffered by him were selected after meticulous care and discernment with regard to taste and preference. No error",
+        "options": [
+          "The listings on the menu that had been proffered by him",
+          "were selected after meticulous care",
+          "and discernment with regard to taste and preference.",
+          "No error"
+        ],
+        "correctIndex": 3,
+        "explanation": "Grammar error detection in a sentence.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_21",
+        "questionNumber": 21,
+        "section": "English",
+        "topic": "Grammar and Usage",
+        "difficulty": "Easy",
+        "question": "Not ________ metal is necessarily solid in its natural state.",
+        "options": [
+          "each",
+          "every",
+          "all",
+          "any"
+        ],
+        "correctIndex": 1,
+        "explanation": "Fill in the blank with appropriate determiner.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_22",
+        "questionNumber": 22,
+        "section": "English",
+        "topic": "Grammar and Usage",
+        "difficulty": "Easy",
+        "question": "The reminder has gone out on ________ occasions, requiring personnel to complete their personal files.",
+        "options": [
+          "further",
+          "several",
+          "untold",
+          "most"
+        ],
+        "correctIndex": 1,
+        "explanation": "Fill in the blank with appropriate determiner.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_23",
+        "questionNumber": 23,
+        "section": "English",
+        "topic": "Prepositions",
+        "difficulty": "Easy",
+        "question": "It is important for people to work ________ their co-workers in the office to ensure maximum productivity.",
+        "options": [
+          "for",
+          "into",
+          "with",
+          "over"
+        ],
+        "correctIndex": 2,
+        "explanation": "Fill in the blank with appropriate preposition.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_24",
+        "questionNumber": 24,
+        "section": "English",
+        "topic": "Grammar and Usage",
+        "difficulty": "Medium",
+        "question": "You can choose ________ shirt you like from the collection available in the shop.",
+        "options": [
+          "whatever",
+          "whatsoever",
+          "whichever",
+          "which"
+        ],
+        "correctIndex": 2,
+        "explanation": "Choose the correct relative pronoun/determiner.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_25",
+        "questionNumber": 25,
+        "section": "English",
+        "topic": "Grammar and Usage",
+        "difficulty": "Medium",
+        "question": "Depending on your preference, you can choose to complete either or ________ courses being offered by the university.",
+        "options": [
+          "some",
+          "many",
+          "any",
+          "both"
+        ],
+        "correctIndex": 3,
+        "explanation": "Choose the correct option to fill the blank.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_26",
+        "questionNumber": 26,
+        "section": "English",
+        "topic": "Confusables / Similar Sounding Words",
+        "difficulty": "Medium",
+        "question": "Dairy, Dreary, Diary: 1. She quietly stored all her sacred memories in her private dairy. 2. The proceedings of the meeting went on and on and were quite dreary. 3. They always bought their milk products from the local diary. In which of the sentences given above has/have the words been used correctly?",
+        "options": [
+          "1 and 3 only",
+          "2 only",
+          "2 and 3 only",
+          "1, 2 and 3"
+        ],
+        "correctIndex": 1,
+        "explanation": "Evaluate usage of confusable words.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_27",
+        "questionNumber": 27,
+        "section": "English",
+        "topic": "Confusables / Similar Sounding Words",
+        "difficulty": "Medium",
+        "question": "Braid, Beard, Brood: 1. The engineers were asked to braid the river by converting it into single body with the aid of an artificial dam. 2. Wise men, they say, often sport a beard. 3. Among certain avian species the males are known to brood the eggs laid by females. In which of the sentences given above has/have the words been used correctly?",
+        "options": [
+          "1 and 3 only",
+          "2 only",
+          "2 and 3 only",
+          "1, 2 and 3"
+        ],
+        "correctIndex": 2,
+        "explanation": "Evaluate usage of confusable words.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_28",
+        "questionNumber": 28,
+        "section": "English",
+        "topic": "Confusables / Similar Sounding Words",
+        "difficulty": "Medium",
+        "question": "Lesion, Legion, Lesson: 1. The scan of the affected area indicated the presence of a life-threatening lesion. 2. He had a legion of followers who hung on to his every word. 3. It is important to lesson the burden of others as we venture through life. In which of the sentences given above has/have the words been used correctly?",
+        "options": [
+          "1 and 2 only",
+          "1 only",
+          "2 only",
+          "1, 2 and 3"
+        ],
+        "correctIndex": 0,
+        "explanation": "Evaluate usage of confusable words.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_29",
+        "questionNumber": 29,
+        "section": "English",
+        "topic": "Confusables / Similar Sounding Words",
+        "difficulty": "Medium",
+        "question": "Depose, Deplore, Deport: 1. The director asked the actor to depose himself and instead act naturally. 2. The people are enthusiastically declaring that they deplore the salutary impact of the decisions taken by the administration. 3. Under extreme circumstances, the government can deport someone from a country. In which of the sentences given above has/have the words been used correctly?",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "2 only",
+          "3 only"
+        ],
+        "correctIndex": 3,
+        "explanation": "Evaluate usage of confusable words.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_30",
+        "questionNumber": 30,
+        "section": "English",
+        "topic": "Confusables / Similar Sounding Words",
+        "difficulty": "Medium",
+        "question": "Bate, Bait, Bade: 1. Those who had gathered for the unveiling were asked to bate their curiosity. 2. They set the bait to capture the leopard for tagging. 3. He reluctantly bade goodbye to his belongings. In which of the sentences given above has/have the words been used correctly?",
+        "options": [
+          "1, 2 and 3",
+          "2 and 3 only",
+          "1 only",
+          "2 only"
+        ],
+        "correctIndex": 0,
+        "explanation": "Evaluate usage of confusable words.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_31",
+        "questionNumber": 31,
+        "section": "English",
+        "topic": "Idioms and Phrases",
+        "difficulty": "Easy",
+        "question": "Someone's ears are flapping",
+        "options": [
+          "Someone in a state of intense agitation",
+          "Someone in a state of heightened excitement",
+          "Someone desperate to eavesdrop on a conversation",
+          "Someone embarrassed at being caught in the act of lying"
+        ],
+        "correctIndex": 2,
+        "explanation": "Meaning of idiom: Someone's ears are flapping.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_32",
+        "questionNumber": 32,
+        "section": "English",
+        "topic": "Idioms and Phrases",
+        "difficulty": "Medium",
+        "question": "Twist of the knife",
+        "options": [
+          "Slicing through the difficulties that one faces in life",
+          "To accept defeat in the face of an enemy",
+          "The last thrust of a difficult operation",
+          "To make someone who is already feeling bad, feel worse with one's words or actions"
+        ],
+        "correctIndex": 3,
+        "explanation": "Meaning of idiom: Twist of the knife.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_33",
+        "questionNumber": 33,
+        "section": "English",
+        "topic": "Idioms and Phrases",
+        "difficulty": "Easy",
+        "question": "Blow your own trumpet",
+        "options": [
+          "Be very loud in company",
+          "All sound and fury, signifying nothing",
+          "Excessively boastful of one's own achievements",
+          "Be scathing in one's criticism of others"
+        ],
+        "correctIndex": 2,
+        "explanation": "Meaning of idiom: Blow your own trumpet.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_34",
+        "questionNumber": 34,
+        "section": "English",
+        "topic": "Idioms and Phrases",
+        "difficulty": "Easy",
+        "question": "Get under someone's skin",
+        "options": [
+          "To fall intensely in love with someone",
+          "To cause intense liking in someone",
+          "To understand someone completely",
+          "To annoy or irritate someone intensely"
+        ],
+        "correctIndex": 3,
+        "explanation": "Meaning of idiom: Get under someone's skin.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_35",
+        "questionNumber": 35,
+        "section": "English",
+        "topic": "Idioms and Phrases",
+        "difficulty": "Easy",
+        "question": "Many hands make light work",
+        "options": [
+          "Many people working together can light a new path",
+          "Many people helping can help accomplish a task quickly",
+          "Many people working together can make work non-serious",
+          "Workers light up the work they undertake"
+        ],
+        "correctIndex": 1,
+        "explanation": "Meaning of proverb: Many hands make light work.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_36",
+        "questionNumber": 36,
+        "section": "English",
+        "topic": "Idioms and Phrases",
+        "difficulty": "Medium",
+        "question": "A bird in hand is worth two in the bush",
+        "options": [
+          "What's hidden is always a matter of speculation",
+          "What we have is always more valuable that what we have a chance of getting",
+          "A gift is always better kept close to oneself",
+          "What can happen is always better than what has happened"
+        ],
+        "correctIndex": 1,
+        "explanation": "Meaning of proverb: A bird in hand is worth two in the bush.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_37",
+        "questionNumber": 37,
+        "section": "English",
+        "topic": "Idioms and Phrases",
+        "difficulty": "Medium",
+        "question": "Make heavy weather",
+        "options": [
+          "Cloud seeding",
+          "To pollute the air",
+          "To complain about wet and rainy conditions",
+          "Unnecessarily create difficulty in dealing with a task"
+        ],
+        "correctIndex": 3,
+        "explanation": "Meaning of idiom: Make heavy weather.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_38",
+        "questionNumber": 38,
+        "section": "English",
+        "topic": "Idioms and Phrases",
+        "difficulty": "Easy",
+        "question": "Sweep under the carpet",
+        "options": [
+          "Maintain secrecy under any circumstance",
+          "Hide from general view",
+          "Keep a problem under wraps in the hope that it will be forgotten",
+          "Do a quick clean up job"
+        ],
+        "correctIndex": 2,
+        "explanation": "Meaning of idiom: Sweep under the carpet.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_39",
+        "questionNumber": 39,
+        "section": "English",
+        "topic": "Idioms and Phrases",
+        "difficulty": "Easy",
+        "question": "A purple patch",
+        "options": [
+          "A beautiful valley of flowers",
+          "The final bloom of the season",
+          "A great run of luck or success or form",
+          "A bodily discolouration related to heredity"
+        ],
+        "correctIndex": 2,
+        "explanation": "Meaning of idiom: A purple patch.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_40",
+        "questionNumber": 40,
+        "section": "English",
+        "topic": "Idioms and Phrases",
+        "difficulty": "Medium",
+        "question": "Put out to pasture",
+        "options": [
+          "To retire or render redundant",
+          "To feed someone",
+          "To diminish importance",
+          "To incubate"
+        ],
+        "correctIndex": 0,
+        "explanation": "Meaning of idiom: Put out to pasture.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_41",
+        "questionNumber": 41,
+        "section": "English",
+        "topic": "Sentence Pairing and Relation",
+        "difficulty": "Medium",
+        "question": "S1: Failure is the stepping stone to success. S2: Successive failures are not however successive stepping stones to success. The second sentence:",
+        "options": [
+          "contradicts the wisdom of the first",
+          "contrasts the wisdom of the first",
+          "confirms the wisdom of the first",
+          "qualifies the wisdom of the first"
+        ],
+        "correctIndex": 3,
+        "explanation": "The second sentence places a specific condition or limitation, thereby qualifying the first statement.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_42",
+        "questionNumber": 42,
+        "section": "English",
+        "topic": "Sentence Pairing and Relation",
+        "difficulty": "Medium",
+        "question": "S1: All human beings are created equal in every respect. S2: Some people are more equal than others. The second sentence:",
+        "options": [
+          "contradicts the first",
+          "corroborates the first",
+          "correlates to the first",
+          "coincides with the first"
+        ],
+        "correctIndex": 0,
+        "explanation": "The second statement directly opposes the assertion made in the first statement.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_43",
+        "questionNumber": 43,
+        "section": "English",
+        "topic": "Sentence Pairing and Relation",
+        "difficulty": "Medium",
+        "question": "S1: The origin of the universe has been traced to the Big Bang. S2: There can be no knowledge of what existed before the Big Bang. The second sentence:",
+        "options": [
+          "contradicts the assertion made in the first",
+          "explains the basis behind the first",
+          "establishes limits on the assertion made in the first",
+          "confirms the assertion made in the first"
+        ],
+        "correctIndex": 2,
+        "explanation": "The second sentence sets boundary conditions or limits on the scope of knowledge regarding the first sentence's premise.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_44",
+        "questionNumber": 44,
+        "section": "English",
+        "topic": "Sentence Pairing and Relation",
+        "difficulty": "Medium",
+        "question": "S1: The highest clouds in the skies are the most fascinating. S2: We are most attracted to those things that are most out of our reach. The second sentence:",
+        "options": [
+          "reiterates the axiom stated in the first",
+          "annuls the axiom stated in the first",
+          "contradicts the axiom stated in the first",
+          "contrasts the assertion made in the first"
+        ],
+        "correctIndex": 0,
+        "explanation": "The second sentence reinforces or echoes the underlying concept of fascination/attraction presented in the first.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_45",
+        "questionNumber": 45,
+        "section": "English",
+        "topic": "Sentence Pairing and Relation",
+        "difficulty": "Medium",
+        "question": "S1: A four-stroke engine is more efficient than a two-stroke engine. S2: The two-stroke engine has been phased out to protect the environment. The second sentence:",
+        "options": [
+          "correlates to the first",
+          "contradicts the first",
+          "contrasts with the first",
+          "confirms the first"
+        ],
+        "correctIndex": 0,
+        "explanation": "The second sentence provides an associated fact about the two-stroke engine related to its environmental impact.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_46",
+        "questionNumber": 46,
+        "section": "English",
+        "topic": "Sentence Pairing and Relation",
+        "difficulty": "Medium",
+        "question": "S1: Bottled water is safer than tap water. S2: In many countries tap water is fed to babies. The second sentence:",
+        "options": [
+          "asserts the first",
+          "confirms the first",
+          "contrasts with the first",
+          "is an extension of the first"
+        ],
+        "correctIndex": 2,
+        "explanation": "The second sentence provides a contrast or unexpected reality regarding tap water usage.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_47",
+        "questionNumber": 47,
+        "section": "English",
+        "topic": "Sentence Pairing and Relation",
+        "difficulty": "Medium",
+        "question": "S1: The peacock is India's national bird. S2: The Great Indian Bustard is the state bird of Rajasthan. The second sentence:",
+        "options": [
+          "provides additional information to what is contained in the first",
+          "provides contradictory information to what is contained in the first",
+          "provides less information than what is contained in the first",
+          "provides escalatory information to what is contained in the first"
+        ],
+        "correctIndex": 0,
+        "explanation": "The second sentence gives supplementary details about another bird designation.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_48",
+        "questionNumber": 48,
+        "section": "English",
+        "topic": "Sentence Pairing and Relation",
+        "difficulty": "Medium",
+        "question": "S1: Field games are generally more popular than individual sports. S2: Across the world tennis is more popular than hockey. The second sentence:",
+        "options": [
+          "reiterates the first",
+          "contradicts the first",
+          "contrasts with the first",
+          "reinforces the first"
+        ],
+        "correctIndex": 1,
+        "explanation": "Tennis (individual/small team) being contrasted or compared with a field game like hockey demonstrates an exception or counterexample.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_49",
+        "questionNumber": 49,
+        "section": "English",
+        "topic": "Sentence Pairing and Relation",
+        "difficulty": "Medium",
+        "question": "S1: Forest cover is conducive to ecological recovery. S2: Unchecked urbanisation leads to environmental degradation. The second sentence:",
+        "options": [
+          "correlates to the first",
+          "disputes the first",
+          "contrasts with the first",
+          "contradicts the first"
+        ],
+        "correctIndex": 0,
+        "explanation": "The two statements represent related and parallel concepts regarding the environment.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_50",
+        "questionNumber": 50,
+        "section": "English",
+        "topic": "Sentence Pairing and Relation",
+        "difficulty": "Medium",
+        "question": "S1: Indians have been emigrating to countries across the world for centuries. S2: The Indian diaspora is a model of success across the world. The second sentence:",
+        "options": [
+          "corroborates the first",
+          "disputes the first",
+          "is a logical consequence of the first",
+          "has no logical dependence on the first"
+        ],
+        "correctIndex": 3,
+        "explanation": "The success of the diaspora strongly supports and extends the premise of long-standing emigration.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_51",
+        "questionNumber": 51,
+        "section": "English",
+        "topic": "Sentence Rearrangement",
+        "difficulty": "Medium",
+        "question": "and the outcome in cases selected in prior years' (P) / the suggestions received from the field (Q) / formations are reviewed by a cross functional (R) / committee to refine the scenarios and parameters (S)",
+        "options": [
+          "QPRS",
+          "PQRS",
+          "SQPR",
+          "RSQP"
+        ],
+        "correctIndex": 0,
+        "explanation": "Logical sequencing of sentence parts forms QPRS.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_52",
+        "questionNumber": 52,
+        "section": "English",
+        "topic": "Sentence Rearrangement",
+        "difficulty": "Medium",
+        "question": "pollution control equipment broadly include wastewater treatment plants, (P) / the various categories of water (Q) / drinking water treatment plants and effluent treatment plants (R) / S missing or continuous text",
+        "options": [
+          "PQRS",
+          "QSRP",
+          "RPQS",
+          "SRQP"
+        ],
+        "correctIndex": 2,
+        "explanation": "Logical sequence of clauses.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_53",
+        "questionNumber": 53,
+        "section": "English",
+        "topic": "Sentence Rearrangement",
+        "difficulty": "Medium",
+        "question": "facilitate the present and prospective entrepreneurs (P) / for manufacturing and service units (Q) / were notified in 2020, with guidelines to (R) / some new composite criteria of classification (S)",
+        "options": [
+          "RPQS",
+          "SQPR",
+          "SQRP",
+          "QSPR"
+        ],
+        "correctIndex": 2,
+        "explanation": "Logical sequence of sentence fragments.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_54",
+        "questionNumber": 54,
+        "section": "English",
+        "topic": "Sentence Rearrangement",
+        "difficulty": "Medium",
+        "question": "outside the formal education system (P) / the policy seeks to educate and (Q) / equip potential entrepreneurs, both within and (R) / in the entrepreneurship domain (S)",
+        "options": [
+          "PQRS",
+          "SRPQ",
+          "RSQP",
+          "SQRP"
+        ],
+        "correctIndex": 3,
+        "explanation": "Arranging the sentence segments grammatically.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_55",
+        "questionNumber": 55,
+        "section": "English",
+        "topic": "Sentence Rearrangement",
+        "difficulty": "Medium",
+        "question": "organizing Rozgar Melas across the nation for (P) / providing suitable job opportunities in the private sector to the youth (Q) / National Skill Development Corporation under the aegis of MSDE has been (R) / to give impetus to the employment initiatives in the country (S)",
+        "options": [
+          "SRQP",
+          "PQSR",
+          "RPQS",
+          "QSPR"
+        ],
+        "correctIndex": 2,
+        "explanation": "Grammatical jumble arrangement.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_56",
+        "questionNumber": 56,
+        "section": "English",
+        "topic": "Sentence Rearrangement",
+        "difficulty": "Medium",
+        "question": "to women-led development and the dream of New India (P) / India is moving from women's development (Q) / and an equal partner in the country's overall development (R) / is where women are empowered, strong (S)",
+        "options": [
+          "QPRS",
+          "QPSR",
+          "SQPR",
+          "PSRQ"
+        ],
+        "correctIndex": 1,
+        "explanation": "Structuring the sentence logically.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_57",
+        "questionNumber": 57,
+        "section": "English",
+        "topic": "Sentence Rearrangement",
+        "difficulty": "Medium",
+        "question": "to provide additional one crore LPG (P) / Ujjwala 2.0 was launched in 2021 (Q) / households under the Pradhan Mantri Ujjwala Yojana (R) / connections to adult women of poor (S)",
+        "options": [
+          "QSRP",
+          "SRPQ",
+          "PSQR",
+          "QPSR"
+        ],
+        "correctIndex": 3,
+        "explanation": "Arranging sentence fragments into a coherent sentence.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_58",
+        "questionNumber": 58,
+        "section": "English",
+        "topic": "Sentence Rearrangement",
+        "difficulty": "Medium",
+        "question": "process from the initial stage of planning environmental impact assessment (P) / is a planning tool to integrate environmental (Q) / concerns into the developmental (R) / S missing or continuous text",
+        "options": [
+          "QSRP",
+          "QRSP",
+          "SPQR",
+          "QPSR"
+        ],
+        "correctIndex": 1,
+        "explanation": "Proper ordering of phrases.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_59",
+        "questionNumber": 59,
+        "section": "English",
+        "topic": "Sentence Rearrangement",
+        "difficulty": "Medium",
+        "question": "that may push the viewers to (P) / hours of content are shown in a way (Q) / think that they are watching a programme rather than an advertisement (R) / S missing or continuous text",
+        "options": [
+          "QPRS",
+          "SQPR",
+          "SQRP",
+          "RSQP"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cohesive ordering of clauses.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_60",
+        "questionNumber": 60,
+        "section": "English",
+        "topic": "Sentence Rearrangement",
+        "difficulty": "Medium",
+        "question": "engaged in performing visual and literary arts in the field of intangible heritage (P) / the Ministry extends financial support to individuals, group of individuals and cultural organisations (Q) / R missing or continuous text",
+        "options": [
+          "RSPQ",
+          "QPSR",
+          "RQPS",
+          "PSQR"
+        ],
+        "correctIndex": 0,
+        "explanation": "Logical alignment of sentence parts.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_61",
+        "questionNumber": 61,
+        "section": "Ordering of Sentences",
+        "topic": "Sentence Rearrangement",
+        "difficulty": "Medium",
+        "question": "S1: The Tungabhadra is the chief tributary of the Krishna formed by the union, near Kudali, of the two streams Tunga and Bhadra.\nS6: The Tungabhadra has served as a historic natural frontier right through the centuries.\nP: The river is perennial in character and comes down in frequent heavy rushes during the rains.\nQ: The rain-bearing river was dammed by the rulers of Vijayanagara near Hampi for watering the palaces and gardens of that great city.\nR: The united stream strikes in a north-easterly direction through Mysore and skirts the adjacent districts.\nS: The bed of both the headstreams of the Tungabhadra is rocky.",
+        "options": [
+          "PQSR",
+          "PRSQ",
+          "RSPQ",
+          "RQSP"
+        ],
+        "correctIndex": 2,
+        "explanation": "Logical sequence of sentences in a passage.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_62",
+        "questionNumber": 62,
+        "section": "Ordering of Sentences",
+        "topic": "Sentence Rearrangement",
+        "difficulty": "Hard",
+        "question": "S1: In July 1917, Prince Lvov was replaced by a socialist revolutionary Alexander Kerensky as the head of the provisional government.\nS6: In Russia the Soviets have been in existence since 1905, and the Soviet system played a especially important role under the Provisional Government.\nP: However, such a partial replacement failed to satisfy the Bolsheviks.\nQ: The revolutionaries did not want a parliamentary republic nor a bourgeois democracy but rather they wanted a soviet of workers, soldiers, and labourers.\nR: When the February Revolution broke out, the leader of the Bolsheviks, Lenin, was in Switzerland.\nS: He arrived in Russia in April 1917, and was followed by Trotsky.",
+        "options": [
+          "PQSR",
+          "PRSQ",
+          "QPSR",
+          "RQSP"
+        ],
+        "correctIndex": 1,
+        "explanation": "Logical ordering of historical sentences.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_63",
+        "questionNumber": 63,
+        "section": "Ordering of Sentences",
+        "topic": "Sentence Rearrangement",
+        "difficulty": "Medium",
+        "question": "S1: The history of India's struggle for freedom is an enthralling one.\nS6: A more vibrant retelling is perhaps required of this tumultuous period of our history.\nP: It has all the drama and excitement of an epic tale.\nQ: And yet, in most history textbooks, what students encounter are facts, figures, names and numbers.\nR: As in epics, heroism was often accompanied by extreme sacrifice.\nS: Accounts of this period are loaded with tales of loyalty, allegiance, high ideals and peaceful protests.",
+        "options": [
+          "PQSR",
+          "SQRP",
+          "QPSR",
+          "PRSQ"
+        ],
+        "correctIndex": 3,
+        "explanation": "Logical sequence of sentences in a passage.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_64",
+        "questionNumber": 64,
+        "section": "Ordering of Sentences",
+        "topic": "Sentence Rearrangement",
+        "difficulty": "Hard",
+        "question": "S1: Louis XVI of the Bourbon family of Kings married the Austrian princess Marie Antoinette in 1770.\nS6: Remarkably nevertheless, under Louis XVI, France helped the thirteen American colonies to gain their independence from Britain.\nP: Furthermore, lenders, who gave the state credit, now began to charge 10 per cent interest on loans.\nQ: The ascension was preceded by a war that added more than a billion livre to a debt that had already risen to more than 2 billion livre.\nR: In 1774, Louis XVI ascended the throne of France at the age of 20.\nS: Long years of war had drained the financial resources of France.",
+        "options": [
+          "SRPQ",
+          "SQRP",
+          "RQSP",
+          "RSQP"
+        ],
+        "correctIndex": 2,
+        "explanation": "Logical sequence of sentences in a passage.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_65",
+        "questionNumber": 65,
+        "section": "Ordering of Sentences",
+        "topic": "Sentence Rearrangement",
+        "difficulty": "Medium",
+        "question": "S1: Montesquieu was a great philosopher of his time.\nS6: He supported constitutional monarchy in France like the English one.\nP: He wanted power to be shared between the king, the nobles, and the Third Estate.\nQ: In his book The Spirit of the Laws, he propagated the theory of separating powers into three branches of government - the Legislative, the Executive and the Judiciary.\nR: To prevent any one of the three classes from becoming too powerful, Montesquieu suggested the making of a new constitution based on checks and balances.\nS: If this was done, he argued, there would be no tyranny and the liberty of the individual could be safeguarded.",
+        "options": [
+          "PQSR",
+          "SQRP",
+          "QPRS",
+          "RSQP"
+        ],
+        "correctIndex": 2,
+        "explanation": "Logical sequence of sentences in a passage.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_66",
+        "questionNumber": 66,
+        "section": "Ordering of Sentences",
+        "topic": "Sentence Rearrangement",
+        "difficulty": "Hard",
+        "question": "S1: Glaciation has important effects on the landscape beyond the direct modifications created by ice erosion and deposition.\nS6: At the same time, ice advanced from the Welsh mountains into the Vale of Evesham and combined with northern ice to pond up a large proglacial lake covering much of the Midlands.\nP: One example is that glaciation frequently disrupts pre-existing drainage lines, initiating a new pattern persisting after the ice has disappeared.\nQ: The Midlands, what is now the Coventry/Warwick area, was formerly drained by the head waters of the River Soar, flowing into the Trent south of Nottingham.\nR: Two well-documented instances of such effects occur in England.\nS: During glaciation, the valleys of Soar and Trent were occupied by ice advancing from the north.",
+        "options": [
+          "PQSR",
+          "RPQS",
+          "SRPQ",
+          "RSQP"
+        ],
+        "correctIndex": 1,
+        "explanation": "Logical sequence of sentences in a passage.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_67",
+        "questionNumber": 67,
+        "section": "Ordering of Sentences",
+        "topic": "Sentence Rearrangement",
+        "difficulty": "Hard",
+        "question": "S1: The primary evidence for climate change that occurred many million years ago is the rocks and deposits themselves.\nS6: In other words, despite the clear legacy in many parts of the world of recent glaciation, the vast majority of sedimentary rocks were laid down in warm climatic conditions.\nP: Sediments and fossil in the poles tell us a great deal about the environment in which they were laid down.\nQ: We must, of course, bear in mind when interpreting this information that, because of the movement of the continents, no one latitude of the Earth has necessarily gone through such marked climatic vicissitudes.\nR: Nevertheless, even allowing for this factor, one of the most remarkable discoveries about the climate change of the past is that the two poles of the Earth have been free of ice for at least 90 per cent of the known history of the planet.\nS: We may find in close proximity to one another, coal deposits indicating the humid conditions of the tropics, red sandstones laid down in deserts and morainic materials reflecting polar conditions.",
+        "options": [
+          "PQSR",
+          "QSPR",
+          "SQRP",
+          "RSQP"
+        ],
+        "correctIndex": 2,
+        "explanation": "Logical sequence of sentences in a passage.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_68",
+        "questionNumber": 68,
+        "section": "Ordering of Sentences",
+        "topic": "Sentence Rearrangement",
+        "difficulty": "Hard",
+        "question": "S1: Every geological period has been dominated by one particular form of life; as conditions changed to those of a new period, different types of organisms emerged into dominance.\nS6: The origin of completely new biological systems is comparatively rare, so consequently only a few major types have developed during the history of life.\nP: Individual shifts rely on opportunity, ecological access, and the development of a new adaptation.\nQ: Characteristically these shifts are rapid and followed by a bout of adaptive radiation into the new ecological zone - for example, with the emergence of life on land.\nR: Within each period, natural selection has created a vast array of adaptive experiments culminating in a breakthrough to a new biological system that may cross the ecological barrier to the next period.\nS: Every breakthrough of shift in dominance is dependent on ones that have occurred before so that the process of evolution is progressive.",
+        "options": [
+          "PQSR",
+          "QSPR",
+          "RSPQ",
+          "RQPS"
+        ],
+        "correctIndex": 2,
+        "explanation": "Logical sequence of sentences in a passage.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_69",
+        "questionNumber": 69,
+        "section": "Ordering of Sentences",
+        "topic": "Sentence Rearrangement",
+        "difficulty": "Medium",
+        "question": "S1: The sun is the primary transmitter of energy for the processes of change on the Earth's surface and in the atmosphere.\nS6: Only a small part of insolation is absorbed and converted into thermal energy.\nP: Its rays are transmitted in various wavelengths of the solar spectrum, mainly in the ultraviolet, visible, and infrared bands.\nQ: When components of the solar spectrum reach the earth, the insolation is partially absorbed and converted to thermal energy.\nR: The amount of energy the earth receives from other celestial bodies is negligible by comparison.\nS: Radiant energy from the sun that strikes the earth is called insolation.",
+        "options": [
+          "PSQR",
+          "QSPR",
+          "SQRP",
+          "RSQP"
+        ],
+        "correctIndex": 0,
+        "explanation": "Logical sequence of sentences in a passage.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_70",
+        "questionNumber": 70,
+        "section": "Ordering of Sentences",
+        "topic": "Sentence Rearrangement",
+        "difficulty": "Medium",
+        "question": "S1: Temperature indicates the relative degree of molecular activity, or heat, of a substance.\nS6: The boiling point of water under standard conditions is at 100 degrees Centigrade.\nP: Temperature is an index of sensible heat, not a direct measure of the quantity of energy.\nQ: Zero on this scale is the 'triple point' temperature, at which the gaseous, liquid, and solid states of water are at equilibrium under standard atmospheric pressure.\nR: If heat flows from one body to another, the former has the higher temperature.\nS: To indicate the temperature of a body, an arbitrary scale of reference is employed.",
+        "options": [
+          "QSRP",
+          "QSPR",
+          "SQRP",
+          "PRSQ"
+        ],
+        "correctIndex": 3,
+        "explanation": "Logical sequence of sentences in a passage.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_71",
+        "questionNumber": 71,
+        "section": "Vocabulary / Grammar",
+        "topic": "Matching Parts of Speech",
+        "difficulty": "Medium",
+        "question": "Match List I (Parts of Speech) with List II (Word):\nA. Noun - 1. Qualification\nB. Verb - 2. Conditionally\nC. Adverb - 3. Qualify\nD. Adjective - 4. Qualifying",
+        "options": [
+          "(a) 2 4 3 1",
+          "(b) 1 2 3 4",
+          "(c) 1 3 2 4",
+          "(d) 2 3 4 1"
+        ],
+        "correctIndex": 2,
+        "explanation": "Match words with their correct parts of speech.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_72",
+        "questionNumber": 72,
+        "section": "Vocabulary / Grammar",
+        "topic": "Matching Parts of Speech",
+        "difficulty": "Medium",
+        "question": "Match List I (Parts of Speech) with List II (Word):\nA. Noun - 1. Error\nB. Verb - 2. Erroneously\nC. Adverb - 3. Err\nD. Adjective - 4. Erroneous",
+        "options": [
+          "(a) 4 3 2 1",
+          "(b) 1 2 3 4",
+          "(c) 1 3 2 4",
+          "(d) 4 2 3 1"
+        ],
+        "correctIndex": 2,
+        "explanation": "Match words with their correct parts of speech.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_73",
+        "questionNumber": 73,
+        "section": "Vocabulary / Grammar",
+        "topic": "Matching Parts of Speech",
+        "difficulty": "Medium",
+        "question": "Match List I (Parts of Speech) with List II (Word):\nA. Noun - 1. Think\nB. Verb - 2. Care\nC. Adverb - 3. Carefully\nD. Adjective - 4. Careful",
+        "options": [
+          "(a) 1 4 3 2",
+          "(b) 2 1 3 4",
+          "(c) 1 3 4 2",
+          "(d) 2 3 1 4"
+        ],
+        "correctIndex": 1,
+        "explanation": "Match words with their correct parts of speech.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_74",
+        "questionNumber": 74,
+        "section": "Vocabulary / Grammar",
+        "topic": "Matching Parts of Speech",
+        "difficulty": "Medium",
+        "question": "Match List I (Parts of Speech) with List II (Word):\nA. Noun - 1. Dually\nB. Verb - 2. Duplication\nC. Adverb - 3. Duplicate\nD. Adjective - 4. Duple",
+        "options": [
+          "(a) 1 4 3 2",
+          "(b) 1 3 4 2",
+          "(c) 2 3 1 4",
+          "(d) 2 1 3 4"
+        ],
+        "correctIndex": 2,
+        "explanation": "Match words with their correct parts of speech.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_75",
+        "questionNumber": 75,
+        "section": "Vocabulary / Grammar",
+        "topic": "Matching Parts of Speech",
+        "difficulty": "Medium",
+        "question": "Match List I (Parts of Speech) with List II (Word):\nA. Noun - 1. Emanant\nB. Verb - 2. Exodus\nC. Adverb - 3. Outward\nD. Adjective - 4. Exit",
+        "options": [
+          "(a) 1 3 4 2",
+          "(b) 2 4 3 1",
+          "(c) 2 3 4 1",
+          "(d) 1 4 3 2"
+        ],
+        "correctIndex": 1,
+        "explanation": "Match words with their correct parts of speech.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_76",
+        "questionNumber": 76,
+        "section": "Vocabulary / Grammar",
+        "topic": "Matching Parts of Speech",
+        "difficulty": "Medium",
+        "question": "Match List I (Parts of Speech) with List II (Word):\nA. Noun - 1. Extremely\nB. Verb - 2. Spectatorial\nC. Adverb - 3. Spectator\nD. Adjective - 4. Spectate",
+        "options": [
+          "(a) 2 1 4 3",
+          "(b) 2 4 1 3",
+          "(c) 3 1 4 2",
+          "(d) 3 4 1 2"
+        ],
+        "correctIndex": 3,
+        "explanation": "Match words with their correct parts of speech.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_77",
+        "questionNumber": 77,
+        "section": "Vocabulary / Grammar",
+        "topic": "Matching Parts of Speech",
+        "difficulty": "Medium",
+        "question": "Match List I (Parts of Speech) with List II (Word):\nA. Noun - 1. Auditory\nB. Verb - 2. Hear\nC. Interjection - 3. Hark\nD. Adjective - 4. Hearing",
+        "options": [
+          "(a) 4 2 3 1",
+          "(b) 1 3 2 4",
+          "(c) 1 2 3 4",
+          "(d) 4 3 2 1"
+        ],
+        "correctIndex": 0,
+        "explanation": "Match words with their correct parts of speech.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_78",
+        "questionNumber": 78,
+        "section": "Vocabulary / Grammar",
+        "topic": "Matching Parts of Speech",
+        "difficulty": "Medium",
+        "question": "Match List I (Parts of Speech) with List II (Word):\nA. Noun - 1. Knowing\nB. Verb - 2. Know\nC. Adverb - 3. Knowingly\nD. Adjective - 4. Knowledge",
+        "options": [
+          "(a) 4 2 3 1",
+          "(b) 1 3 2 4",
+          "(c) 1 2 3 4",
+          "(d) 4 3 2 1"
+        ],
+        "correctIndex": 0,
+        "explanation": "Match words with their correct parts of speech.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_79",
+        "questionNumber": 79,
+        "section": "Vocabulary / Grammar",
+        "topic": "Matching Parts of Speech",
+        "difficulty": "Medium",
+        "question": "Match List I (Parts of Speech) with List II (Word):\nA. Noun - 1. Cogitation\nB. Verb - 2. Pensively\nC. Adverb - 3. Cogitate\nD. Adjective - 4. Cogitative",
+        "options": [
+          "(a) 4 2 3 1",
+          "(b) 1 2 3 4",
+          "(c) 1 3 2 4",
+          "(d) 4 3 2 1"
+        ],
+        "correctIndex": 2,
+        "explanation": "Match words with their correct parts of speech.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_80",
+        "questionNumber": 80,
+        "section": "Vocabulary / Grammar",
+        "topic": "Matching Parts of Speech",
+        "difficulty": "Medium",
+        "question": "Match List I (Parts of Speech) with List II (Word):\nA. Noun - 1. Intuitive\nB. Verb - 2. Intuition\nC. Adverb - 3. Intuitively\nD. Adjective - 4. Intuit",
+        "options": [
+          "(a) 2 3 4 1",
+          "(b) 2 4 3 1",
+          "(c) 1 4 3 2",
+          "(d) 1 3 4 2"
+        ],
+        "correctIndex": 1,
+        "explanation": "Match words with their correct parts of speech.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_81",
+        "questionNumber": 81,
+        "section": "English",
+        "topic": "Parts of Speech",
+        "difficulty": "Easy",
+        "question": "His happiness was obvious, as he had won unprecedented appreciation for his hard work. (Underlined: appreciation)",
+        "options": [
+          "Collective noun",
+          "Abstract noun",
+          "Adjective",
+          "Common noun"
+        ],
+        "correctIndex": 1,
+        "explanation": "Appreciation is an abstract noun denoting a quality or feeling.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_82",
+        "questionNumber": 82,
+        "section": "English",
+        "topic": "Parts of Speech",
+        "difficulty": "Medium",
+        "question": "I wonder if at times it rains to give us some respite from the dull moments of life. (Underlined: to give)",
+        "options": [
+          "Adverb",
+          "Conjunction",
+          "Verb",
+          "Participle"
+        ],
+        "correctIndex": 2,
+        "explanation": "Infinitive phrase acting as an adverb expressing purpose.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_83",
+        "questionNumber": 83,
+        "section": "English",
+        "topic": "Parts of Speech",
+        "difficulty": "Medium",
+        "question": "The manager expects every employee to do his duty. (Underlined: every)",
+        "options": [
+          "Infinite numeral adjective",
+          "Distributive numeral adjective",
+          "Demonstrative adjective",
+          "Definite numeral adjective"
+        ],
+        "correctIndex": 1,
+        "explanation": "Every is a distributive numeral adjective.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_84",
+        "questionNumber": 84,
+        "section": "English",
+        "topic": "Parts of Speech",
+        "difficulty": "Easy",
+        "question": "The righteous always emerge victorious. (Underlined: righteous)",
+        "options": [
+          "Plural Noun",
+          "Adverb",
+          "Determiner",
+          "Singular Noun"
+        ],
+        "correctIndex": 0,
+        "explanation": "When preceded by 'the', an adjective like righteous acts as a plural noun denoting a class of people.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_85",
+        "questionNumber": 85,
+        "section": "English",
+        "topic": "Parts of Speech",
+        "difficulty": "Medium",
+        "question": "It rained every day during the month of August. (Underlined: every)",
+        "options": [
+          "Adverb",
+          "Pronoun",
+          "Conjunction",
+          "Adjective"
+        ],
+        "correctIndex": 3,
+        "explanation": "Every modifies the noun day, functioning as an adjective.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_86",
+        "questionNumber": 86,
+        "section": "English",
+        "topic": "Discourse Markers",
+        "difficulty": "Medium",
+        "question": "I must, ________, ask for tolerance from the board.",
+        "options": [
+          "therefore",
+          "thus",
+          "for example",
+          "likely"
+        ],
+        "correctIndex": 0,
+        "explanation": "Therefore fits the logical flow of concluding or demanding something.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_87",
+        "questionNumber": 87,
+        "section": "English",
+        "topic": "Discourse Markers",
+        "difficulty": "Medium",
+        "question": "________, eloquent expression of this skepticism can be found in the high theory removed from the reality.",
+        "options": [
+          "Unengagingly",
+          "Somewhat",
+          "Indeed",
+          "Fortunate"
+        ],
+        "correctIndex": 2,
+        "explanation": "Indeed emphasizes the statement following it.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_88",
+        "questionNumber": 88,
+        "section": "English",
+        "topic": "Discourse Markers",
+        "difficulty": "Hard",
+        "question": "I shall consider, ________, the narrow lines of argument articulated by philosophers.",
+        "options": [
+          "sui generis",
+          "in particular",
+          "matter of fact",
+          "serendipitously"
+        ],
+        "correctIndex": 1,
+        "explanation": "In particular specifies or focuses attention.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_89",
+        "questionNumber": 89,
+        "section": "English",
+        "topic": "Discourse Markers",
+        "difficulty": "Medium",
+        "question": "________, issues of religious plurality are embedded in the relationship between different followers of the party.",
+        "options": [
+          "Somewhat",
+          "Significantly",
+          "Unexpectedly",
+          "Overmuch"
+        ],
+        "correctIndex": 1,
+        "explanation": "Significantly highlights the importance of the issue.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_90",
+        "questionNumber": 90,
+        "section": "English",
+        "topic": "Discourse Markers",
+        "difficulty": "Hard",
+        "question": "________, we can take recourse to, what I call, an argument from ordinary life.",
+        "options": [
+          "Aggrievedly",
+          "Finally",
+          "Fatally",
+          "Acceptably"
+        ],
+        "correctIndex": 1,
+        "explanation": "Finally serves to introduce a concluding point or final resort.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_91",
+        "questionNumber": 91,
+        "section": "English",
+        "topic": "Confusables",
+        "difficulty": "Medium",
+        "question": "Choose the option that correctly describes Lose and Loose.",
+        "options": [
+          "Lose is a verb meaning to misplace and loose is an adjective meaning slack or movable.",
+          "Lose is an adjective meaning slack or movable and loose is a verb meaning to misplace.",
+          "Lose is an adjective meaning to misplace and loose is a verb meaning slack or movable.",
+          "Lose is a verb meaning slack or movable and loose is an adjective meaning to misplace."
+        ],
+        "correctIndex": 0,
+        "explanation": "Lose is a verb and loose is an adjective.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_92",
+        "questionNumber": 92,
+        "section": "English",
+        "topic": "Confusables",
+        "difficulty": "Medium",
+        "question": "Choose the option that correctly describes Anyway and Any way.",
+        "options": [
+          "Anyway is an adverb meaning any manner or method. Any way is a phrase meaning regardless.",
+          "Anyway is a phrase meaning any manner or method. Any way is an adverb meaning regardless.",
+          "Anyway is an adverb meaning regardless. Any way is a phrase meaning any manner or method.",
+          "Anyway is a phrase meaning regardless. Any way is an adverb meaning any manner or method."
+        ],
+        "correctIndex": 2,
+        "explanation": "Anyway means regardless, while any way refers to a specific method.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_93",
+        "questionNumber": 93,
+        "section": "English",
+        "topic": "Confusables",
+        "difficulty": "Medium",
+        "question": "Choose the option that correctly describes Allusion and Illusion.",
+        "options": [
+          "Allusion is a noun that is an implied reference to something. Illusion is a noun that refers to a false idea.",
+          "Illusion is a noun that is an implied reference to something. Allusion is a noun that refers to a false idea.",
+          "Allusion is a verb that refers to an implied reference to something. Illusion is a verb that refers to a false idea.",
+          "Illusion is an adverb that refers to an implied reference to something. Allusion is an adjective that refers to a false idea."
+        ],
+        "correctIndex": 0,
+        "explanation": "Allusion means an indirect reference; illusion means a false perception.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_94",
+        "questionNumber": 94,
+        "section": "English",
+        "topic": "Confusables",
+        "difficulty": "Medium",
+        "question": "Choose the option that correctly describes Appraise and Apprise.",
+        "options": [
+          "Appraise is a verb meaning to inform about something. Apprise is a verb meaning to examine and form an opinion about something.",
+          "Appraise is a verb meaning to examine and form an opinion about something. Apprise is a verb meaning to inform about something.",
+          "Appraise is a noun meaning to inform about something. Apprise is a noun meaning to examine and form an opinion about something.",
+          "Appraise is an adverb meaning to examine and form an opinion about something. Apprise is a verb meaning to inform about something."
+        ],
+        "correctIndex": 1,
+        "explanation": "Appraise means to assess, and apprise means to inform.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_95",
+        "questionNumber": 95,
+        "section": "English",
+        "topic": "Confusables",
+        "difficulty": "Medium",
+        "question": "Choose the option that correctly describes Climactic and Climatic.",
+        "options": [
+          "Climactic is an adverb meaning moment of heightened excitement. Climatic is an adverb meaning climate of a particular area.",
+          "Climactic is an adjective meaning moment of a particular area. Climatic is an adjective meaning moment of heightened excitement.",
+          "Climactic is a verb meaning moment of heightened excitement. Climatic is a verb meaning climate of a particular area.",
+          "Climactic is an adjective meaning moment of heightened excitement. Climatic is an adjective meaning climate of a particular area."
+        ],
+        "correctIndex": 3,
+        "explanation": "Climactic relates to a climax; climatic relates to climate.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_96",
+        "questionNumber": 96,
+        "section": "English",
+        "topic": "Usage of Words",
+        "difficulty": "Easy",
+        "question": "Select the sentence that uses the word 'Advice' correctly.",
+        "options": [
+          "He adviced his friend to take a break from his hectic schedule.",
+          "The doctor's advice went unheeded by his patient.",
+          "The teacher repeatedly adviced her students to take safety precautions on the road.",
+          "Elders are often advicing their children on various aspects of their heritage."
+        ],
+        "correctIndex": 1,
+        "explanation": "Advice is the noun form used correctly in option b.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_97",
+        "questionNumber": 97,
+        "section": "English",
+        "topic": "Usage of Words",
+        "difficulty": "Medium",
+        "question": "Select the sentence that uses the word 'Illicit' correctly.",
+        "options": [
+          "The police put out a notice to illicit more information from the public.",
+          "Illicit trading in liquor became profitable during the prohibition.",
+          "The offer for new residential areas illicited a lukewarm response.",
+          "The news of the earthquake illicited a massive outpouring of help for the victims."
+        ],
+        "correctIndex": 1,
+        "explanation": "Illicit means forbidden by law, used correctly in relation to trading.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_98",
+        "questionNumber": 98,
+        "section": "English",
+        "topic": "Usage of Words",
+        "difficulty": "Medium",
+        "question": "Select the sentence that uses the word 'Effect' correctly.",
+        "options": [
+          "The weather conditions began to effect his health.",
+          "Climate change will have long term effect on every aspect of planetary life.",
+          "The people of the town were deeply effected by the new laws that were passed by the government.",
+          "All creatures are effected by emotion."
+        ],
+        "correctIndex": 1,
+        "explanation": "Effect is correctly used as a noun in option b.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_99",
+        "questionNumber": 99,
+        "section": "English",
+        "topic": "Usage of Words",
+        "difficulty": "Easy",
+        "question": "Select the sentence that uses the word 'Brake' correctly.",
+        "options": [
+          "Frequent disruptions caused the braking of the flow of the speaker.",
+          "The rapid swirling water caused the dam walls to brake.",
+          "The driver braked sharply to avoid a collision.",
+          "The young officer did not know how to brake the unwelcome news to the family."
+        ],
+        "correctIndex": 2,
+        "explanation": "Braked is the correct past tense of the verb brake for stopping a vehicle.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_100",
+        "questionNumber": 100,
+        "section": "English",
+        "topic": "Usage of Words",
+        "difficulty": "Medium",
+        "question": "Select the sentence that uses the word 'Incite' correctly.",
+        "options": [
+          "He has a deep incite into various aspects of social formations.",
+          "The words of the speaker incited feelings of anger, sorrow and grief.",
+          "His research gave the audience an incite into market trends.",
+          "Since he was incite she decided to call out to him."
+        ],
+        "correctIndex": 1,
+        "explanation": "Incite means to stir up or provoke, used correctly in option b.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_101",
+        "questionNumber": 101,
+        "section": "Vocabulary",
+        "topic": "Matching Words and Meanings",
+        "difficulty": "Medium",
+        "question": "Match List I (Word/Expression) with List II (Meaning) and select the correct answer using the code given below the Lists:\nList I:\nA. Ensue\nB. Morass\nC. Imbroglio\nD. Potpourri\nList II:\n1. Muddy ground\n2. Complex disputes\n3. Collection of different things\n4. To happen as a result",
+        "options": [
+          "4, 2, 1, 3",
+          "3, 1, 2, 4",
+          "4, 1, 2, 3",
+          "3, 2, 1, 4"
+        ],
+        "correctIndex": 2,
+        "explanation": "Matching words with their standard meanings.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_102",
+        "questionNumber": 102,
+        "section": "Vocabulary",
+        "topic": "Matching Words and Meanings",
+        "difficulty": "Medium",
+        "question": "Match List I (Word/Expression) with List II (Meaning) and select the correct answer using the code given below the Lists:\nList I:\nA. Malversation\nB. Conundrum\nC. Incessant\nD. Mulct\nList II:\n1. Continuing without a break\n2. Confusing problem\n3. Extracting money in the form of taxes\n4. Corrupt behaviour of a public servant",
+        "options": [
+          "4, 2, 1, 3",
+          "3, 1, 2, 4",
+          "4, 1, 2, 3",
+          "3, 2, 1, 4"
+        ],
+        "correctIndex": 0,
+        "explanation": "Matching words with their standard meanings.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_103",
+        "questionNumber": 103,
+        "section": "Vocabulary",
+        "topic": "Matching Words and Meanings",
+        "difficulty": "Medium",
+        "question": "Match List I (Word/Expression) with List II (Meaning) and select the correct answer using the code given below the Lists:\nList I:\nA. Impugn\nB. Spew\nC. Harangue\nD. Gibberish\nList II:\n1. Meaningless words\n2. Expressing doubts about something\n3. Flowing out of something in a forceful way\n4. Aggressive lecturing",
+        "options": [
+          "1, 3, 4, 2",
+          "1, 4, 3, 2",
+          "2, 3, 4, 1",
+          "2, 4, 3, 1"
+        ],
+        "correctIndex": 2,
+        "explanation": "Matching words with their standard meanings.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_104",
+        "questionNumber": 104,
+        "section": "Vocabulary",
+        "topic": "Matching Words and Meanings",
+        "difficulty": "Medium",
+        "question": "Match List I (Word/Expression) with List II (Meaning) and select the correct answer using the code given below the Lists:\nList I:\nA. Caveat\nB. Amble\nC. Acolyte\nD. Archaic\nList II:\n1. Old-fashioned\n2. Warning\n3. Walking at a slow pace\n4. Ardent follower",
+        "options": [
+          "1, 3, 4, 2",
+          "1, 4, 3, 2",
+          "2, 3, 4, 1",
+          "2, 4, 3, 1"
+        ],
+        "correctIndex": 2,
+        "explanation": "Matching words with their standard meanings.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_105",
+        "questionNumber": 105,
+        "section": "Vocabulary",
+        "topic": "Matching Words and Meanings",
+        "difficulty": "Medium",
+        "question": "Match List I (Word/Expression) with List II (Meaning) and select the correct answer using the code given below the Lists:\nList I:\nA. Kernel\nB. Brook\nC. Jinx\nD. Solace\nList II:\n1. Something that causes bad luck\n2. Small stream\n3. Something that gives feeling of comfort\n4. Soft part inside a seed",
+        "options": [
+          "4, 2, 1, 3",
+          "3, 1, 2, 4",
+          "4, 1, 2, 3",
+          "3, 2, 1, 4"
+        ],
+        "correctIndex": 0,
+        "explanation": "Matching words with their standard meanings.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_106",
+        "questionNumber": 106,
+        "section": "Vocabulary",
+        "topic": "Matching Words and Meanings",
+        "difficulty": "Medium",
+        "question": "Match List I (Word/Expression) with List II (Meaning) and select the correct answer using the code given below the Lists:\nList I:\nA. Feat\nB. Fate\nC. Fathom\nD. Faux pas\nList II:\n1. The development of events outside a person's control\n2. Used to measure depth of water\n3. An embarrassing mistake\n4. An achievement requiring great courage",
+        "options": [
+          "4, 2, 1, 3",
+          "3, 1, 2, 4",
+          "4, 1, 2, 3",
+          "3, 2, 1, 4"
+        ],
+        "correctIndex": 2,
+        "explanation": "Matching words with their standard meanings.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_107",
+        "questionNumber": 107,
+        "section": "Vocabulary",
+        "topic": "Matching Words and Meanings",
+        "difficulty": "Medium",
+        "question": "Match List I (Word/Expression) with List II (Meaning) and select the correct answer using the code given below the Lists:\nList I:\nA. Semitic\nB. Seminary\nC. Send off\nD. Semblance\nList II:\n1. Similarity of appearance\n2. Training college for priests\n3. A family of languages that includes Hebrew\n4. Wish good luck to person leaving",
+        "options": [
+          "1, 2, 4, 3",
+          "3, 4, 2, 1",
+          "1, 4, 2, 3",
+          "3, 2, 4, 1"
+        ],
+        "correctIndex": 3,
+        "explanation": "Matching words with their standard meanings.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_108",
+        "questionNumber": 108,
+        "section": "Vocabulary",
+        "topic": "Matching Words and Meanings",
+        "difficulty": "Medium",
+        "question": "Match List I (Word/Expression) with List II (Meaning) and select the correct answer using the code given below the Lists:\nList I:\nA. Hatch\nB. Haughty\nC. Gruff\nD. Gruelling\nList II:\n1. Rough and low in pitch\n2. Arrogant behaviour\n3. Tiring and demanding\n4. A door in an aircraft",
+        "options": [
+          "4, 2, 1, 3",
+          "3, 1, 2, 4",
+          "4, 1, 2, 3",
+          "3, 2, 1, 4"
+        ],
+        "correctIndex": 0,
+        "explanation": "Matching words with their standard meanings.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_109",
+        "questionNumber": 109,
+        "section": "Vocabulary",
+        "topic": "Matching Words and Meanings",
+        "difficulty": "Medium",
+        "question": "Match List I (Word/Expression) with List II (Meaning) and select the correct answer using the code given below the Lists:\nList I:\nA. Extirpate\nB. Extol\nC. Extremity\nD. Expunge\nList II:\n1. Praise enthusiastically\n2. Farthest point\n3. To remove completely\n4. Destroy completely",
+        "options": [
+          "4, 2, 1, 3",
+          "3, 1, 2, 4",
+          "4, 1, 2, 3",
+          "3, 2, 1, 4"
+        ],
+        "correctIndex": 2,
+        "explanation": "Matching words with their standard meanings.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_110",
+        "questionNumber": 110,
+        "section": "Vocabulary",
+        "topic": "Matching Words and Meanings",
+        "difficulty": "Medium",
+        "question": "Match List I (Word/Expression) with List II (Meaning) and select the correct answer using the code given below the Lists:\nList I:\nA. Devious\nB. Devolution\nC. Detriment\nD. Detract\nList II:\n1. Cause something to seem less valuable\n2. Skilful in using underhand tactics\n3. Transfer of power from higher to lower government\n4. The state of being harmed or damaged",
+        "options": [
+          "1, 3, 4, 2",
+          "2, 3, 4, 1",
+          "2, 4, 3, 1",
+          "1, 4, 3, 2"
+        ],
+        "correctIndex": 1,
+        "explanation": "Matching words with their standard meanings.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_111",
+        "questionNumber": 111,
+        "section": "Cloze Test",
+        "topic": "Fill in the Blanks",
+        "difficulty": "Easy",
+        "question": "It is increasingly [111] that learning levels within many countries",
+        "options": [
+          "recognized",
+          "recognize",
+          "recognizing",
+          "been recognized"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cloze test grammar fill.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_112",
+        "questionNumber": 112,
+        "section": "Cloze Test",
+        "topic": "Fill in the Blanks",
+        "difficulty": "Easy",
+        "question": "are highly unequal. This [112] be happening because of",
+        "options": [
+          "ought to",
+          "should",
+          "must",
+          "may"
+        ],
+        "correctIndex": 3,
+        "explanation": "Cloze test modal verb usage.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_113",
+        "questionNumber": 113,
+        "section": "Cloze Test",
+        "topic": "Fill in the Blanks",
+        "difficulty": "Easy",
+        "question": "institutional features of school systems, such as early streaming, regional diversity [113] expenditure or political engagement,",
+        "options": [
+          "on",
+          "in",
+          "for",
+          "with"
+        ],
+        "correctIndex": 1,
+        "explanation": "Cloze test preposition fill.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_114",
+        "questionNumber": 114,
+        "section": "Cloze Test",
+        "topic": "Fill in the Blanks",
+        "difficulty": "Easy",
+        "question": "[114] access to education, and non-equitable access",
+        "options": [
+          "unequal",
+          "inequal",
+          "inequality",
+          "equal"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cloze test adjective fill.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_115",
+        "questionNumber": 115,
+        "section": "Cloze Test",
+        "topic": "Fill in the Blanks",
+        "difficulty": "Easy",
+        "question": "to different types of providers. Among the developed countries, [115]",
+        "options": [
+          "these",
+          "those",
+          "that",
+          "some"
+        ],
+        "correctIndex": 1,
+        "explanation": "Cloze test determiner fill.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_116",
+        "questionNumber": 116,
+        "section": "Cloze Test",
+        "topic": "Fill in the Blanks",
+        "difficulty": "Easy",
+        "question": "with more equal learning outcomes [116] have better average learning",
+        "options": [
+          "also",
+          "with",
+          "to",
+          "for"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cloze test adverb fill.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_117",
+        "questionNumber": 117,
+        "section": "Cloze Test",
+        "topic": "Fill in the Blanks",
+        "difficulty": "Easy",
+        "question": "outcomes, [117] that appropriate interventions in the education",
+        "options": [
+          "suggested",
+          "suggesting",
+          "have suggested",
+          "suggest"
+        ],
+        "correctIndex": 1,
+        "explanation": "Cloze test verb form fill.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_118",
+        "questionNumber": 118,
+        "section": "Cloze Test",
+        "topic": "Fill in the Blanks",
+        "difficulty": "Easy",
+        "question": "sector may have positive effects on both equality and the quality of education. Economic inequality is associated with the distribution of [118] skills among",
+        "options": [
+          "numeracy",
+          "number",
+          "proficiency",
+          "calculation"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cloze test vocabulary collocation.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_119",
+        "questionNumber": 119,
+        "section": "Cloze Test",
+        "topic": "Fill in the Blanks",
+        "difficulty": "Easy",
+        "question": "adults, although the direction of causation is unclear. Arguably, [119]",
+        "options": [
+          "no",
+          "any",
+          "few",
+          "some"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cloze test determiner fill.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      },
+      {
+        "id": "pyq_120",
+        "questionNumber": 120,
+        "section": "Cloze Test",
+        "topic": "Fill in the Blanks",
+        "difficulty": "Easy",
+        "question": "society will ever reach total equality in the learning outcomes of every individual. [120] in learning outcomes may depend on individual",
+        "options": [
+          "Difference",
+          "Different",
+          "Differentiated",
+          "Differences"
+        ],
+        "correctIndex": 3,
+        "explanation": "Cloze test noun fill.",
+        "matchedOfficialKey": true,
+        "answerSource": "official_key"
+      }
+    ],
+    "createdAt": "2026-12-31T21:42:05.851Z"
+  },
+  {
+    "id": "pyq-1798752002129",
+    "category": "Defence",
+    "testType": "AI PYQ",
+    "isPyqParsed": true,
+    "title": "CDS-2-2025-general-knowledge",
+    "exam": "UPSC CDS",
+    "durationMinutes": 120,
+    "positiveMarks": 0.833,
+    "negativeMarks": 0.278,
+    "sections": [
+      "General Knowledge",
+      "Economics",
+      "Economy",
+      "Social Schemes",
+      "Governance",
+      "Geography"
+    ],
+    "questions": [
+      {
+        "id": "pyq_1",
+        "questionNumber": 1,
+        "section": "General Knowledge",
+        "topic": "Modern History",
+        "difficulty": "Medium",
+        "question": "What is the correct chronological order of the following international events: 1. Signing of the Simla Agreement, 2. Agra Summit between India and Pakistan, 3. Signing of the SAARC Charter at the First SAARC Summit, 4. India's first nuclear test?",
+        "options": [
+          "1, 3, 4, 2",
+          "4, 1, 3, 2",
+          "1, 4, 3, 2",
+          "4, 1, 2, 3"
+        ],
+        "correctIndex": 2,
+        "explanation": "Chronological order of events.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_2",
+        "questionNumber": 2,
+        "section": "General Knowledge",
+        "topic": "Polity",
+        "difficulty": "Medium",
+        "question": "Which of the following features is correct about the 'First Past the Post System' of election?",
+        "options": [
+          "A candidate who wins may not get the majority of votes",
+          "More than one representative may be elected from one constituency",
+          "Voters vote for the party, not the candidate",
+          "Every party gets seats in the legislature in proportion to percentage of votes that it gets"
+        ],
+        "correctIndex": 0,
+        "explanation": "First Past the Post.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_3",
+        "questionNumber": 3,
+        "section": "General Knowledge",
+        "topic": "Polity",
+        "difficulty": "Hard",
+        "question": "Match List-I (Special provision in the Constitution of India) with List-II (State): A. Article 371 - 1. Nagaland, B. Article 371-A - 2. Gujarat, C. Article 371-B - 3. Assam, D. Article 371-I - 4. Goa. Select the correct code.",
+        "options": [
+          "4, 1, 3, 2",
+          "4, 3, 1, 2",
+          "2, 1, 3, 4",
+          "2, 3, 1, 4"
+        ],
+        "correctIndex": 2,
+        "explanation": "Constitutional Articles match.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_4",
+        "questionNumber": 4,
+        "section": "General Knowledge",
+        "topic": "Polity",
+        "difficulty": "Hard",
+        "question": "Which of the following statements as per the Constitution of India is/are correct? 1. Provision for the reservation of seats for women in the Lok Sabha and the Rajya Sabha has been made vide 106th Amendment of the Constitution. 2. There are provisions for the reservation of seats for women in the Legislative Assemblies and Legislative Councils of the States. 3. There are provisions for the reservation of seats for women in Panchayats.",
+        "options": [
+          "1 and 2",
+          "2 and 3",
+          "1 only",
+          "3 only"
+        ],
+        "correctIndex": 3,
+        "explanation": "Women reservation provisions.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_5",
+        "questionNumber": 5,
+        "section": "General Knowledge",
+        "topic": "Polity",
+        "difficulty": "Medium",
+        "question": "Which one among the following pairs of Subjects and Lists under the Seventh Schedule of the Constitution of India is not correctly matched?",
+        "options": [
+          "Forest : Concurrent List",
+          "Taxes on land and building : State List",
+          "Insurance : Union List",
+          "Census : Concurrent List"
+        ],
+        "correctIndex": 3,
+        "explanation": "Seventh Schedule subjects.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_6",
+        "questionNumber": 8,
+        "section": "General Knowledge",
+        "topic": "Indian Polity",
+        "difficulty": "Easy",
+        "question": "Which of the following areas is addressed by Part IV-A of the Constitution of India?",
+        "options": [
+          "Appointment of Members to Public Service Commissions",
+          "Fundamental Duties",
+          "Functions of Public Service Commissions",
+          "Provisions for the functioning of the State Governments"
+        ],
+        "correctIndex": 1,
+        "explanation": "Part IV-A Fundamental Duties",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_7",
+        "questionNumber": 9,
+        "section": "General Knowledge",
+        "topic": "Geography",
+        "difficulty": "Easy",
+        "question": "The 'Durand Line' is a border demarcation that separates which of the following countries?",
+        "options": [
+          "Afghanistan and Iran",
+          "Afghanistan and Pakistan",
+          "India and Pakistan",
+          "Afghanistan and China"
+        ],
+        "correctIndex": 1,
+        "explanation": "Durand Line border boundary.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_8",
+        "questionNumber": 10,
+        "section": "General Knowledge",
+        "topic": "History",
+        "difficulty": "Medium",
+        "question": "Consider the following social movements:\n1. Chipko Movement\n2. Bardoli Satyagraha\n3. Satyashodhak Samaj\nWhich of the following is the correct chronological order (starting with the earliest) of the launch of the above social movements?",
+        "options": [
+          "2, 1, 3",
+          "3, 1, 2",
+          "3, 2, 1",
+          "1, 2, 3"
+        ],
+        "correctIndex": 2,
+        "explanation": "Social movements chronological order.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_9",
+        "questionNumber": 11,
+        "section": "General Knowledge",
+        "topic": "Modern History",
+        "difficulty": "Medium",
+        "question": "Which one of the following statements about the Tashkent Agreement is correct?",
+        "options": [
+          "It was an agreement between India and the Soviet Union.",
+          "It was an agreement between India and Pakistan.",
+          "It was an agreement that led to the formation of Bangladesh.",
+          "It was an agreement between India and Mongolia."
+        ],
+        "correctIndex": 1,
+        "explanation": "Tashkent Agreement historical event.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_10",
+        "questionNumber": 12,
+        "section": "General Knowledge",
+        "topic": "Indian Polity",
+        "difficulty": "Easy",
+        "question": "Which among the following is not a language listed in the Eighth Schedule of the Constitution of India?",
+        "options": [
+          "Manipuri",
+          "Gondi",
+          "Nepali",
+          "Dogri"
+        ],
+        "correctIndex": 1,
+        "explanation": "Eighth Schedule languages list.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_11",
+        "questionNumber": 13,
+        "section": "General Knowledge",
+        "topic": "Ancient History",
+        "difficulty": "Medium",
+        "question": "Which of the following can be considered a part of the ancient Indian Smriti Literature?\n1. Puranas\n2. Ramayana\n3. Kalpa-Sutra\n4. Vedas\nSelect the answer using the code given below:",
+        "options": [
+          "1, 2 and 3 only",
+          "3 and 4 only",
+          "1 and 2 only",
+          "1, 2, 3 and 4"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ancient Indian Smriti Literature.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_12",
+        "questionNumber": 14,
+        "section": "General Knowledge",
+        "topic": "Indian History",
+        "difficulty": "Easy",
+        "question": "Who among the following was India's first Woman Chief Minister?",
+        "options": [
+          "Sarojini Naidu",
+          "Sucheta Kripalani",
+          "Vijaya Lakshmi Pandit",
+          "Hansa Mehta"
+        ],
+        "correctIndex": 1,
+        "explanation": "First woman chief minister.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_13",
+        "questionNumber": 15,
+        "section": "General Knowledge",
+        "topic": "Indian Polity & Personalities",
+        "difficulty": "Medium",
+        "question": "Which of the following statements is/are correct?\n1. C. Rajagopalachari was the first recipient of the Bharat Ratna.\n2. Pandit Deen Dayal Upadhyaya initiated the concept of 'Integral Humanism'.\nSelect the answer using the code given below:",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ],
+        "correctIndex": 2,
+        "explanation": "Bharat Ratna and Integral Humanism.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_14",
+        "questionNumber": 16,
+        "section": "General Knowledge",
+        "topic": "Geography & Institutions",
+        "difficulty": "Medium",
+        "question": "Which of the following pairs of Institute and their location is/are correctly matched?\n1. Indian Institute of Advanced Study : Shimla\n2. Indian Institue of Public Administration : New Delhi\n3. Sushma Swaraj Institute of Foreign Service : Nainital\nSelect the answer using the code given below:",
+        "options": [
+          "1 and 2",
+          "2 and 3",
+          "1 only",
+          "2 only"
+        ],
+        "correctIndex": 0,
+        "explanation": "Institutes and their locations.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_15",
+        "questionNumber": 17,
+        "section": "General Knowledge",
+        "topic": "Culture & Festivals",
+        "difficulty": "Medium",
+        "question": "Consider the following statements:\n1. Erok Sim is a festival mainly celebrated by the Santhal community.\n2. Sangken is a Buddhist festival celebrated in Arunachal Pradesh.\nWhich of the statements given above is/are correct?",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ],
+        "correctIndex": 2,
+        "explanation": "Festivals of Indian communities.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_16",
+        "questionNumber": 18,
+        "section": "General Knowledge",
+        "topic": "Current Affairs & Defense",
+        "difficulty": "Easy",
+        "question": "'Maitree' is a Joint Military Exercise between India and:",
+        "options": [
+          "Bangladesh",
+          "Thailand",
+          "Malaysia",
+          "Sri Lanka"
+        ],
+        "correctIndex": 1,
+        "explanation": "Joint military exercises India.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_17",
+        "questionNumber": 19,
+        "section": "General Knowledge",
+        "topic": "Indian Polity & Economy",
+        "difficulty": "Medium",
+        "question": "Which of the following criteria are specified for granting Special Category Status to States in India?\n1. Hilly and difficult terrain\n2. Economic and infrastructural backwardness\n3. Strategic coastal zone\n4. Sizeable share of tribal population\nSelect the answer using the code given below:",
+        "options": [
+          "1 and 2 only",
+          "3 and 4 only",
+          "1, 2 and 4 only",
+          "1, 2, 3 and 4"
+        ],
+        "correctIndex": 2,
+        "explanation": "Special Category Status criteria.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_18",
+        "questionNumber": 20,
+        "section": "General Knowledge",
+        "topic": "Modern Indian History",
+        "difficulty": "Medium",
+        "question": "Who among the following is the founder of the Congress Socialist Party?",
+        "options": [
+          "Acharya Narendra Dev",
+          "Jawaharlal Nehru",
+          "Motilal Nehru",
+          "Asoka Mehta"
+        ],
+        "correctIndex": 0,
+        "explanation": "Congress Socialist Party founders.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_19",
+        "questionNumber": 21,
+        "section": "General Knowledge",
+        "topic": "Physics - Magnetism",
+        "difficulty": "Medium",
+        "question": "The rule to determine the direction of a current induced in a coil due to its rotation in a magnetic field is:",
+        "options": [
+          "Right-Hand Thumb Rule.",
+          "Fleming's Left-Hand Rule.",
+          "Fleming's Right-Hand Rule.",
+          "Hund's Rule."
+        ],
+        "correctIndex": 2,
+        "explanation": "Electromagnetic induction rule.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_20",
+        "questionNumber": 22,
+        "section": "General Knowledge",
+        "topic": "Physics - Mechanics",
+        "difficulty": "Medium",
+        "question": "A car travels a total distance L. It travels half the distance with speed v1 and the other half with speed v2. The average speed of the car is:",
+        "options": [
+          "(v1 + v2) / 2",
+          "2v1v2 / (v1 + v2)",
+          "((v1 + v2)L) / 2v1v2",
+          "0"
+        ],
+        "correctIndex": 1,
+        "explanation": "Average speed formula.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_21",
+        "questionNumber": 23,
+        "section": "General Knowledge",
+        "topic": "Physics - Mechanics",
+        "difficulty": "Easy",
+        "question": "The linear momentum of a particle is conserved if:",
+        "options": [
+          "the net force on it is maximum.",
+          "the net force on it is zero.",
+          "the net torque on it is zero.",
+          "the net work done on it is maximum."
+        ],
+        "correctIndex": 1,
+        "explanation": "Conservation of linear momentum.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_22",
+        "questionNumber": 24,
+        "section": "General Knowledge",
+        "topic": "Physics - Mechanics",
+        "difficulty": "Easy",
+        "question": "When a stone tied to a string is whirled in a circle, the work done on it by the string:",
+        "options": [
+          "is positive.",
+          "is negative.",
+          "is zero.",
+          "depends on the mass of the stone."
+        ],
+        "correctIndex": 2,
+        "explanation": "Work done in circular motion.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_23",
+        "questionNumber": 25,
+        "section": "General Knowledge",
+        "topic": "Physics - Work Power Energy",
+        "difficulty": "Medium",
+        "question": "Assume 'A' does 500 J of work in 'x' minutes and 'B' does 1000 J of work in 20 minutes. If the power delivered by 'A' is P1 and 'B' is P2 and P1 = 2P2, then 'x', in minutes is:",
+        "options": [
+          "10",
+          "5",
+          "20",
+          "25"
+        ],
+        "correctIndex": 1,
+        "explanation": "Power and work calculation.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_24",
+        "questionNumber": 26,
+        "section": "General Knowledge",
+        "topic": "Physics - Waves",
+        "difficulty": "Medium",
+        "question": "A sound wave travelling at a speed of 330 m/s produces 20 crests and 20 troughs in 0.1 second. The wavelength of the sound wave is:",
+        "options": [
+          "1.1 m",
+          "3.3 m",
+          "1.65 m",
+          "2.2 m"
+        ],
+        "correctIndex": 2,
+        "explanation": "Wavelength and frequency relation.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_25",
+        "questionNumber": 27,
+        "section": "General Knowledge",
+        "topic": "Physics - Electromagnetic Waves",
+        "difficulty": "Easy",
+        "question": "An X-ray can be deflected:",
+        "options": [
+          "by a magnetic field.",
+          "by an electric field.",
+          "by both electric and magnetic field.",
+          "neither by electric field nor by magnetic field."
+        ],
+        "correctIndex": 3,
+        "explanation": "Properties of X-rays.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_26",
+        "questionNumber": 28,
+        "section": "General Knowledge",
+        "topic": "Physics - Optics",
+        "difficulty": "Medium",
+        "question": "In a simple astronomical telescope, the objective and the eyepiece used respectively, are:",
+        "options": [
+          "a convergent lens and a divergent lens.",
+          "a divergent lens and a divergent lens.",
+          "a divergent lens and a convergent lens.",
+          "a convergent lens and a convergent lens."
+        ],
+        "correctIndex": 3,
+        "explanation": "Astronomical telescope lens components.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_27",
+        "questionNumber": 29,
+        "section": "General Knowledge",
+        "topic": "Physics - Optics",
+        "difficulty": "Easy",
+        "question": "Twinkling of a star is due to:",
+        "options": [
+          "Interference of light",
+          "Refraction of light",
+          "Polarization of light",
+          "Diffraction of light"
+        ],
+        "correctIndex": 1,
+        "explanation": "Atmospheric refraction of starlight.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_28",
+        "questionNumber": 30,
+        "section": "General Knowledge",
+        "topic": "Physics - Electricity",
+        "difficulty": "Easy",
+        "question": "Van de Graaff generator generates:",
+        "options": [
+          "electrostatic charge",
+          "magnetic field",
+          "high voltage low alternating current",
+          "high voltage low direct current"
+        ],
+        "correctIndex": 0,
+        "explanation": "Van de Graaff generator function.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_29",
+        "questionNumber": 31,
+        "section": "General Knowledge",
+        "topic": "Chemistry",
+        "difficulty": "Medium",
+        "question": "Which of the following metals is widely extracted by the electrolysis of its molten compound?",
+        "options": [
+          "Cu",
+          "Au",
+          "Sn",
+          "Na"
+        ],
+        "correctIndex": 3,
+        "explanation": "Metal extraction metallurgy process.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_30",
+        "questionNumber": 32,
+        "section": "General Knowledge",
+        "topic": "Chemistry",
+        "difficulty": "Medium",
+        "question": "Which one of the following is not a property of graphene?",
+        "options": [
+          "It is the thinnest material known so far.",
+          "It is almost completely transparent.",
+          "It is highly conducting.",
+          "It is a wide band-gap semiconductor."
+        ],
+        "correctIndex": 3,
+        "explanation": "Properties of carbon allotropes.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_31",
+        "questionNumber": 33,
+        "section": "General Knowledge",
+        "topic": "Chemistry",
+        "difficulty": "Medium",
+        "question": "Why do plastics not degrade easily?",
+        "options": [
+          "They have strong ionic bonds.",
+          "They have strong covalent bonds.",
+          "They have strong metallic bonds.",
+          "They have very high melting points (> 500 degrees Celsius)."
+        ],
+        "correctIndex": 1,
+        "explanation": "Polymer stability and bonding.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_32",
+        "questionNumber": 34,
+        "section": "General Knowledge",
+        "topic": "Chemistry",
+        "difficulty": "Easy",
+        "question": "Which one of the following is the correct chemical formula of carboxylic acid?",
+        "options": [
+          "C3H7OH",
+          "C3H8",
+          "C2H5COOH",
+          "CH3COCH3"
+        ],
+        "correctIndex": 2,
+        "explanation": "Functional groups chemical formulas.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_33",
+        "questionNumber": 35,
+        "section": "General Knowledge",
+        "topic": "Chemistry",
+        "difficulty": "Medium",
+        "question": "Which one of the following statements is not correct for benzene?",
+        "options": [
+          "Each carbon atom forms sigma bonds with two other carbon atoms with a bond angle of 120 degrees.",
+          "Delocalized electrons create a symmetrical cloud of electrons above and below the plane.",
+          "The length of C-C bonds is intermediate between single and double bonds.",
+          "It has six isomers."
+        ],
+        "correctIndex": 3,
+        "explanation": "Structure and properties benzene.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_34",
+        "questionNumber": 36,
+        "section": "General Knowledge",
+        "topic": "Chemistry",
+        "difficulty": "Easy",
+        "question": "Which one of the following is not a nitrogen fertilizer?",
+        "options": [
+          "(NH4)2SO4",
+          "NH4NO3",
+          "N2",
+          "(NH2)2CO"
+        ],
+        "correctIndex": 2,
+        "explanation": "Nitrogen fertilizers chemical types.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_35",
+        "questionNumber": 37,
+        "section": "General Knowledge",
+        "topic": "Chemistry",
+        "difficulty": "Medium",
+        "question": "Which one of the following general electronic configurations correctly represent a transition metal element?",
+        "options": [
+          "(n-2) d1-10 ns2",
+          "(n-2) f1-14 (n-1) d0-1 ns2",
+          "ns2 np6 nd1-10",
+          "(n-1) d1-10 ns0-2"
+        ],
+        "correctIndex": 3,
+        "explanation": "Transition elements electronic configuration.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_36",
+        "questionNumber": 38,
+        "section": "General Knowledge",
+        "topic": "Chemistry",
+        "difficulty": "Medium",
+        "question": "Variable oxidation numbers are possible for:",
+        "options": [
+          "Sodium",
+          "Calcium",
+          "Iron",
+          "Lithium"
+        ],
+        "correctIndex": 2,
+        "explanation": "Variable oxidation states elements.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_37",
+        "questionNumber": 39,
+        "section": "General Knowledge",
+        "topic": "Chemistry",
+        "difficulty": "Easy",
+        "question": "Which one of the following gas smells like a rotten egg?",
+        "options": [
+          "Ammonia",
+          "Hydrogen sulphide",
+          "Acetylene",
+          "Sulphur dioxide"
+        ],
+        "correctIndex": 1,
+        "explanation": "Characteristic gas odors chemistry.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_38",
+        "questionNumber": 40,
+        "section": "General Knowledge",
+        "topic": "Chemistry",
+        "difficulty": "Easy",
+        "question": "The chemical reaction K2SO4 + BaCl2 -> 2KCl + BaSO4 is an example of:",
+        "options": [
+          "Addition reaction",
+          "Displacement reaction",
+          "Decomposition reaction",
+          "Double displacement reaction"
+        ],
+        "correctIndex": 3,
+        "explanation": "Types of chemical reactions.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_39",
+        "questionNumber": 41,
+        "section": "General Knowledge",
+        "topic": "Animal Classification",
+        "difficulty": "Easy",
+        "question": "Which one among the following is the correct scheme followed for classification of animals?",
+        "options": [
+          "Class -> Phylum -> Order -> Genus -> Family -> Species",
+          "Phylum -> Class -> Family -> Genus -> Order -> Species",
+          "Order -> Class -> Phylum -> Family -> Genus -> Species",
+          "Phylum -> Class -> Order -> Family -> Genus -> Species"
+        ],
+        "correctIndex": 3,
+        "explanation": "Taxonomic hierarchy of animals.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_40",
+        "questionNumber": 42,
+        "section": "General Knowledge",
+        "topic": "Human Diseases",
+        "difficulty": "Easy",
+        "question": "Which one of the following is an example of airborne disease?",
+        "options": [
+          "Tuberculosis",
+          "Malaria",
+          "Dengue",
+          "Cholera"
+        ],
+        "correctIndex": 0,
+        "explanation": "Airborne transmission of diseases.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_41",
+        "questionNumber": 43,
+        "section": "General Knowledge",
+        "topic": "Human Blood Types",
+        "difficulty": "Easy",
+        "question": "What are the four human blood types in ABO blood group typing?",
+        "options": [
+          "AO, BO, A and B",
+          "A, B, AB and O",
+          "A, AB, BO and O",
+          "AB, AO, B and O"
+        ],
+        "correctIndex": 1,
+        "explanation": "ABO blood group system.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_42",
+        "questionNumber": 44,
+        "section": "General Knowledge",
+        "topic": "Human Reproductive System",
+        "difficulty": "Easy",
+        "question": "Which one of the following is not a part of the male reproductive system in human beings?",
+        "options": [
+          "Prostate gland",
+          "Testis",
+          "Cervix",
+          "Scrotum"
+        ],
+        "correctIndex": 2,
+        "explanation": "Male reproductive system parts.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_43",
+        "questionNumber": 45,
+        "section": "General Knowledge",
+        "topic": "Human Brain",
+        "difficulty": "Medium",
+        "question": "Which of the following are the different parts of a human brain?",
+        "options": [
+          "Forefront brain, Standard brain and Hind brain",
+          "Fore brain, Median brain and Rear brain",
+          "Fore brain, Mid brain and Hind brain",
+          "Precursor brain, Mean brain and Hind brain"
+        ],
+        "correctIndex": 2,
+        "explanation": "Major parts of brain.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_44",
+        "questionNumber": 46,
+        "section": "General Knowledge",
+        "topic": "Human Body",
+        "difficulty": "Easy",
+        "question": "Tooth enamel of humans is made up of:",
+        "options": [
+          "Calcium phosphate",
+          "Sodium hydrogen carbonate",
+          "Sodium hydroxide",
+          "Lactic acid"
+        ],
+        "correctIndex": 0,
+        "explanation": "Composition of tooth enamel.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_45",
+        "questionNumber": 47,
+        "section": "General Knowledge",
+        "topic": "Human Digestive System",
+        "difficulty": "Easy",
+        "question": "The inner lining of the human small intestine has numerous finger-like projections called:",
+        "options": [
+          "Sphincter",
+          "Villi",
+          "Enzymes",
+          "Plaques"
+        ],
+        "correctIndex": 1,
+        "explanation": "Villi in small intestine.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_46",
+        "questionNumber": 48,
+        "section": "General Knowledge",
+        "topic": "Biochemistry",
+        "difficulty": "Medium",
+        "question": "Which of the following represent disaccharides?",
+        "options": [
+          "Starch and glycogen",
+          "Glucose and galactose",
+          "Maltose and lactose",
+          "Ribose and xylose"
+        ],
+        "correctIndex": 2,
+        "explanation": "Classification of carbohydrates.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_47",
+        "questionNumber": 49,
+        "section": "General Knowledge",
+        "topic": "Cell Biology",
+        "difficulty": "Medium",
+        "question": "Which one of the following organelles can be seen in a prokaryotic cell?",
+        "options": [
+          "Mitochondria",
+          "Definitive nucleus",
+          "Ribosomes",
+          "Golgi bodies"
+        ],
+        "correctIndex": 2,
+        "explanation": "Prokaryotic cell organelle structure.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_48",
+        "questionNumber": 50,
+        "section": "General Knowledge",
+        "topic": "Chemistry",
+        "difficulty": "Easy",
+        "question": "A solution with a pH value less than 7 is a/an:",
+        "options": [
+          "Neutral solution",
+          "Basic solution",
+          "Acidic solution",
+          "Hypotonic solution"
+        ],
+        "correctIndex": 2,
+        "explanation": "pH scale and solutions.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_49",
+        "questionNumber": 51,
+        "section": "General Knowledge",
+        "topic": "Permanent Settlement",
+        "difficulty": "Hard",
+        "question": "Consider the following statements about the Bengal countryside at the time of the Permanent Settlement:\n1. The zamindars' troops were disbanded.\n2. Within the villages, the power of jotedars was more effective than that of zamindars.\n3. The East India Company made a rule that the property of women would not be taken over.\n4. Adhiyars were sharecroppers on the land owned by bargadars.\nWhich of the statements given above are correct?",
+        "options": [
+          "1, 2 and 4",
+          "1, 2 and 3",
+          "2, 3 and 4",
+          "1 and 3 only"
+        ],
+        "correctIndex": 1,
+        "explanation": "Permanent Settlement Bengal history",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_50",
+        "questionNumber": 52,
+        "section": "General Knowledge",
+        "topic": "Modern Indian History",
+        "difficulty": "Medium",
+        "question": "Match List-I with List-II and select the answer using the code given below the Lists:\nList-I (Journal/Newspaper/Pamphlet)\nA. Kudi Arasu\nB. Kisan Bulletin\nC. Bombay Chronicle\nD. Bhawani Mandir\nList-II (Founder/Editor/Author)\n1. Aurobindo Ghosh\n2. Pherozeshah Mehta\n3. Indulal Yagnik\n4. E.V. Ramaswami Naicker",
+        "options": [
+          "A-4, B-3, C-2, D-1",
+          "A-4, B-2, C-3, D-1",
+          "A-1, B-3, C-2, D-4",
+          "A-1, B-2, C-3, D-4"
+        ],
+        "correctIndex": 0,
+        "explanation": "Historical journals and founders",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_51",
+        "questionNumber": 53,
+        "section": "General Knowledge",
+        "topic": "Ghadar Movement",
+        "difficulty": "Medium",
+        "question": "Which of the following statements about the Ghadar Movement is/are correct?\n1. The Ghadar Movement began in 1913 in San Francisco.\n2. The movement was founded by Sohan Singh Bhakna.\n3. The Ghadar Movement took its name from the weekly Ghadar brought out in several Indian languages.\nSelect the answer using the code given below:",
+        "options": [
+          "1 only",
+          "2 only",
+          "2 and 3 only",
+          "1, 2 and 3"
+        ],
+        "correctIndex": 3,
+        "explanation": "Ghadar movement history facts",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_52",
+        "questionNumber": 54,
+        "section": "General Knowledge",
+        "topic": "Political Associations",
+        "difficulty": "Medium",
+        "question": "Chronologically arrange the formation of the following political associations, beginning from the earliest:\n1. Poona Sarvajanik Sabha\n2. Indian Association\n3. Madras Mahajana Sabha\n4. Bombay Presidency Association\nSelect the answer using the code given below:",
+        "options": [
+          "1, 2, 3, 4",
+          "4, 3, 2, 1",
+          "1, 2, 4, 3",
+          "3, 4, 1, 2"
+        ],
+        "correctIndex": 0,
+        "explanation": "Political associations chronological order",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_53",
+        "questionNumber": 55,
+        "section": "General Knowledge",
+        "topic": "Indus Valley Civilization",
+        "difficulty": "Easy",
+        "question": "Which one of the following periods has provided the evidence of a ploughed field at Kalibangan in Rajasthan?",
+        "options": [
+          "Early Harappan",
+          "Mature Harappan",
+          "Late Harappan",
+          "Chalcolithic"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kalibangan ploughed field evidence",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_54",
+        "questionNumber": 56,
+        "section": "General Knowledge",
+        "topic": "Indian National Movement",
+        "difficulty": "Medium",
+        "question": "Consider the following events:\n1. Muslim League Resolution for Pakistan\n2. Gandhi-Irwin Pact\n3. Dandi March\n4. Second Round Table Conference\nWhich one of the following is the correct chronological order of the given events (earliest to latest)?",
+        "options": [
+          "2, 3, 1, 4",
+          "3, 2, 4, 1",
+          "3, 4, 2, 1",
+          "2, 3, 4, 1"
+        ],
+        "correctIndex": 1,
+        "explanation": "Chronology of national events",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_55",
+        "questionNumber": 57,
+        "section": "General Knowledge",
+        "topic": "Ancient/Medieval Sites",
+        "difficulty": "Hard",
+        "question": "Consider the following pairs:\n(Historical Place) -- (Well-known for)\nI. Girnar -- Sudarshana Lake\nII. Cholistan -- Terracotta model of Plough\nIII. Mant (near Mathura) -- Headless standing figure of Kanishka\nIV. Sannati -- Asokan Pillar Edict in Odisha\nHow many pairs given above is/are correctly matched?",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctIndex": 2,
+        "explanation": "Historical places and significance",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_56",
+        "questionNumber": 58,
+        "section": "General Knowledge",
+        "topic": "Vijayanagara Empire",
+        "difficulty": "Hard",
+        "question": "With reference to the \"Amara-Nayaka system\", which one of the following statements is not correct?",
+        "options": [
+          "It was a major political innovation of the Vijayanagara Empire.",
+          "They were military commanders, who were given territories to govern and collect taxes and other dues from peasants, craftspersons and traders in the area.",
+          "They retained part of the revenue for personal use and to maintain a stipulated contingent of horses and elephants.",
+          "They were not allowed to use their share of revenue for the maintenance of temples."
+        ],
+        "correctIndex": 3,
+        "explanation": "Amara-nayaka system features",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_57",
+        "questionNumber": 59,
+        "section": "General Knowledge",
+        "topic": "Modern Literature",
+        "difficulty": "Easy",
+        "question": "The popular poem \"Khoob ladi mardini woh to Jhansi wali rani thi\" (Like a man she fought, she was the Rani of Jhansi) was written by:",
+        "options": [
+          "Mahadevi Varma",
+          "Subhadra Kumari Chauhan",
+          "Amrita Pritam",
+          "Balamani Amma"
+        ],
+        "correctIndex": 1,
+        "explanation": "Rani of Jhansi poem",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_58",
+        "questionNumber": 60,
+        "section": "General Knowledge",
+        "topic": "Art and Culture",
+        "difficulty": "Medium",
+        "question": "Consider the following statements about Ellora:\n1. This art-historical site is associated exclusively with Buddhism.\n2. The Kailasa temple at Ellora has been built of dressed stone and kiln fired bricks.\nWhich of the statements given above is/are correct?",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ],
+        "correctIndex": 3,
+        "explanation": "Ellora caves and temple",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_59",
+        "questionNumber": 61,
+        "section": "General Knowledge",
+        "topic": "Ancient History",
+        "difficulty": "Medium",
+        "question": "In which one of the following states are the Guntupalle Buddhist Caves located?",
+        "options": [
+          "Andhra Pradesh",
+          "Karnataka",
+          "Tamil Nadu",
+          "Kerala"
+        ],
+        "correctIndex": 0,
+        "explanation": "Guntupalle Buddhist Caves location.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_60",
+        "questionNumber": 62,
+        "section": "General Knowledge",
+        "topic": "Art and Culture",
+        "difficulty": "Medium",
+        "question": "Consider the following statements about Ajanta Cave paintings: 1. The paintings depict yakshas, gandharvas and apsaras. 2. The artists have used the technique of providing \"multiple perspectives\". Which of the statements given above is/are correct?",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ],
+        "correctIndex": 2,
+        "explanation": "Ajanta Cave paintings analysis.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_61",
+        "questionNumber": 63,
+        "section": "General Knowledge",
+        "topic": "Modern History",
+        "difficulty": "Easy",
+        "question": "\"Neel Darpan\", a play that depicted the atrocities on the indigo planters, was translated into English by:",
+        "options": [
+          "Dinabandhu Mitra",
+          "Michael Madhusudan Dutta",
+          "James Long",
+          "James C. Scott"
+        ],
+        "correctIndex": 1,
+        "explanation": "Neel Darpan English translation.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_62",
+        "questionNumber": 64,
+        "section": "General Knowledge",
+        "topic": "Modern History",
+        "difficulty": "Hard",
+        "question": "With reference to the Revolt of 1857, consider the following statements: 1. Shah Mal mobilised the people of Baraut region of Uttar Pradesh and captured the bungalow of an Englishman and converted it into a \"hall of justice\". 2. Gonoo was a Kol leader of the Singhbhum region of Chotanagpur. Which of the statements given above is/are correct?",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ],
+        "correctIndex": 2,
+        "explanation": "Revolt of 1857 leaders.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_63",
+        "questionNumber": 65,
+        "section": "General Knowledge",
+        "topic": "Art and Culture",
+        "difficulty": "Hard",
+        "question": "Which of the following books portrays three images of the Mother Goddess : \"Mother as she was\", \"Mother as she is\" and \"Mother as she will be\"?",
+        "options": [
+          "Durgeshnandini",
+          "Kapalkundala",
+          "Anandamath",
+          "Devi Chaudhurani"
+        ],
+        "correctIndex": 2,
+        "explanation": "Literature on Mother Goddess.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_64",
+        "questionNumber": 66,
+        "section": "General Knowledge",
+        "topic": "Modern History",
+        "difficulty": "Hard",
+        "question": "With reference to the women achievers in modern India, consider the following statements: 1. Pandita Ramabai published a book \"A Comparison Between Women and Men\" where she protested against the colonial view that men enjoyed all the rights, opportunities and benefits of change. 2. Tarabai Shinde worked in the field of medicine to reduce child mortality in rural India. 3. Sarojini Naidu led a delegation to London to demand for female franchise. How many of the statements given above is/are correct?",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "None"
+        ],
+        "correctIndex": 0,
+        "explanation": "Women achievers in India.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_65",
+        "questionNumber": 67,
+        "section": "General Knowledge",
+        "topic": "Modern History",
+        "difficulty": "Medium",
+        "question": "The Sanikatta Salt Works, known for Salt Satyagraha, is located in:",
+        "options": [
+          "Gujarat",
+          "Tamil Nadu",
+          "Kerala",
+          "Karnataka"
+        ],
+        "correctIndex": 3,
+        "explanation": "Sanikatta Salt Works location.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_66",
+        "questionNumber": 68,
+        "section": "General Knowledge",
+        "topic": "Modern History",
+        "difficulty": "Medium",
+        "question": "The Kalaram temple, known for temple entry movements in the early twentieth century, is located in which state of India?",
+        "options": [
+          "Maharashtra",
+          "Kerala",
+          "Tamil Nadu",
+          "Gujarat"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kalaram temple entry movement.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_67",
+        "questionNumber": 69,
+        "section": "General Knowledge",
+        "topic": "Modern History",
+        "difficulty": "Medium",
+        "question": "Matangini Hazra and Lakshman Naik sacrificed their lives in:",
+        "options": [
+          "Bardoli Satyagraha",
+          "Non-Cooperation Movement",
+          "Civil Disobedience Movement",
+          "Quit India Movement"
+        ],
+        "correctIndex": 3,
+        "explanation": "Freedom fighters movements.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_68",
+        "questionNumber": 70,
+        "section": "General Knowledge",
+        "topic": "Ancient History",
+        "difficulty": "Hard",
+        "question": "With reference to the history of India, the word \"kopeki\" is associated with:",
+        "options": [
+          "Clothes",
+          "Coins",
+          "Land measurement",
+          "A type of sport in South India"
+        ],
+        "correctIndex": 1,
+        "explanation": "Historical term kopeki.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_69",
+        "questionNumber": 71,
+        "section": "Economics",
+        "topic": "Types of Firms",
+        "difficulty": "Medium",
+        "question": "Which one among the following pairs of type of firm and feature is not correctly matched ?",
+        "options": [
+          "Oligopoly firm : Interdependence in decision-making",
+          "Monopolistic firm : Firm is a price setter",
+          "Monopoly firm : Produces an efficient level of output",
+          "Perfectly competitive firm : Produces socially optimum output"
+        ],
+        "correctIndex": 2,
+        "explanation": "Market structures and features",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_70",
+        "questionNumber": 72,
+        "section": "Economy",
+        "topic": "Union Budget",
+        "difficulty": "Medium",
+        "question": "Union Budget 2025 increased the Sectoral cap of FDI to 100 per cent from 74 per cent for :",
+        "options": [
+          "Telecom Sector",
+          "Power Sector",
+          "Defence Sector",
+          "Insurance Sector"
+        ],
+        "correctIndex": 3,
+        "explanation": "FDI sectoral cap updates",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_71",
+        "questionNumber": 73,
+        "section": "Economy",
+        "topic": "Economic Concepts",
+        "difficulty": "Easy",
+        "question": "The practice of reducing the size of a product while maintaining its sticker price is called :",
+        "options": [
+          "Shrinkflation",
+          "Reflation",
+          "Disinflation",
+          "Deflation"
+        ],
+        "correctIndex": 0,
+        "explanation": "Shrinkflation economic term",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_72",
+        "questionNumber": 74,
+        "section": "Economy",
+        "topic": "R&D and Innovation",
+        "difficulty": "Medium",
+        "question": "Consider the following statements about innovation and research and development in India :",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ],
+        "correctIndex": 0,
+        "explanation": "India innovation index",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_73",
+        "questionNumber": 75,
+        "section": "Economy",
+        "topic": "Institutions",
+        "difficulty": "Medium",
+        "question": "Consider the following statements about the Indian Institute of Entrepreneurship (IIE) :",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ],
+        "correctIndex": 1,
+        "explanation": "Indian Institute of Entrepreneurship",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_74",
+        "questionNumber": 76,
+        "section": "Economy",
+        "topic": "Government Expenditure",
+        "difficulty": "Medium",
+        "question": "Consider the following statements about Union Government's Expenditure on revenue account and effective capital expenditure :",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ],
+        "correctIndex": 0,
+        "explanation": "Union budget capital expenditure",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_75",
+        "questionNumber": 77,
+        "section": "Economy",
+        "topic": "Foreign Trade",
+        "difficulty": "Medium",
+        "question": "Which one among the following statements about the Districts as Export Hubs (DEH) in India is not correct ?",
+        "options": [
+          "DEH was launched in August 2019.",
+          "The aim of DEH is to boost exports of only selected districts of the country.",
+          "India's Foreign Trade Policy 2023 reiterated the role of DEH.",
+          "DEH aims to promote exports by providing financial inclusion and facilitating logistical and infrastructural support."
+        ],
+        "correctIndex": 1,
+        "explanation": "Districts as Export Hubs",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_76",
+        "questionNumber": 78,
+        "section": "Social Schemes",
+        "topic": "Education Schemes",
+        "difficulty": "Easy",
+        "question": "Which of the following statements about Tim Tim Tare (TTT) is/are correct ?",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tim Tim Tare initiative",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_77",
+        "questionNumber": 79,
+        "section": "Economy",
+        "topic": "Labour Survey",
+        "difficulty": "Medium",
+        "question": "Consider the following statements regarding Annual Periodic Labour Force Survey (PLFS) report 2023 - 24 by the National Statistical Organization (NSO) :",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ],
+        "correctIndex": 2,
+        "explanation": "Periodic Labour Force Survey",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_78",
+        "questionNumber": 80,
+        "section": "Governance",
+        "topic": "Digital Platforms",
+        "difficulty": "Easy",
+        "question": "Which one of the following platforms marks a transformative step in India's immunization efforts by digitizing vaccination records for pregnant women and children up to 16 years ?",
+        "options": [
+          "U-WIN",
+          "PM-ABHIM",
+          "eSanjeevani",
+          "FDSI"
+        ],
+        "correctIndex": 0,
+        "explanation": "U-WIN immunization platform",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_79",
+        "questionNumber": 81,
+        "section": "General Knowledge",
+        "topic": "Computer Science",
+        "difficulty": "Medium",
+        "question": "Which language uses the symbolic representation of machine codes needed to program a particular processor or processor family?",
+        "options": [
+          "Machine Language",
+          "Assembly Language",
+          "High-Level Language",
+          "All of the above"
+        ],
+        "correctIndex": 1,
+        "explanation": "Assembly language programming basics.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_80",
+        "questionNumber": 82,
+        "section": "General Knowledge",
+        "topic": "Computer Science",
+        "difficulty": "Medium",
+        "question": "What are the uses of software ports?\n1. Connect client computer to server\n2. Connect external devices to computer\n3. Identify different services like email, file transfer\n4. Connecting peripherals like cameras, scanners\nSelect the answer using the code given below:",
+        "options": [
+          "1 and 2",
+          "1 and 3",
+          "2 and 3",
+          "2 and 4"
+        ],
+        "correctIndex": 1,
+        "explanation": "Software ports network uses.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_81",
+        "questionNumber": 83,
+        "section": "General Knowledge",
+        "topic": "Computer Science",
+        "difficulty": "Hard",
+        "question": "Assuming the computer is a 4-bit computer, what result is produced after subtraction of 3 from 5 using the 2's complement representation?",
+        "options": [
+          "0101",
+          "10010",
+          "1101",
+          "11001"
+        ],
+        "correctIndex": 1,
+        "explanation": "Twos complement binary subtraction.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_82",
+        "questionNumber": 84,
+        "section": "General Knowledge",
+        "topic": "Computer Science",
+        "difficulty": "Easy",
+        "question": "Which one of the following is not a logical operator?",
+        "options": [
+          "NOT",
+          "OR",
+          "AND",
+          "Division"
+        ],
+        "correctIndex": 3,
+        "explanation": "Logical operator identification.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_83",
+        "questionNumber": 85,
+        "section": "General Knowledge",
+        "topic": "Computer Science",
+        "difficulty": "Medium",
+        "question": "Which among the following are the purposes of deploying a Firewall?\n1. Examine each packet arriving from Internet\n2. Prevent unauthorised access\n3. Block suspicious activity\n4. Interconnect telephones\nSelect the answer using the code given below:",
+        "options": [
+          "1 and 2 only",
+          "1, 3 and 4",
+          "2 and 3 only",
+          "1, 2 and 3"
+        ],
+        "correctIndex": 3,
+        "explanation": "Firewall functions and deployment.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_84",
+        "questionNumber": 86,
+        "section": "General Knowledge",
+        "topic": "Geography",
+        "difficulty": "Hard",
+        "question": "Amsterdam-St. Paul Plateau is located in which one of the following oceanic regions?",
+        "options": [
+          "Arctic Ocean",
+          "North Atlantic Ocean",
+          "Southern Indian Ocean",
+          "South Pacific Ocean"
+        ],
+        "correctIndex": 2,
+        "explanation": "Oceanic plateaus and features.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_85",
+        "questionNumber": 87,
+        "section": "General Knowledge",
+        "topic": "Geography",
+        "difficulty": "Medium",
+        "question": "Which one of the following pairs of City and Lake is not correctly matched?",
+        "options": [
+          "Buffalo : Erie",
+          "Detroit : Superior",
+          "Milwaukee : Michigan",
+          "Toronto : Ontario"
+        ],
+        "correctIndex": 1,
+        "explanation": "World geography lake cities.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_86",
+        "questionNumber": 88,
+        "section": "General Knowledge",
+        "topic": "Geography",
+        "difficulty": "Medium",
+        "question": "Which of the following statements with reference to lines of latitudes is/are correct?\n1. The distance between two successive latitudes changes slightly from the equator to the poles.\n2. If parallels of latitude are drawn at an interval of one degree, the total number of parallels thus drawn, including the equator, will be 179.\nSelect the answer using the code given below:",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ],
+        "correctIndex": 2,
+        "explanation": "Latitudes and global coordinates.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_87",
+        "questionNumber": 89,
+        "section": "General Knowledge",
+        "topic": "Geography",
+        "difficulty": "Medium",
+        "question": "Arrange the following major elements present in the Earth's crust, in ascending order, in weight percentage:\n1. Aluminium\n2. Calcium\n3. Silicon\n4. Oxygen\nSelect the answer using the code given below:",
+        "options": [
+          "3, 4, 1, 2",
+          "4, 3, 1, 2",
+          "2, 1, 3, 4",
+          "1, 2, 3, 4"
+        ],
+        "correctIndex": 2,
+        "explanation": "Earth crust elemental composition.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_88",
+        "questionNumber": 90,
+        "section": "General Knowledge",
+        "topic": "Geography",
+        "difficulty": "Hard",
+        "question": "Match List-I with List-II and select the answer using the code given below the Lists:\nList-I (Island/Nation) \n A. Comoros \n B. Baffin Island \n C. Sri Lanka \n D. Andaman Islands\nList-II (Tectonic Plate)\n 1. North American Plate\n 2. African Plate\n 3. Eurasian Plate\n 4. Indo-Australian Plate\nCode:\n A B C D",
+        "options": [
+          "3 4 1 2",
+          "3 1 4 2",
+          "2 4 1 3",
+          "2 1 4 3"
+        ],
+        "correctIndex": 3,
+        "explanation": "Tectonic plates and geography.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_89",
+        "questionNumber": 91,
+        "section": "Geography",
+        "topic": "Earthquakes and Richter Scale",
+        "difficulty": "Medium",
+        "question": "Which of the following statements with reference to Richter scale is/are correct? 1. It is the intensity scale of an earthquake. 2. Richter indicates the amount of energy released during the earthquake. Select the answer using the code given below :",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ],
+        "correctIndex": 1,
+        "explanation": "Richter scale energy release",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_90",
+        "questionNumber": 92,
+        "section": "Geography",
+        "topic": "Glacial Landforms",
+        "difficulty": "Hard",
+        "question": "Which of the following statements with reference to Glacial trough is/are correct? 1. Alpine glaciers strip valleys of their soil, regolith and sediment to form glacial troughs. 2. When the sea level is below the floor of a glacial trough, the seawater enters as the ice front recedes, creating a fiord. Select the answer using the code given below :",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ],
+        "correctIndex": 0,
+        "explanation": "Glacial trough formation features",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_91",
+        "questionNumber": 93,
+        "section": "Geography",
+        "topic": "Mid-latitude Deciduous Forests",
+        "difficulty": "Hard",
+        "question": "Consider the following statements with reference to Mid-latitude deciduous forests : 1. Mid-latitude deciduous forests consist largely of trees that drop their leaves during the summer season. 2. Mid-latitude deciduous forests are native to eastern North America and Western Europe. 3. In Asia, the Mid-latitude deciduous forests occur as a belt between the boreal forest to the north and steppe lands to the south. 4. Beech, Hickory and Walnut are common examples of trees found in Mid-latitude deciduous forests. Which of the statements given above are correct?",
+        "options": [
+          "1, 2 and 3",
+          "1, 2 and 4",
+          "1, 3 and 4",
+          "2, 3 and 4"
+        ],
+        "correctIndex": 3,
+        "explanation": "Mid-latitude deciduous forest characteristics",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_92",
+        "questionNumber": 94,
+        "section": "Geography",
+        "topic": "Atmospheric Composition",
+        "difficulty": "Medium",
+        "question": "Arrange the following permanent gases present in the atmosphere in ascending order : 1. Helium 2. Hydrogen 3. Neon 4. Xenon Select the answer using the code given below :",
+        "options": [
+          "3, 1, 2, 4",
+          "3, 1, 4, 2",
+          "2, 4, 1, 3",
+          "2, 4, 3, 1"
+        ],
+        "correctIndex": 2,
+        "explanation": "Atmospheric permanent gases order",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_93",
+        "questionNumber": 95,
+        "section": "Geography",
+        "topic": "Planetary Winds",
+        "difficulty": "Medium",
+        "question": "The pattern of planetary winds largely depends upon which of the following factors ? 1. Latitudinal variation of atmospheric heating 2. The distribution of continents and oceans 3. The rotation of earth Which of the above is/are correct?",
+        "options": [
+          "1 only",
+          "1 and 2 only",
+          "2 and 3 only",
+          "1, 2 and 3"
+        ],
+        "correctIndex": 3,
+        "explanation": "Planetary winds influencing factors",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_94",
+        "questionNumber": 96,
+        "section": "Geography",
+        "topic": "Water Vapour in Atmosphere",
+        "difficulty": "Easy",
+        "question": "Which of the following statements with reference to Water Vapour in the atmosphere is/are correct ? 1. It has a role to play in the stability and instability in the air. 2. It acts like a blanket allowing the earth to neither become too cold nor too hot. Select the answer using the code given below :",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ],
+        "correctIndex": 2,
+        "explanation": "Water vapour atmospheric role",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_95",
+        "questionNumber": 97,
+        "section": "Geography",
+        "topic": "World Climate Types",
+        "difficulty": "Hard",
+        "question": "Consider the following pairs with reference to world climate types and their characteristics : (Climate) - (Characteristic) I. Tropical wet and dry - Winter dry season II. Mid-latitude steppe - Mid-latitude semi-arid or dry III. Humid sub-tropical - No dry season, warm summer IV. Marine west coast - No dry season, severely cold summer How many of the pairs given above is/are correctly matched?",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctIndex": 2,
+        "explanation": "World climate types matching",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_96",
+        "questionNumber": 98,
+        "section": "Geography",
+        "topic": "Climate Types Identification",
+        "difficulty": "Hard",
+        "question": "Identify the climate type based on the given below characteristics : 1. The annual precipitation is low and is around 15 cm. 2. The development of pronounced winter anticyclones and their weakening in summer sets in monsoon-like reversal of wind in this region. 3. Polewards, summer temperatures are low. Select the answer from the options given below :",
+        "options": [
+          "Subtropical steppe",
+          "Humid sub-tropical climate",
+          "Cold climate with dry winters",
+          "Tundra climate"
+        ],
+        "correctIndex": 2,
+        "explanation": "Climate characteristics identification",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_97",
+        "questionNumber": 99,
+        "section": "Geography",
+        "topic": "Cotton Textile Industry",
+        "difficulty": "Medium",
+        "question": "Consider the following statements with reference to the Cotton textile industry in India : 1. Cotton textile industry has, over time, spread to other parts of the country, beyond Gujarat and Maharashtra. 2. Raw cotton is not a weight-losing raw material. Which of the statements given above is/are correct?",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ],
+        "correctIndex": 2,
+        "explanation": "Cotton textile industry facts",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_98",
+        "questionNumber": 100,
+        "section": "Geography",
+        "topic": "Regions of Madhya Pradesh",
+        "difficulty": "Easy",
+        "question": "Indore city in Madhya Pradesh is situated in which one of the following regions?",
+        "options": [
+          "Bundelkhand",
+          "Mahakoshal",
+          "Malwa Plateau",
+          "Nimar Region"
+        ],
+        "correctIndex": 2,
+        "explanation": "Indore city location geography",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_99",
+        "questionNumber": 101,
+        "section": "General Knowledge",
+        "topic": "Census 2011",
+        "difficulty": "Medium",
+        "question": "Which among the following Classes of Towns in India holds the highest percentage of Urban Population as per the Census 2011?",
+        "options": [
+          "Class II",
+          "Class III",
+          "Class IV",
+          "Class VI"
+        ],
+        "correctIndex": 1,
+        "explanation": "Census 2011 town classification.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_100",
+        "questionNumber": 102,
+        "section": "General Knowledge",
+        "topic": "Geography",
+        "difficulty": "Medium",
+        "question": "The Golden Quadrilateral Highway does not pass through which of the following cities? \n1. Bhubaneshwar \n2. Jaipur \n3. Lucknow \n4. Indore \nSelect the answer using the code given below :",
+        "options": [
+          "1 and 2",
+          "1 and 3",
+          "2 and 3",
+          "3 and 4"
+        ],
+        "correctIndex": 3,
+        "explanation": "Golden Quadrilateral highway route.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_101",
+        "questionNumber": 103,
+        "section": "General Knowledge",
+        "topic": "Geography",
+        "difficulty": "Hard",
+        "question": "Consider the following statements with reference to location of Major Ports in India : \n1. Deendayal Port is situated at the head of Gulf of Khambhat. \n2. Cochin Port is situated at the head of Vembanad Kayal. \n3. Mormugao Port is situated at the entrance of the Zuari estuary. \n4. Paradip Port is situated in the Godavari delta. \nWhich of the statements given above are correct?",
+        "options": [
+          "1 and 2",
+          "1 and 3",
+          "2 and 3",
+          "3 and 4"
+        ],
+        "correctIndex": 2,
+        "explanation": "Major ports locations India.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_102",
+        "questionNumber": 104,
+        "section": "General Knowledge",
+        "topic": "Disaster Management",
+        "difficulty": "Easy",
+        "question": "Which one among the following is not an atmospheric natural disaster?",
+        "options": [
+          "Drought",
+          "Hailstorm",
+          "Frost",
+          "Avalanche"
+        ],
+        "correctIndex": 3,
+        "explanation": "Atmospheric natural disaster types.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_103",
+        "questionNumber": 105,
+        "section": "General Knowledge",
+        "topic": "Disaster Management",
+        "difficulty": "Medium",
+        "question": "Which of the following statements with reference to National Institute of Disaster Management (NIDM) is/are correct? \n1. It was constituted in the year 2006. \n2. Under the Disaster Management Act, 2005, the Institute has been entrusted to assist in national level policy formulation with reference to Disaster Management. \nSelect the answer using the code given below :",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ],
+        "correctIndex": 2,
+        "explanation": "National Institute of Disaster Management.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_104",
+        "questionNumber": 106,
+        "section": "General Knowledge",
+        "topic": "Current Affairs",
+        "difficulty": "Medium",
+        "question": "Which one of the following statements about 'Nilgiri', 'Surat' and 'Vaghsheer' is correct?",
+        "options": [
+          "These are Tiger Reserves in the state of Gujarat.",
+          "These are combatants commissioned by the Indian Navy.",
+          "These are Biodiversity parks maintained by the Indian Army.",
+          "These are Tiger Reserves maintained by the Indian Navy."
+        ],
+        "correctIndex": 1,
+        "explanation": "Naval projects and vessels.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_105",
+        "questionNumber": 107,
+        "section": "General Knowledge",
+        "topic": "Economy",
+        "difficulty": "Hard",
+        "question": "Which of the following surveys are being conducted by the Ministry of Statistics and Programme Implementation, Government of India? \n1. Survey on Social Consumption – Health \n2. Comprehensive Modular Survey – Telecom and ICT skills \n3. Periodic Labour Force Survey \n4. Annual Survey on Unincorporated Enterprises \nSelect the answer using the code given below :",
+        "options": [
+          "1, 2, 3 and 4",
+          "1, 2 and 3 only",
+          "3 and 4 only",
+          "1 and 2 only"
+        ],
+        "correctIndex": 0,
+        "explanation": "MoSPI survey reports.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_106",
+        "questionNumber": 108,
+        "section": "General Knowledge",
+        "topic": "Government Schemes",
+        "difficulty": "Medium",
+        "question": "Which of the following statements is/are correct? \n1. The Government of India has discontinued the Pradhan Mantri Fasal Bima Yojana. \n2. The Government of India has approved the continuation of Restructured Weather Based Crop Insurance Scheme. \nSelect the answer using the code given below :",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ],
+        "correctIndex": 1,
+        "explanation": "Pradhan Mantri Fasal Bima Yojana.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_107",
+        "questionNumber": 109,
+        "section": "General Knowledge",
+        "topic": "International Organizations",
+        "difficulty": "Medium",
+        "question": "Match List-I with List-II and select the answer using the code given below the Lists : \nList-I (Organization) \nA. European Union \nB. Asia-Pacific Economic Cooperation (APEC) \nC. Association of Southeast Asian Nations (ASEAN) \nD. Free Trade Area of the Americas (FTAA) \nList-II (Year of Formation) \n1. 1994 \n2. 1967 \n3. 1989 \n4. 1993 \nCode :",
+        "options": [
+          "A-3, B-2, C-1, D-4",
+          "A-2, B-3, C-4, D-1",
+          "A-4, B-3, C-2, D-1",
+          "A-4, B-3, C-1, D-2"
+        ],
+        "correctIndex": 2,
+        "explanation": "International organization formation years.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_108",
+        "questionNumber": 110,
+        "section": "General Knowledge",
+        "topic": "Books and Authors",
+        "difficulty": "Easy",
+        "question": "The book 'The Art of War' was written by :",
+        "options": [
+          "Niccolo Machiavelli",
+          "Thucydides",
+          "Thomas Hobbes",
+          "J.S. Mill"
+        ],
+        "correctIndex": 0,
+        "explanation": "Classical political and military literature.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_109",
+        "questionNumber": 111,
+        "section": "General Knowledge",
+        "topic": "Military Operations",
+        "difficulty": "Medium",
+        "question": "Which one of the following military operations was not undertaken by India?",
+        "options": [
+          "Operation Ablaze",
+          "Operation Spider's Web",
+          "Operation Trident",
+          "Operation Bandar"
+        ],
+        "correctIndex": 1,
+        "explanation": "Military operations by India.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_110",
+        "questionNumber": 112,
+        "section": "General Knowledge",
+        "topic": "Defence",
+        "difficulty": "Medium",
+        "question": "Which of the following statements are correct about 'Arnala', an Anti-Submarine Warfare Shallow Water Craft? 1. It is indigenously designed in India. 2. It is named after the historic Arnala fort located in Maharashtra. 3. It has been built under a Public-Private Partnership (PPP) of GRSE with M/s L&T Shipyard. Select the answer using the code given below :",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ],
+        "correctIndex": 3,
+        "explanation": "Arnala naval ship features.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_111",
+        "questionNumber": 113,
+        "section": "General Knowledge",
+        "topic": "Current Affairs",
+        "difficulty": "Medium",
+        "question": "Robert Prevost became the Catholic Pope after the death of Pope Francis. Which of the following statements is/are correct about him? 1. He will now be known as Leo XV. 2. He became the 271st Catholic Pope. 3. He is a dual citizen of the United States of America and Peru. Select the answer using the code given below :",
+        "options": [
+          "1 and 2",
+          "2 and 3",
+          "1 only",
+          "3 only"
+        ],
+        "correctIndex": 3,
+        "explanation": "Pope current affairs details.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_112",
+        "questionNumber": 114,
+        "section": "General Knowledge",
+        "topic": "Geography",
+        "difficulty": "Medium",
+        "question": "Which of the statements about the dams on the Chenab river is/are correct? 1. Salal dam, Aalal dam and Baglihar dams are on the Chenab river. 2. Baglihar dam has a greater height than Salal dam. 3. Salal dam is operated by Jammu and Kashmir Power Development Corporation and Baglihar dam is operated by NHPC Limited. Select the answer using the code given below :",
+        "options": [
+          "1 and 2",
+          "2 and 3",
+          "2 only",
+          "3 only"
+        ],
+        "correctIndex": 2,
+        "explanation": "Dams on Chenab river.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_113",
+        "questionNumber": 115,
+        "section": "General Knowledge",
+        "topic": "Current Affairs",
+        "difficulty": "Medium",
+        "question": "Which of the following statements about 'Alcatraz', which was recently in news, is/are correct? 1. It was once a defence fort on Alcatraz island of America. 2. It was once a prison on Alcatraz island of America. 3. It was once occupied by a group of native American students, known as 'Indians of all tribes'. Select the answer using the code given below :",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1, 2 and 3",
+          "1 only"
+        ],
+        "correctIndex": 2,
+        "explanation": "Alcatraz island facts.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_114",
+        "questionNumber": 116,
+        "section": "General Knowledge",
+        "topic": "Defence",
+        "difficulty": "Medium",
+        "question": "Which of the following statements about India's military arsenal is/are correct? 1. HAMMER is a weapon system built for the Rafale fighter aircraft. 2. SCALP cruise missile is also known as Storm Shadow. 3. BrahMos missiles are built under a joint venture between India and Russia. Select the answer using the code given below :",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1, 2 and 3",
+          "3 only"
+        ],
+        "correctIndex": 2,
+        "explanation": "India military arsenal details.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_115",
+        "questionNumber": 117,
+        "section": "General Knowledge",
+        "topic": "Agriculture",
+        "difficulty": "Hard",
+        "question": "Recently, ICAR (Indian Council of Agricultural Research) has developed the world's first genome-edited rice varieties. Which of the following statements is/are correct with respect to the developed products? 1. The genome-edited varieties - DRR Rice 100 (Kamla) and Pusa DST Rice 1 have been developed by ICAR-IARI, New Delhi. 2. DRR Rice 100 (Kamla), based on Samba Mahsuri, has a shorter duration of maturity. Select the answer using the code given below :",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ],
+        "correctIndex": 1,
+        "explanation": "ICAR genome edited rice.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_116",
+        "questionNumber": 118,
+        "section": "General Knowledge",
+        "topic": "Economics",
+        "difficulty": "Medium",
+        "question": "Which one of the following is a good statistic to evaluate where an economy stands in the financial cycle?",
+        "options": [
+          "Tax/GDP Ratio",
+          "Fiscal Deficit/GDP Ratio",
+          "Household Consumption/GDP Ratio",
+          "Credit/GDP Ratio"
+        ],
+        "correctIndex": 3,
+        "explanation": "Economic cycle statistic evaluation.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_117",
+        "questionNumber": 119,
+        "section": "General Knowledge",
+        "topic": "Government Schemes",
+        "difficulty": "Medium",
+        "question": "Which of the following pairs of initiatives of the Government of India and their objectives is/are correctly matched? 1. Global Capability Centre (GCC) : Reshaping corporate landscape 2. U-WIN Portal : Ease of doing business across states Select the answer using the code given below :",
+        "options": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ],
+        "correctIndex": 0,
+        "explanation": "Government initiatives and objectives.",
+        "matchedOfficialKey": true
+      },
+      {
+        "id": "pyq_118",
+        "questionNumber": 120,
+        "section": "General Knowledge",
+        "topic": "Government Schemes",
+        "difficulty": "Medium",
+        "question": "Social Mobilisation and Institution Development (SM&ID) is one of the major components of :",
+        "options": [
+          "Deen Dayal Antyodaya Yojana",
+          "National Urban Digital Mission",
+          "Atal Mission for Rejuvenation and Urban Transformation",
+          "Rashtriya Gram Swaraj Abhiyan"
+        ],
+        "correctIndex": 0,
+        "explanation": "SMID major scheme components.",
+        "matchedOfficialKey": true
+      }
+    ],
+    "createdAt": "2026-12-31T21:20:02.129Z"
+  },
+  {
     "id": "pyq-1798575302367",
     "category": "Defence",
     "testType": "AI PYQ",

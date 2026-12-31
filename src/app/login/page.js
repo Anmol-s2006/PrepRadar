@@ -140,10 +140,10 @@ function AuthForm() {
         <div className="text-center space-y-1">
           <Link href="/" className="inline-flex items-center gap-2">
             <span className="w-9 h-9 rounded-xl bg-indigo-600 text-white font-bold flex items-center justify-center text-sm">
-              EA
+              PR
             </span>
             <span className="font-bold text-2xl tracking-tight text-slate-900">
-              ExamAI
+              PrepRadar
             </span>
           </Link>
           <p className="text-xs text-slate-500">
