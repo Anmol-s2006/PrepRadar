@@ -68,9 +68,7 @@ export default function LeaderboardCard({ currentUserId }) {
     <section className="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-5">
       <div className="flex flex-wrap items-center justify-between gap-4">
         <div>
-          <span className="text-xs font-bold uppercase tracking-wider text-indigo-600">
-            Live Supabase Rankings
-          </span>
+          
           <h2 className="font-bold text-xl text-slate-900 mt-0.5">
             All-India Rank (AIR) Leaderboard
           </h2>

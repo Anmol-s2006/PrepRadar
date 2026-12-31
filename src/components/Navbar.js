@@ -20,17 +20,21 @@ export default function Navbar({
     router.refresh();
   }
 
+  const targets = profile?.target_exams || [];
+  const primaryTarget = targets[0] || profile?.target_exam || "No target";
+  const extraCount = Math.max(0, targets.length - 1);
+
   return (
     <nav className="bg-white border-b border-slate-200 sticky top-0 z-20">
       <div className="max-w-6xl mx-auto px-6 py-3.5 flex items-center justify-between gap-4">
         <div className="flex items-center gap-6">
           <Link href="/" className="flex items-center gap-2.5">
             <span className="w-8 h-8 rounded-lg bg-indigo-600 text-white font-bold flex items-center justify-center text-sm">
-              EA
+              PR
             </span>
             <div>
               <span className="font-bold text-lg tracking-tight text-slate-900">
-                ExamAI
+                PrepRadar
               </span>
               <span className="hidden md:inline-block ml-2 text-xs text-slate-500">
                 {totalOfficialTests} Official Tests Live
@@ -48,7 +52,7 @@ export default function Navbar({
                     : "text-slate-600 hover:bg-slate-100"
                 }`}
               >
-                Mocks
+                Home
               </Link>
               <Link
                 href="/dashboard"
@@ -58,7 +62,17 @@ export default function Navbar({
                     : "text-slate-600 hover:bg-slate-100"
                 }`}
               >
-                Dashboard &amp; AIR
+                Dashboard 
+              </Link>
+              <Link
+                href="/profile"
+                className={`px-3 py-1.5 rounded-lg text-sm font-semibold transition ${
+                  pathname === "/profile"
+                    ? "bg-indigo-50 text-indigo-700"
+                    : "text-slate-600 hover:bg-slate-100"
+                }`}
+              >
+                Profile
               </Link>
             </div>
           )}
@@ -68,19 +82,23 @@ export default function Navbar({
           {user ? (
             <>
               <Link
-                href="/dashboard"
+                href="/profile"
                 className="sm:hidden px-3 py-1.5 rounded-lg bg-indigo-50 text-indigo-700 text-xs font-semibold"
               >
-                Dashboard
+                Profile
               </Link>
-              <div className="text-right hidden sm:block">
+              <Link
+                href="/profile"
+                className="text-right hidden sm:block hover:opacity-80 transition"
+              >
                 <p className="text-sm font-bold text-slate-900 leading-tight">
                   {profile?.full_name || "Student"}
                 </p>
                 <p className="text-[11px] text-indigo-600 font-semibold">
-                  Target: {profile?.target_exam || "SSC"}
+                  Target: {primaryTarget}
+                  {extraCount > 0 ? ` +${extraCount}` : ""}
                 </p>
-              </div>
+              </Link>
               <button
                 onClick={handleLogout}
                 className="px-3.5 py-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-100 text-slate-700 text-xs font-semibold cursor-pointer transition"

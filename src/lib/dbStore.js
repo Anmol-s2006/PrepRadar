@@ -11,18 +11,59 @@ export async function getCurrentUserWithProfile() {
 
   const { data: profile } = await supabase
     .from("profiles")
-    .select("full_name, target_exam")
+    .select("full_name, target_exam, target_exams")
     .eq("id", user.id)
     .maybeSingle();
 
+  const fallbackExam = user.user_metadata?.target_exam || "SSC";
+  const targetExams =
+    Array.isArray(profile?.target_exams) && profile.target_exams.length > 0
+      ? profile.target_exams
+      : profile?.target_exam
+      ? [profile.target_exam]
+      : [fallbackExam];
+
   return {
     user,
-    profile: profile || {
+    profile: {
       full_name:
-        user.user_metadata?.full_name || user.email?.split("@")[0] || "Student",
-      target_exam: user.user_metadata?.target_exam || "SSC",
+        profile?.full_name ||
+        user.user_metadata?.full_name ||
+        user.user_metadata?.name ||
+        user.email?.split("@")[0] ||
+        "Student",
+      target_exam: targetExams[0] || "General",
+      target_exams: targetExams,
     },
   };
+}
+
+export async function updateUserProfileInDb(userId, { fullName, targetExams }) {
+  const supabase = createClient();
+
+  const cleanedTargets = Array.from(
+    new Set(
+      (targetExams || [])
+        .map((t) => String(t).trim())
+        .filter(Boolean)
+    )
+  ).slice(0, 8);
+
+  const primaryTarget = cleanedTargets[0] || "General";
+
+  const { data, error } = await supabase
+    .from("profiles")
+    .upsert({
+      id: userId,
+      full_name: String(fullName || "").trim(),
+      target_exam: primaryTarget,
+      target_exams: cleanedTargets,
+    })
+    .select("full_name, target_exam, target_exams")
+    .single();
+
+  if (error) throw new Error(error.message);
+  return data;
 }
 
 export async function saveAttemptToDb(userId, test, payload, overall) {

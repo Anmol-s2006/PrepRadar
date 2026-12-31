@@ -11,7 +11,7 @@ export default function DoubtModal({ exam, testId, row, onClose }) {
   useEffect(() => {
     if (!row) return;
 
-    const cacheKey = `examai_doubt_${testId}_${row.q.id}_${
+    const cacheKey = `prep_radar_doubt_${testId}_${row.q.id}_${
       row.selected ?? "skip"
     }`;
     const cached = localStorage.getItem(cacheKey);
